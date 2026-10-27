@@ -1,9 +1,0 @@
-I want to build an NLP project which is course document question answering RAG project. But, I only understand the surface level of how RAG work. RAG is Retrieval Augmented Generation, which it retrieve context from the uploaded document and inject some prompt so the LLM answer using that context that easy to understand and with sources cited properly. 
-
-I don't know how to train these model work but here in my project proposal stated that we will only train retrieval, as for generator we looking to explore pre trained small LLM for this local use case. We want to build something that it can extract information from the document clearly like if I ask "What is this course about ?", it should be able to extract relevant information related to that course and generate the answer as understandable as possible. However, these are the only things I know which I don't know what the data collection or data we used what type of data, what training process use, how do we evaluate this retriever model ? 
-
-This is additional data that we find which you can see or clone to my local machine to check its data if this is enough to do what I just told you above.
-Fernandez, N., Scarlatos, A., & Lan, A. (2024). SyllabusQA: A course logistics question answering dataset. arXiv preprint arXiv:2403.14666. https://arxiv.org/abs/2403.14666
-Dataset repository: https://github.com/umass-ml4ed/SyllabusQA
-
-As of now, you may suggest me or help me understand what data we need, what is the process, pipelines, and what do we evaluate on ?

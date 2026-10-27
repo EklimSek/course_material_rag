@@ -1,0 +1,738 @@
+split,id,question_type,question,span,method,fuzzy_score,matched_chunk_ids,chunk_text,correct
+train,4UhvaNY7hU9Vp6ld,multi factual,What are the procedures that the faculty member must follow in this course?,"Concern and attention to the student,",fuzzy,100.0,Sch Mgmt 652 Syllabus - Fully OnLine::005,"by regular participation. More importantly, the student has a responsibility to share his or her understanding and judgment with the class to advance the groupÕs collective skills and knowledge.
+
+The faculty member also must commit to the process by: (1) careful and complete preparation for the classroom experience, (2) concern and attention to the student, and (3) striving to make the course a satisfying development experience. 
+My expectation is that each of you is a developing professional. As is the case in the workplace, each of you is ultimately responsible for your individual success. I am very interested and willing to facilitate this process both in the class as well as outside the class. Please communicate with me immediately, if you are having difficulty understanding the material or if you are having any issues that affect your ability to attend class and fully participate. Email is probably the best method. With a reasonable amount of effort, this course can be very enjoyable and thoroughly mastered.",
+train,lAOo3a6VRIQvYh69,summarization,What are you going to learn in this course?,"Long-term objectives of this course include developing analytical reasoning, critical thinking, complicated problem solving, logical argument, and other life skills.",fuzzy,80.0,2023_Chem122_syllabus::006,"~ $25 
+3) Scientific Calculator, 2 pencils with erasers (for exams) 
+4) The lab requires American Optical Safety Glasses #484A, Student Lab Notebook 
+Section 9: What will you learn in this course?
+
+In this class, you are not simply memorizing things, nor appreciating atoms. You will apply concepts of energy and structure to atoms, building up toward larger structures; along the way, youÕll develop transferable skills that are key to your success in your career. Learning chemistry is like learning a new language or sport; you play a significant role in your success in this class by practicing the new concepts or skills. This course's long-term goal is to grow analytical reasoning, critical thinking, complex problem solving, logical argument, and other life skills. In this class, we work on these skills using the language and chemistry concepts; these skills are transferable to any field. 
+Section 10: Academic Assessment (Grading) 
+Your performance in my class is as important to me as it is to you. We will use Exams, homework, labs, engagement, and in-person problem solving sessions. 
+Lecture surveys Problem Sets OWL Homework 250 400 250 10 % of the grade",
+val,6d833VlI5MEWNzYs,summarization,What are the deadlines for materials due in this course?,Online quiz-1 9/26 Online quiz-2 10/17 Online quiz-3 11/21 Online quiz-4 12/5,bm25_fallback,57.14285714285714,FS542_food chem2::008,"loss of funding, being placed on probation or suspension for a period of time, or being dismissed from the University. All students have the right of appeal through the Academic Honesty Board.
+
+Course Schedule: 
+Overall introduction 9/7 Minerals 9/9, 9/12 Vitamins 9/14, 9/16 Nutraceuticals 9/19, 9/22, 9/24 
+Online quiz-1 9/26 
+Colors 9/28, 9/30 Flavors 10/3, 10/5, 10/7 Preservatives 10/12, 10/14 
+Online quiz-2 10/17 
+Review for middle exam 10/19 
+Online Middle Exam 10/21 
+Stabilizers & thickeners & gelling agents 10/24, 10/26, Emulsifiers 10/28 Fat replacer 10/31 Flour treatment agents 11/2 
+In class group discussion on homework-1 11/4 (deadline 11/3, 11:59pm) 
+Processing aids 11/7 Pesticides in food 11/9, 11/14, 11/16 Organic food vs regular food 11/18 
+Online quiz-3 11/21 
+No class on 11/22 Food allergens 11/28 Engineered nanomaterials 11/30 Food adulteration 12/2 
+Online quiz-4 12/5 
+Review for final exam 12/7 
+In class bonus point presentation 12/9 (deadline 12/8, 11:59pm) 
+Final Exam University scheduled time: 
+12/19/2022, Monday 10:30AM -12:30PM 
+Make-up 
+The final exam will be open between 
+12/12/2022 10:10am to 12/14/22 10:10am (48 hours)",
+test,sy3LqX0V4mdUFZ4p,multi factual,What are the teaching and learning activities designed to facilitate the students in the course?,Lectures with the case study,bm25_fallback,67.85714285714286,BCH8016 Solid State Analysis (SYL) 012219 - revised::005,"solutions to real-life problems or new processes. 
+3. Teaching and Learning Activities (TLAs) 
+(TLAs designed to facilitate studentsÕ achievement of the CILOs.) 
+TLA Brief Description CILO No.
+
+Hours/week (if applicable) 
+1 2 3 4 
+Lectures (Fundamental) Explain the physical principles and design principles of instrument. ¥ ¥ 
+Lectures (Case Study) Review data in literatures. Understand the data interpretation and the correlation between structure and performance. ¥ ¥ ¥ ¥ 
+Presentation and Report Students will select a new technique for materials characterization, starting from the principles and instrumentation to applications. ¥ ¥ ¥ ¥
+
+4. Assessment Tasks/Activities (ATs) 
+(ATs are designed to assess how well the students achieve the CILOs.) 
+Assessment Tasks/Activities CILO No. Weighting* Remarks 
+1 2 3 4 
+Presentations ¥ ¥ ¥ ¥ 50% 
+Reports ¥ ¥ ¥ ¥ 50% 
+* The weightings should add up to 100%. 100%",
+test,u93LutYI2KXgqOrU,multi factual,How has the COVID-19 pandemic impacted this course?,"I acknowledge that students face all types of challenges in a given semester, not just COVID-19, and this may influence the decisions you make. At the same time, I firmly believe that flexibility with real-time instruction and opportunities for peer interactions are valuable activities for learning – and supported by data.",fuzzy,99.69135802469135,BIOCHEM 320 Syllabus SP23 2 Feb 2023::003,"schedule, lecture materials, etc.). Links to Echo360 (for lecture recordings and pre-recorded content), Zoom meetings, and MasteringChemistry (homework) are at the top of the Moodle Course page.
+
+Overview for Spring 2023: 
+In designing the course structure, I reflected on what we learned over the last three years about practices that effectively support student learning while providing flexibility. I acknowledge that students face all types of challenges in a given semester, not just COVID-19, and this may influence the decisions you make. At the same time, I firmly believe that flexibility with real-time instruction and opportunities for peer interactions are valuable activities for learning Ð and supported by data. And so, here I summarize the ways you will engage with your peers and the course concepts. 
+¥ 
+Course readings and videos will be digitally accessible.",
+train,1nBeiSdyJIN7wgwx,multi factual,How is my active participation in the labs determined?,The TAs and instructors are observing your preparation for and performance during labs and the course in general.,fuzzy,100.0,315 Lab Syllabus 22-01-11::042,"(10%) b. Quizzes (10)% 
+c. 
+Lab notebooks (15%)
+
+d. 
+Excels (35%) (lowest Excel dropped after completing all experiments)
+
+e. 
+Reports (30%) (lowest Report dropped after completing all experiments)
+
+Assignments 
+Participation: 
+Evaluation of participation for yourself and your peers is a very important skill to develop. It gives you practice for when you will have to do self-evaluations and reviews of employees in the future. It also gives you a voice as to how your group is functioning and if you want to change that. 
+There are two parts to participation: Self-Evaluation of Participation (75%) and Catme evaluations (25%). The TAs and instructors are observing your preparation for and performance during labs and the course in general. We are looking for on-time arrival to the lab and good cooperation with your group members, including helping to organize, perform, and document the experiments and contributing to the group written assignments. You will reflect on this yourself each week. 
+The Catme grade incorporates feedback from your group members, i.e., their evaluations of your participation.",
+train,T93JyW0ToMa8BGu5,multi factual,What will I miss if I miss the Week of November 8?,"November 8 – Quiz 9; Lecture 1) Moustakas-Verho JE, et al. 2014. The origin and loss of periodic patterning in the turtle shell. Development. 141(15):3033-9.",fuzzy,99.36305732484077,Biol582_2022_Syllabus::014|Biol582_2022_Syllabus::015,"Ð Quiz 8; Lecture 
+1) Thewissen JG. 2006. Developmental basis for hind-limb loss in dolphins and origin of the cetacean body plan. Proc Natl Acad Sci USA. 103(22):8414-8. 
+2) Kvon EZ, et al., 2016.
+
+Progressive Loss of Function in a Limb Enhancer during Snake Evolution. Cell. 167(3):633-642.e11. 
+Lab 7 [Morrill 343] Ð Individualization of the pharyngeal skeleton across fishes: Constraints on evolution? 
+WEEK 9: EXAM 2 & HOW THE BAT GOTS ITS WING 
+November 1 Ð Exam 2 (covering material from Oct. 6-27) November 3 Ð Lecture 
+1) Sears KE, et al. 2006. Development of bat flight: morphologic and molecular evolution of bat wing digits. Proc Natl Acad Sci USA. 103: 6581-6. 
+2) Booker BM, et al., 2016. Bat Accelerated Regions Identify a Bat Forelimb Specific Enhancer in the HoxD Locus. PLoS Genet. 2016 Mar 28;12(3):e1005738. 
+Lab 8 [Morrill 343] Ð Individualization of the pharyngeal skeleton across fishes: Constraints on evolution? 
+WEEK 10: HOW THE TURTLE GOT ITS SHELL & WHY PIGEONS ARE COOLER THAN YOU THINK! 
+November 8 Ð Quiz 9; Lecture 
+1) Moustakas-Verho JE, et al. 2014. The origin and loss of periodic patterning in the turtle shell. Development. 141(15):3033-9.
+---
+WHY PIGEONS ARE COOLER THAN YOU THINK! 
+November 8 Ð Quiz 9; Lecture 
+1) Moustakas-Verho JE, et al. 2014. The origin and loss of periodic patterning in the turtle shell. Development. 141(15):3033-9.
+
+November 10 Ð Quiz 10; Lecture 
+1) Shapiro MD, et al. 2013. Genomic diversity and evolution of the head crest in the rock pigeon. Science. 339(6123):1063-7. 
+2) Domyan ET, et al. 2016. Molecular shifts in limb identity underlie development of feathered feet in two domestic avian species. Elife. 5:e12115. 
+Lab 9 [Morrill 343] Ð Wrap-up data collection & Overview of data analysis and visualization 
+WEEK 11: EVOLUTIONARY MUTANT MODELS 
+November 15 Ð Quiz 11; Lecture 
+1) Albertson et al., 2009. Evolutionary mutant models for human disease. Trends Genet. 25(2):74-81. November 17 Ð Quiz 12; Lecture 
+1) Riddle et al., 2018. Insulin resistance in cavefish as an adaptation to a nutrient-limited environment. Nature. 555(7698):647-651. 
+Lab 10 [Morrill 343] Ð Discussion of class papers Ð Choosing your traits & navigating the primary literature 
+WEEK 12: NO CLASS -ENJOY THE BREAK!! 
+No Lab 
+WEEK 13: PIGMENTATION & DOGS 
+November 29 Ð Quiz 13; Lecture 
+1) Manceau M, et al. 2010.",
+val,gsdKvLcRohKJmypk,multi factual,Tell us the detail about exam 2?,Date is 4 Nov/friday,bm25_fallback,75.0,Syllabus Chem111-Fa22::013,"includes B, B+, and B-)
+
+¥ 
+C 70-79% (this scale includes C, C+, and C-)
+
+¥ 
+D 60-69% (this scale includes D and D+)
+
+¥ 
+You must have a grade of C-or better in this course (CHEM111) to take CHEM112.
+
+I care about your success! This course is taking part in the student success ""Early Alert"" initiative. You may receive an email from me and/or an academic advisor from the CNS Advising Center reaching out to you. Early Alert is designed to help you evaluate your current grades, study skills, and your class attendance so that you know if you are on the right track. If you need to make some changes, there are resources available to support your academic success. Check the ""how to get help"" section. 
+Evaluation and Assessment: 
+Mark your calendar for the following: 
+Total Points Date Chapters included Location Duration 
+Exam 1 100 pts 11 Oct/Tuesday Ch 1, Ch 2 and Ch3 *eExam in the general chemistry. I will provide you with a laptop to take the exam. 70 mins 
+Exam 2 100 pts 4 Nov/Friday Ch 4, Ch 6 and Ch7 Same as above 70 mins 
+Exam 3 100 pts 2 Dec/Friday Ch 8, Ch9 and Ch10 Same as above 70 mins 
+*Final 100 pts Check the Spire page Cumulative Same as above 70 or 90 mins to be determined.",
+val,Iq29nE8cEyf09OTS,multi factual,What are the credentials of the guest speakers?,"Director, Center for Government Excellence, Johns Hopkins University",fuzzy,100.0,Syllabus SPP 697 PM 2023 (clean)::038|Syllabus SPP 697 PM 2023 (clean)::039,"
+(Optional Supplemental Readings Can Be Found in Addendum G)
+
+Session 9 -Building Institutional Capacity to Ensure Sustainability 
+April 11 
+Session Co-Moderator: xxxxxxxx 
+Topics: 
+Part 1: Class discussion of reading assignments; Instructor Lecture on the different initiatives underway in government at all levels, and in the nonprofit sector, to help build institutional capacity for performance management writ large. 
+Part 2: Guest Speaker: xxxxxxxx, Director, Center for Government Excellence, Johns Hopkins University
+---
+nonprofit sector, to help build institutional capacity for performance management writ large. 
+Part 2: Guest Speaker: xxxxxxxx, Director, Center for Government Excellence, Johns Hopkins University
+
+Assignment to Be Completed Prior to Class: 
+Review required materials (see below). The readings describe selected elements of building institutional capacity to sustain performance management initiatives. Please drill down on areas that spark your interest and post your observations/ comments on Moodle by noon on the Friday before class (April 8). Your post should be about 250-300 words in length (equivalent to one page). Offer your comments on-line on the posts by two other classmates by 5:00 p.m. on Monday, the day before class. Posts and comments will serve as the basis for class discussion on the readings. Please be prepared.",
+val,rFplk5saBDTyBGKO,summarization,How many tests are required to be completed?,Tentative dates for quizzes are given in the course outline. Quizzes will be online through Carmen.,fuzzy,98.98989898989899,Syllabus_ISE4100_Au22_v3_redacted::011,"material. 
+Exams and quizzes: We will have one midterm exam and a comprehensive final exam. There will also be quizzes which include both the methodology part and the application (software) part.
+
+The midterm will be on Wednesday, October 12th, during class time. By the universityÕs Autumn 2022 Final Examination Schedule, the final exam will be Wednesday, December 14th, 10am-11:45am. Tentative dates for quizzes are given in the course outline. Quizzes will be online through Carmen, but both exams will be in-person. 
+Project: The course will have one project. You will be given the option of working on this project alone, or in groups of two. The project will include an interim report and a final report. The interim report is intended to make sure you are making progress towards team formation, task breakdown, and have done some initial work, and is to make sure we address any issues before we get too close to the final project deadline (this will be tentatively due Tuesday, November 22nd). The final report will be due shortly after the last day of class (tentatively, due Friday, December 9th).",
+val,E1U77Avm2zAfcde2,multi factual,What experience will we get by learning Stochastic modeling and simulation in this course?,Formulating an appropriate simulation model for a system and Implementing the model as a computer program,fuzzy,97.14285714285714,Syllabus_ISE4100_Au22_v3_redacted::003,"science, biology, finance, and public policy. Through this course, you will gain experience in: 
+¥ 
+Understanding the role of stochastic modeling and simulation in system (re-)design and optimization
+
+¥ 
+Planing and conducting data collection and analysis for discrete event simulation modeling
+
+¥ 
+Formulating an appropriate simulation model for a system
+
+¥ 
+Implementing the model as a computer program (in ARENA, as well as Excel, time-permitting)
+
+¥ 
+Evaluating and interpreting the output of the simulation
+
+¥ 
+Performing decision analytics by, e.g., making recommendations for system design and management based on the simulated model",
+train,2VLx7DAxfGXtsm5o,multi factual,What are the components of the grading system in this course and their respective weightage?,Exam (individual) 30%,fuzzy,100.0,FIN 408 Syllabus updated v2::004,"contributions.
+
+¥ 
+There will be one individual exam during the semester.
+
+¥ 
+I expect you to show up in all classes. Any need for absences should be pre-requested by e.mail to the instructor.
+
+¥ 
+For the class to be a success, I need your active participation. You are strongly encouraged to ask questions as we proceed through the material. Your class participation score will be based on my evaluation of your level of participation in-class activities and discussions. When final grades are determined, those students who made substantial contributions in class and were active in the course may get extra ÒbonusÓ points.
+
+Percentage 
+Exam (individual) 30% 
+Group assignments (group) 30% 
+Final group project (group) 25% 
+Peer evaluation (individual) 5% 
+Class participation (individual) 10%
+
+Grading Scale 
+A (93-100) B-(80-82) D+ (66-69) 
+A-(90-92) C+ (76-79) D (63-65) 
+B+ (86-89) C (73-75) D-(60-62) 
+B (83-85) C-(70-72) F (0-59)",
+test,sFLqc73WiFuySi8O,single factual,Are the exams open book or closed book?,"The exams are open-note, -book, -Blackboard, and -internet, but students cannot communicate with other people about the exam.",fuzzy,100.0,Syllabus_Spmgt461_DataAnalytics::023,"Data analysis project 
+Data are only helpful if they are analyzed, disseminated, consumed, understood, and appreciated. Students engage in that process through conducting their own data explorations.
+
+Students develop questions about sports and sport data, use input data and analytical techniques to find answers, and craft a narrative that is presented to the students during an in-class poster session. The goal is to Tell Me Something I Don't Know (TMSIDK), where ""me"" is actually ""other students in the class."" 
+Course Syllabus: Sport Data Analytics I 
+SportManagement461-01ÐSpring2023 
+Midterm and final exams 
+There are two exams during the term: the midterm exam and the final exam. You complete the tests on computers using software such as Excel. The exams are open-note, -book, -Blackboard, and -internet, but students cannot communicate with other people about the exam. Further specification is provided prior to the exams. 
+Study guides 
+There are no study guides for quizzes, exams, or any other type of summative evaluation. Completing classwork and homework assignments are the best preparation materials. 
+Student preparedness, engagement, and contributions to class",
+train,AVvmX0iP297KjJaU,multi factual,"What time and day are the office hours, and are there TA office hours that are separate? ","<PROF_FIRST_NAME>: Wed 3:30-4:30pm (Rice 403), Fri 2:00-2:30pm",fuzzy,100.0,"CS4501-001_ Privacy in the Internet Age, Fall 2021_1::000","CS4501-001: Privacy in the Internet Age, Fall 2021 
+Instructor: <PROF_FIRST_NAME> <PROF_LAST_NAME> TA: <TA_FIRST_NAME> <TA_LAST_NAME> (zf7ja), <TA_FIRST_NAME> <TA_LAST_NAME> (jrb2ub) Lecture time: 2:00-3:15pm Mondays and Wednesdays Location: Olsson 009 Office hours: 
+<PROF_FIRST_NAME>: Wed 3:30-4:30pm (Rice 403), Fri 2:00-2:30pm (Discord) <TA_FIRST_NAME>: TuTh 9:30-11:30am (Discord) <TA_FIRST_NAME>: Mon 3:30-4:30pm, Fri 1:00-2:00pm (Discord)
+
+Course Description 
+This course provides an in-depth look into privacy issues on the Internet and introduces privacy enhancing technologies. We will cover topics such as anonymous communications, traffic analysis and location privacy. We will also examine the trade-offs between security and privacy, and the interactions with other fields such as machine learning and policy.",
+test,jGIuheEhLUOmYy6F,multi factual,What does my paper need to have in it?,1) Introduction:,fuzzy,100.0,Legal 297BL Syllabus::004|Legal 297BL Syllabus::005,"are short (generally about 10 questions each) and are meant to test yourmastery of the information presented in the readings for a given week. The quizzes will be open for 20 minutes once you start.
+
+I recommend that you do not start the quiz until you have finished going over all the material for the week since you will likely not have enough time to be able to find theanswers as you go along. The quizzes will be available to take starting at 1:00PM on Thursday andmust be completed by 1:00PM on Friday of each week. In calculating your final quiz grade, I will drop your lowest 2 quiz grades. 
+Reform Paper (5% Proposal, 15% Paper) For your reform paper, you will identify and explain a legal activity, discuss one form of bias that might infiltrate that legal activity, and propose a solution for mitigating the bias. The purpose of thispaper is for you to apply the knowledge you have gained over the course of the semester to identify and remedy bias in the American legal system. 
+Your paper must be at least six full pages in length. It will consist of four main parts: 
+1) Introduction: The introduction will consist of two paragraphs (about 1-1 . pages).
+---
+legal system. 
+Your paper must be at least six full pages in length. It will consist of four main parts: 
+1) Introduction: The introduction will consist of two paragraphs (about 1-1 . pages).
+
+You will begin with an especially engaging opening paragraph regarding the legal activity and form of bias you aregoing to write about to draw the reader in. For instance, you might provide a brief example of a real-life story. Or you might ask the reader to imagine a situation. 
+The second paragraph will begin with two sentences that clearly state the legal activity you will write about, the form of bias you will discuss, and the proposed reform for mitigating this bias. This paragraph should also contain a discussion of why this legal activity is important and in need of reform. For example, if you were writing about racial disparities in traffic stops, your second paragraph might begin with something like this: ÒPeople of color are more frequently pulled over by police for traffic violations.",
+train,dHyO18t0r1fzIc81,summarization,How does Nutrition 130 meet the criteria for the BS designation of General Education?,The course should include critical thinking.,fuzzy,100.0,130 syllabus_2 S 2023::006,"and subsequent professi l ining. 
+. Careersandproduct ¥ 
+ona tra 
+ive lives 
+¥ 
+Community engagement and informed citizenship
+
+¥ 
+A diverse and rapidly changing world
+
+¥ 
+A lifetime of learning
+
+. 
+Nutrition 130 must meet certain criteria to meet the BS designation. The criteria and the means of addressing them in this class are listed below. 
+1. The course should cover the fundamental principles of science. 
+Nutrition 130 will cover the basic principles of the science of Nutrition as well as cover the anatomy and physiology of human digestive system. We will discuss the macro and micronutrients as well as relevant human disease states related to human nutrition. 
+2. The course should include critical thinking. 
+At various times throughout the semester students will be presented with an in-class writing prompt. These will ask you to reflect on information presented in the lecture and ask you to consider an implication or analysis based on this information. You will need to defend your opinion in this writing prompt. This is not an exam, and we will share opinions on the prompt during class.",
+val,1rxgNQfk2S7ecYev,yes/no,Are there assigned readings?,do assigned readings before class,fuzzy,100.0,Syllabus_Marine_Microbiome_2022_redacted::003|Syllabus_Marine_Microbiome_2022_redacted::004,"80-86=B, 77-79=C+; 70-76=C; 67-69=D+; 60-66=D; <60=F) 
+Oral presentation format: Each student will give three 30-min oral presentation to the class on an assigned paper followed by discussions.
+
+Presentations should focus on teaching the material to the class. Non-presenting students are required to read the articles before the student presentation and submit at least one question to the instructor before class. 
+5. Attendance Policy and Class Expectations: 
+¥ 
+attend every class period (prior approval or doctors excuse required for absences)
+
+¥ 
+come to class prepared to contribute and learn
+
+¥ 
+do assigned readings before class and take notes during class
+
+¥ 
+all cell phones should only be used for class-related activities
+---
+for absences)
+
+¥ 
+come to class prepared to contribute and learn
+
+¥ 
+do assigned readings before class and take notes during class
+
+¥ 
+all cell phones should only be used for class-related activities
+
+6. Office of Student Disability Services policy statement: 
+Any student with a documented disability should contact the Office of Student Disability Services at 803-777-6142 to make arrangements for appropriate accommodations. 
+7. Academic Integrity 
+Students are expected to follow the Carolinian Creed and to respect the dignity, rights, and property of others. 
+As a Carolinian ... 
+I will practice personal and academic integrity; I will respect the dignity of all persons; 
+2 
+I will respect the rights and property of others; I will discourage bigotry, while striving to learn from differences in people, ideas and opinions; I will demonstrate concern for others, their feelings, and their need for the conditions which support their work and development. 
+8. Caveats and Small Print 
+All materials generated for this class, which include but are not limited to syllabi, in-class materials, and exams, are copyrighted.",
+test,pDhnVGejtR9iDdfH,yes/no,Will I be able to take this class in the fall?,Spring 2023 BIOCHEM 320 Section 1 Elementary Biochemistry (3 credits),fuzzy,100.0,BIOCHEM 320 Syllabus SP23 2 Feb 2023::000,"Spring 2023 BIOCHEM 320 Section 1 Elementary Biochemistry (3 credits) 
+Location: Integrated Sciences Building (ISB) 135 Meeting times: T/Th from 8:30 Ð 9:45 am Instructor: Dr. <PROF_FULL_NAME>",
+test,ylfeJJoBp50TfEKD,summarization,How is the student contributions part of the grade determined?,"• Preparedness for class, evaluated by mechanisms such as… o Pop quizzes during class o Quizzes/ Questions that are part of online lessons o Instructor's judgment",fuzzy,98.76543209876543,Syllabus_Spmgt461_DataAnalytics::024,"exams, or any other type of summative evaluation. Completing classwork and homework assignments are the best preparation materials. 
+Student preparedness, engagement, and contributions to class
+
+Student engagement is an important part of this course. Each student is expected to actively contribute to the learning environment, and others in the class should be better off for having that student as a peer in the course. The score here includesÉ 
+¥ 
+Engagement during class time
+
+o 
+Attendance
+
+o 
+Focus on the current task and/or class session
+
+o 
+Active participation, such as through asking questions and helping classmates
+
+o 
+Grades reflect the quality of your contribution, not the quantity
+
+¥ 
+Preparedness for class, evaluated by mechanisms such asÉ
+
+o 
+Pop quizzes during class
+
+o 
+Quizzes/ Questions that are part of online lessons
+
+o 
+Instructor's judgment
+
+¥ 
+Contribution to group deliverables (as evaluated by the instructor and/or peers)",
+train,BKZvwtFeztglhf2N,summarization,What are the long-term goals for this course?,complex problem solving,fuzzy,100.0,2023_Chem122_syllabus::006,"~ $25 
+3) Scientific Calculator, 2 pencils with erasers (for exams) 
+4) The lab requires American Optical Safety Glasses #484A, Student Lab Notebook 
+Section 9: What will you learn in this course?
+
+In this class, you are not simply memorizing things, nor appreciating atoms. You will apply concepts of energy and structure to atoms, building up toward larger structures; along the way, youÕll develop transferable skills that are key to your success in your career. Learning chemistry is like learning a new language or sport; you play a significant role in your success in this class by practicing the new concepts or skills. This course's long-term goal is to grow analytical reasoning, critical thinking, complex problem solving, logical argument, and other life skills. In this class, we work on these skills using the language and chemistry concepts; these skills are transferable to any field. 
+Section 10: Academic Assessment (Grading) 
+Your performance in my class is as important to me as it is to you. We will use Exams, homework, labs, engagement, and in-person problem solving sessions. 
+Lecture surveys Problem Sets OWL Homework 250 400 250 10 % of the grade",
+train,1WVsYswyliL9UXMN,summarization,Why can't I post any of the class materials on Chegg?,"Except to the extent not protected by copyright law, any use, distribution or sale of such materials requires the permission of the instructor.",fuzzy,100.0,PH224_Syllabus_Spring23::017,"extraordinary circumstances that prevent them from submitting their final assignments before the end of the semester. Incomplete grades must be cleared within a month of the end of the semester.
+
+Copyright Protection 
+Many of the materials created for this course are the intellectual property of the course instructor. This includes, but is not limited to, the syllabus, lectures, class exercises, homework assignments, exams, and course notes. Except to the extent not protected by copyright law, any use, distribution or sale of such materials requires the permission of the instructor. Please be aware that it is a violation of university policy to reproduce, for distribution or sale, class lectures or class notes, unless the faculty member has explicitly waived copyright. This includes posting course materials, such as answer keys, to online forums and websites such as Course Hero and Chegg.",
+test,VZ5g4ngzOhN7WZju,multi factual,What building and room will office hours be held in?,Morrill II South,fuzzy,100.0,151 syllabus fall 2022 Rounds::003|151 syllabus fall 2022 Rounds::004,"
+¥ How to Sign Up For iClicker Reef:....................................................................................................... 14 
+¥ Course Description:
+
+In this first semester of college biology for life science majors you will begin by solving problems involving the basic biochemical units of life. From this we will move on to discussing cell to cell signaling, the cell cycle, and genetics. At all stages you will participate in problem solving, REEF questions and group discussions. The course is required for biology majors. (Gen.Ed. BS). 
+¥ Personnel 
+Instructor: 
+<PROF_FULL_NAME> Office: Morrill II South Room 354 Email: <PROF_EMAIL>
+
+Extra Help form the instructor: 
+Office Hours Check moodle
+---
+for biology majors. (Gen.Ed. BS). 
+¥ Personnel 
+Instructor: 
+<PROF_FULL_NAME> Office: Morrill II South Room 354 Email: <PROF_EMAIL>
+
+Extra Help form the instructor: 
+Office Hours Check moodle
+
+Course Personnel who can help you and when: 
+Graduate TAs: <TA_FULL_NAME> <TA_EMAIL> <TA_FULL_NAME> <TA_EMAIL> <TA_FULL_NAME> <TA_EMAIL> 
+Supplemental Instructor: 
+Undergraduate TAs: 
+<TA_FIRST_NAME> <TA_LAST_NAME> <TA_EMAIL> 
+<TA_FIRST_NAME> <TA_LAST_NAME> <TA_EMAIL> 
+<TA_FIRST_NAME> <TA_LAST_NAME> <TA_EMAIL> 
+<TA_FIRST_NAME> <TA_LAST_NAME> <TA_EMAIL> 
+<TA_FIRST_NAME> <TA_LAST_NAME> <TA_EMAIL> 
+<TA_FIRST_NAME> <TA_LAST_NAME> <TA_EMAIL> 
+<TA_FIRST_NAME> <TA_LAST_NAME> <TA_EMAIL> 
+<TA_FIRST_NAME> <TA_LAST_NAME> <TA_EMAIL> 
+<TA_FIRST_NAME> <TA_LAST_NAME> <TA_EMAIL> 
+<TA_FIRST_NAME> <TA_LAST_NAME> <TA_EMAIL>
+
+¥ Student Learning Objectives: 
+1. Illustrate through words and diagrams. 
+a. 
+How the structure and function of living organisms are derived from the properties of atoms and molecules.",
+train,r8voH0Y6rcTc1jy6,multi factual,What are the public health domains addressed in this course?,"Overview of Public Health – Public Health History, Core Public Health Concepts",fuzzy,98.71794871794873,PH224_Syllabus_Spring23::005,"set 1 
+4. Identify the major epidemiologic study designs and understand the strengths and limitations of these study designs for different applications ¥ In-class exercises ¥ Quizzes and Exams 
+5.
+
+Critically evaluate the strengths and limitations of epidemiologic reports, and draw appropriate inferences from epidemiologic data ¥ In-class exercises ¥ Problem Sets ¥ Final exam 
+6. Discuss the importance of epidemiology for informing scientific, ethical, economic, and political discussion of health issues, and in the development of public health recommendations ¥ In-class exercises ¥ Problem set 2 ¥ Exams
+
+Public Health Domains, Competencies, and Concepts addressed in this course 
+Domains: 
+¥ 
+Overview of Public Health Ð Public Health History, Core Public Health Concepts
+
+¥ 
+Role and Importance of Data in Public Health Ð Basic Concepts of Data Collection, Basic Methods of Data Collection, Basic Tools of Data Collection, Data Usage, Data Analysis, Evidence-based Approaches",
+train,UgJACrbdwTXyHMN2,summarization,What are the learning outcomes we get by doing this Cancer Biology course?,Analyze modern medicines critically and pinpoint any gaps.,bm25_fallback,51.72413793103448,Animlsci581 Syllabus-v4::003,"will include the experimental approaches, comparative approaches to understand the differences in mechanisms and signaling underlying the spectrum of cancers and subtypes, and interpretation of data.
+
+¥ 
+Understand pathways implicated in carcinogenesis from inherited genetic predisposition to cancers and contrast with effects of genetic variants identified in genome-wide association studies.
+
+¥ 
+Critically evaluate emerging therapies and propose strategies to address the limitations and gaps in present treatments strategies.",
+train,8HnKz0wka1Y96kx2,summarization,What can you tell me about the exams in the course and can they be made up?,Exams (2*10 = 20%),fuzzy,100.0,101-f22-syll::010|101-f22-syll::011,"writing a report on various aspects of it. The project will have three stages: an initial draft, peer review of writing, and a final draft that incorporates the feedback from the first two stages.
+
+3. 
+Group Problem Solving in Sections (10*1.5=15%): On most Fridays, in the discussion sec.tion you will do some group problem solving. You cannot make up missed discussion sections so donÕt miss them! The usual exceptions apply.
+
+4. 
+Exams (2*10 = 20%): There will be a in-class midterm exam on October 24 and an in-class final exam on December 12.
+---
+up missed discussion sections so donÕt miss them! The usual exceptions apply.
+
+4. 
+Exams (2*10 = 20%): There will be a in-class midterm exam on October 24 and an in-class final exam on December 12.
+
+Extra Credit: 2*5=10% We will make available extra credit opportunities in the form of an optional assignment during the semester and an additional experiment i.e. in addition to the re.quired experiment, you will also have the opportunity to receive extra credit by participating in a second experiment in the Department of Linguistics, which you can sign up for by going to 
+http://umassxling.sona-systems.com 
+Grading Scale: 
+100-92: A 91-89: A. 
+88-87: B+ 86-82: B 81-79: B. 
+78-77: C+ 76-72: C 71-69: C. 
+68-67: D+ 66-59: D 
+58-0: F",
+train,9aLDmItkrRwlKlXQ,yes/no,I'm an undergraduate. Is 12 pages an acceptable length for my final paper?,"The final paper option is expected to be roughly 10-15 pages (for undergraduates) or 15-30 pages (for graduate students), though those are only rough guidelines.",fuzzy,99.37888198757764,Syllabus_Grounding_S_2023::001,"Paper/Exam: 
+At the end of the semester you will have the option of either taking a take-home exam, or of writing a final paper. 
+The take-home exam option will consist of several essay prompts.
+
+If you choose to take the exam, IÕll send it to after the final class in the semester, and it will be due at the end of finals week. 
+The final paper option is expected to be roughly 10-15 pages (for un.dergraduates) or 15-30 pages (for graduate students), though those are only rough guidelines. The final paper will be due on June 31st.",
+test,4PRPAx6Jb91DI5RO,yes/no,Are there opportunities for extra credit in this course?,Four extra credit opportunities will be available during the semester.,fuzzy,100.0,BIOCHEM 320 Syllabus SP23 2 Feb 2023::019,"on the ones from the previous unit(s).
+
+¥ 
+A full credit make-up exam will be allowed only if the instructor is contacted before the start time; days and times for make-up exams are predetermined.
+
+¥ 
+At the end of the semester, the lowest exam grade will be replaced by the average of your highest and lowest exam grades. For example, if your low score was a 45% on Exam 2 and your high score was a 83% on Exam 4, then the average of these two scores is 64%. Thus, your score on Exam 2 will be replaced by the 64%.
+
+Extra Credit: 
+Four extra credit opportunities will be available during the semester. Three of these are exam reflections and the fourth is the end-of-course survey. Each one has a maximum value of 0.3 percentage points towards your final grade. Additional details will be provided as each assignment becomes available.",
+train,nOrJHy2hxFwCHtCH,summarization,Are students expected to attend labs past the posted 3 hour time frame?,Expect to work on labs and your project outside of schedule class time!,fuzzy,100.0,Syllabus_IntroGIS_Fall2022::011,"will progress synchronously per the calendar at the end of the syllabus Ð if you need deadlines to keep your motivated, use those as a guide. This means there are not late penalties in this course.
+
+It is my expectation that you will complete coursework in sequence, with a regular pace and rhythm, and not try to do it all in the last week of the semester. That will not turn out well for you. 
+Course incompletes will be handled on a case by case basis and will only be accepted with a clearly communicated plan for course completion. 
+Labs 
+Labs are an important and integral portion of the course. GIS requires both technical work and conceptual knowledge to function. Many of these labs will take longer than the three-hour session for which we are scheduled. 
+Expect to work on labs and your project outside of schedule class time! 
+Please use and schedule your time for the labs accordingly. While TAs have office hours as well to assist you, these are not meant as personal, one on one tutoring time. Please use your time to your advantage. 
+In past years, failure to complete labs in a structured manner has been the primary cause for poor performance in this class.",
+train,ke4tRts6jaq6DnQ0,multi factual,What are the different parts for the assessment of the final grade in the class,Final Presentation 50%,fuzzy,100.0,Syllabus-549::003,"capacities.
+
+3. 
+Calculate inelastic column buckling capacities.
+
+4. 
+Use FEM to calculate stability phenomena.
+
+5. 
+Use ABAQUS to model a structure.
+
+6. 
+Use ABAQUS to identify stability phenomena.
+
+Class Schedule: 
+Lectures, TT 2:30pm-3:45pm Midterm exam date on TBD No Final Exam. Conflicts must be addressed prior to the end of the second week of class. 
+Assessment Methods: StudentsÕ performance in the class will be assessed through midterm and final examinations, homework assignments, and in-class exercises. Solutions to the homework will be distributed. The final grade will be determined based on the following weighting: 
+Homework 50% 
+Final Presentation 50% 
+Academic Honesty: Students are subject to University policies regarding academic honesty. These policies are available at: 
+http://www.umass.edu/dean students/code conduct/acad honest.htm 
+Homework policies: 
+¥ 
+Homework is given each Thursday in class.
+
+¥ 
+Homework is due on the next Thursday at the beginning of the class.",
+train,cziY36oaqREfrYQS,summarization,How can I make sure that I'm keeping up with all the communication for the class and communicating effectively?,Be sure to check email and Blackboard every day.,fuzzy,100.0,Spring 2022 SCH-MGMT 697DS Data Science for Business Syllabus::010|Spring 2022 SCH-MGMT 697DS Data Science for Business Syllabus::011,"some ßexibility with your Þnal project. Some may choose to complete an exercise in which they pursue an area of interest using their own data or data derived from an internet source such as Kaggle.
+
+You will be asked to construct and interpret the results of a predictive model using the techniques covered in class while meeting certain requirements which will be explained at the time of the project introduction. One goal of this project is to develop a professional-looking product to serve as tangible evidence of your data analysis and interpretation abilities. 
+Late Policy Any work submitted after its deadline will automatically be given a grade of zero unless there has been communication between the student and instructor. Reasonable extensions of 1-2 days will nearly always be granted if arranged in advance. Assignments with deadlines prior to an exam will not be accepted after the exam due date under any circumstances. 
+General Class Expectations and Information 
+Communication Be sure to check email and Blackboard every day. If you email me, I will respond within 24 hours on weekdays and within 48 hours on weekends.
+---
+Class Expectations and Information 
+Communication Be sure to check email and Blackboard every day. If you email me, I will respond within 24 hours on weekdays and within 48 hours on weekends.
+
+In the rare case that you do not hear back from me within the expected time-frame, please feel free to email again. I will not use the messaging system in Blackboard. 
+Accommodation Statement The University of Massachusetts Amherst is committed to providing an equal educational opportunity for all students. If you have a documented physical, psychological, or learning disability on Þle with Disability Services (DS), you may be eligible for reasonable academic accommodations to help you succeed in this course. If you have a documented disability that requires an accommodation, please notify me within the Þrst two weeks of the semester so that we may make appropriate arrangements. For further information, please visit Disability Services (https://www.umass.edu/disability/)",
+train,hfl8HDlGS1GyC35q,single factual,Where are the in person Classroom Lectures located for this course?,In person Classroom Lectures in 225 Morrill III,fuzzy,100.0,GEOG468668syllabusGIS_2023::000,"Spring 2023 UMass Department of Geosciences 
+GEO 468/668: GIS and Spatial Analysis 3 cr 
+Schedule TuTh 11:30-12:45 In person Classroom Lectures in 225 Morrill III and Labs in 212 Morrill III Instructor <PROF_FULL_NAME>, Ph.D, <PROF_EMAIL>,Office hour Mon 10-11 Th 12:45-2:00 or by appointment TA <TA_FULL_NAME>, <TA_EMAIL>,Office hour Tue Wed 10-11 or by appointment 
+OBJECTIVES 
+This is an upper-level GIS course for students to obtain intermediate to advanced GIS skills to solve science and application problems. Extended from Introductory GIS, the course focuses on vector-and raster-based GIS techniques and spatial analysis. In addition, we will introduce the spatial statistics and geostatistical principles and tools. We will have the opportunities to work with model builder, which is a useful tool for creating your own models. Upon the completion of this course, students are expected to be able to: 
+¥ 
+Conduct geospatial analysis (vector and raster)",
+train,LhLDjGoTCR1zQ5FD,yes/no,Will there be a discussion session in the first week of class?,Discussion Sections: NO DISCUSSION WILL BE HELD DURING THE FIRST WEEK OF CLASS.,fuzzy,88.88888888888889,ResEcon-213-Fall-2022::003,"and quizzes in this course (described shortly) are given over the internet. In addition, data sets will be provided for statistical analyses that really cannot be completed on hand calculators.
+
+Course Schedule: I plan to quickly review chapters 8 and 9 (ÒSampling Distributions & EstimationÓ and ÒOne-Sample Hypothesis TestsÓ), which are prerequisites to this course. We will then cover chapters 10 Ð 13. PDFs of Lecture slides will be posted by topic on Moodle. WeÕll then spend 3-4 lectures on each subsequent chapter. The topics covered will include Hypothesis Testing (one and two sample), ANOVA, and Regression (simple and multiple). Textbook chapters covered are sections 8.1-8.5, 9.1-9.6, 10.1-10.7, 11.1-11.6, 12.1-12.9, 13.1-13.8. 
+Discussion Sections: Discussion sections will be hosted by the TA and will be used to guide your application of the methods and tools covered in class to analyze data. Each week the TA will review key terms and methods and illustrate data analysis using software, Excel. We will also use discussion sections to prepare you for the coming quizzes and exams using real data sets. NO DISCUSSION WILL BE HELD DURING THE FIRST WEEK OF CLASS.",
+test,sy3LqX0V4mdUFZ4p,multi factual,What are the teaching and learning activities designed to facilitate the students in the course?,Lectures for the fundamentals,bm25_fallback,68.96551724137932,BCH8016 Solid State Analysis (SYL) 012219 - revised::005,"solutions to real-life problems or new processes. 
+3. Teaching and Learning Activities (TLAs) 
+(TLAs designed to facilitate studentsÕ achievement of the CILOs.) 
+TLA Brief Description CILO No.
+
+Hours/week (if applicable) 
+1 2 3 4 
+Lectures (Fundamental) Explain the physical principles and design principles of instrument. ¥ ¥ 
+Lectures (Case Study) Review data in literatures. Understand the data interpretation and the correlation between structure and performance. ¥ ¥ ¥ ¥ 
+Presentation and Report Students will select a new technique for materials characterization, starting from the principles and instrumentation to applications. ¥ ¥ ¥ ¥
+
+4. Assessment Tasks/Activities (ATs) 
+(ATs are designed to assess how well the students achieve the CILOs.) 
+Assessment Tasks/Activities CILO No. Weighting* Remarks 
+1 2 3 4 
+Presentations ¥ ¥ ¥ ¥ 50% 
+Reports ¥ ¥ ¥ ¥ 50% 
+* The weightings should add up to 100%. 100%",
+test,UaiYr5DAXJx3UxvR,yes/no,Is there any makeups for homework?,There will be no makeups on homework,fuzzy,100.0,cs466_sp21_info_redacted::004|cs466_sp21_info_redacted::005,"1: Comp. NT 
+April. 6: PK Enc, HW5 out April. 8: PK Enc 
+April.
+
+13: PK Enc, HW5 in April. 15: PK Enc 
+April. 20: No class April. 22: Dig. Sig. 
+April. 27: Dig. Sig., HW6 out April. 29: Dig. Sig.
+
+May. 4: Overflow, HW6 in 
+This course syllabus provides a general plan for the course; deviations may be necessary. 
+1 
+Homework: There will be six homework assignments worth 100 points each. The assignments will be pencil-and-paper; there is no programming required. For the homeworks, you can work with one another as long as you explicitly list your collaborators for each problem. Additionally, you must write your final solutions by yourself, as if you are taking your exam. Failure to do so may result in a zero on the assignment. I will not take into account any material other than your written solution, such as program code, in your grade. It is highly recommended that you typeset your solutions in LATEX. A template will be provided. Messy or illegible writing will not receive any points. 
+Make-Up Policy: There will be no makeups on homework. To allow for excused absences, I will drop your lowest homework score. Makeups on an exam will be given at the discretion of the instructor.
+---
+
+Make-Up Policy: There will be no makeups on homework. To allow for excused absences, I will drop your lowest homework score. Makeups on an exam will be given at the discretion of the instructor.
+
+A legitimate and verifiable excuse is required. If the excuse is approved, the makeup will be given within one week of the missed test. 
+Exams: There will be comprehensive (up to that point in the class) 100 points midterm as well as a comprehensive (across the entire course) 200 points final exam. The midterm and final will be conducted via Gradesource. 
+Grades: Your raw score in the class is computed as .5 á HW/500 + .25 á M/100 + .25 á F/200 where HW is your total number of homework points, M is your points on the midterm, and F is your points on the final exam. Your grade will be no lower than the following cutoffs on the raw score: 
+.8 to 1 A 
+.6 to .799 B 
+.4 to .599 C 
+< .4 F",
+val,o4VJpdhXYI4MN3Rs,summarization,Can you give me some details about the writing workload required for this course?,"Reading Exercises (15%): There will be routine quizzes, writing assignments, and Moodle posts related to the reading for the day. Sometimes I will ask you to write a short piece or upload a Moodle post for the next class. I may also give out a reading quiz at the beginning of a class. You will not be able to make up the quiz if you are late or absent.",fuzzy,100.0,ENG 204 syllabus_FA 2021::005,"thoughtfully to discussions by talking and listening respectfully.
+
+¥ 
+Turning off or silencing your cell phone. Computers and other electronic equipment should be used for class purposes only.
+
+Reading Exercises (15%): There will be routine quizzes, writing assignments, and Moodle posts related to the reading for the day. Sometimes I will ask you to write a short piece or upload a Moodle post for the next class. I may also give out a reading quiz at the beginning of a class. You will not be able to make up the quiz if you are late or absent. 
+Discussion Questions & Facilitation (10%): You will sign up to come up with a discussion question based on the dayÕs reading(s) and post it on Moodle before the class meeting. Once in class, you will introduce and facilitate the discussion that results from the question. Your question should be about 100-words and be conducive to a discussion. Here is an example that is 103 words: 
+I am interested in how the simile of a child functions as a literary device in Bret HarteÕs 
+construction of his Chinese character Ah Sin in ÒPlain Language.Ó The narrator, James, describes",
+train,ViLRzwFC7QmlSmtG,multi factual,What dates are the 3 exams?,● Exam II - April 7th: Covers through Unit III,fuzzy,95.65217391304348,Most Recent P132 Syllabus - Spring 2022::042,"phenomena. The exams, therefore, will be problems you have not seen before. I want you to be able to use the ideas and reason as a physicist Ð not just memorize solutions to problems you have seen.
+
+Note the emphasis on in-class. Remember, homework gets you ready for quizzes which ensures you are ready for class which prepares you for exams. 
+Physics Department 16/26 University of Massachusetts, Amherst 2021 Back to Table of Contents
+
+How many exams will there be and what will they cover? 
+There will be three exams in this course 
+. 
+Exam I -February 15th: Covers Unit I
+
+. 
+Exam II -April 7th: Covers through Unit III
+
+. Exam III -During Finals TBD: Covers all material All exams are cumulative, but focus on the most recent material. Thus, Exam III will be essentially the same in form as the other two.",
+train,W2euNT4NdEs7B4Gm,summarization,"How do they evaluate the grading of this academic course?
+","Lecture surveys - 250, Problem Sets - 400, OWL Homework - 250 (10% of the grade).",fuzzy,82.89473684210526,2023_Chem122_syllabus::006,"~ $25 
+3) Scientific Calculator, 2 pencils with erasers (for exams) 
+4) The lab requires American Optical Safety Glasses #484A, Student Lab Notebook 
+Section 9: What will you learn in this course?
+
+In this class, you are not simply memorizing things, nor appreciating atoms. You will apply concepts of energy and structure to atoms, building up toward larger structures; along the way, youÕll develop transferable skills that are key to your success in your career. Learning chemistry is like learning a new language or sport; you play a significant role in your success in this class by practicing the new concepts or skills. This course's long-term goal is to grow analytical reasoning, critical thinking, complex problem solving, logical argument, and other life skills. In this class, we work on these skills using the language and chemistry concepts; these skills are transferable to any field. 
+Section 10: Academic Assessment (Grading) 
+Your performance in my class is as important to me as it is to you. We will use Exams, homework, labs, engagement, and in-person problem solving sessions. 
+Lecture surveys Problem Sets OWL Homework 250 400 250 10 % of the grade",
+train,aBjr9T3zHMTuQnZq,summarization,Is there a semester final exam at the end of the semester?,The final paper is due at the end of the semester.,bm25_fallback,74.0,Syllabus_209H_230301::009,"
+Students will work on a written report throughout the semester. A draft of the Introduction in the form of a literature review (4%) and the Methods (4%) will be submitted as the project progresses.
+
+c. 
+A rough draft of the full paper will be submitted for peer review. 2% of the grade will be granted for completing the peer review activity.
+
+d. 
+The final paper will be 25 pages or more (double-spaced, 12-point font size, 1 inch margins) following the APA guideline, submitted at the end of the semester (10%).
+
+e. 
+Each group will make a video presentation of their work (6%), which will be presented at the end of the semester. Each presentation is expected to be around 10 minutes long.
+
+f. 
+As the project progresses, students will have opportunities to evaluate peers on their contributions to teamwork. Summarized scores based on peer evaluation will make up 4% of the grade.",
+test,6qdywixPAVSALHfX,summarization,What does this course cover?,Approximation theory,fuzzy,100.0,num_analysis_redacted::000|num_analysis_redacted::001,"Math 651: Numerical Analysis I -Fall 2021 
+MoWe 8:40AM -9:45AM, LGRT 1234 
+Contact Information: 
+Professor: .PROF FIRST NAME..PROF LAST NAME. Office: LGRT 1442; Email: .PROF EMAIL. (preferred); Tel: .PHONE. Office Hours: MoWe 10AM -11:30AM or by appointment 
+Prerequisite: Knowledge of Math 523 and 235 (or 545) or permission of the instructor. Texts: The main text will be: An Introduction to Numerical Analysis, by Kendall E. Atkinson, 2nd edition, John Wiley & Sons. 
+Course Description: This is an introductory numerical analysis course for beginning graduate students from different disciplines. It covers a broad range of fundamental numerical methods for most common mathematical problems. There will be regular homeworks, exams and programming projects. Topics may include: 
+1. 
+Source of errors and their propagation
+
+2. 
+Root finding for nonlinear equations
+
+3. 
+Polynomial interpolation
+
+4. 
+Approximation theory
+
+5. 
+Numerical integration and differentiation
+---
+include: 
+1. 
+Source of errors and their propagation
+
+2. 
+Root finding for nonlinear equations
+
+3. 
+Polynomial interpolation
+
+4. 
+Approximation theory
+
+5. 
+Numerical integration and differentiation
+
+6. 
+Numerical methods for solving the initial value problems of ODEÕs
+
+7. 
+Direct and iterative methods for solving large linear systems
+
+Grading: The final grade will be calculated as follows: 
+¥ Homework Assignments, totaling 40% of grade. 
+There will be seven assignments. They all carry equal weights. Late homework will NOT be ac.cepted. For problems involving programming, source code should be sent to me as well. No need to print out the code. But a short explanation (conclusion/observation) should be included. Accepted programming languages: Fortran, C, C++, Python, Julia, Matlab. 
+¥ 
+In-class midterm exam: Ð 30% of grade. Date/time and topics covered will be announced in class.
+
+¥ 
+Final exam Ð 30% of grade.
+
+¥ 
+Grading scale:",
+train,1awK2w7h1AIt1GCO,yes/no,Does this class cover the Trump era tax act?,"We will review the not-so recently passed tax legislation, The Tax Cuts and Jobs Act of 2017 and other recently passed legislation.",fuzzy,100.0,Sch Mgmt 652 Syllabus - Fully OnLine::001|Sch Mgmt 652 Syllabus - Fully OnLine::002,"
+We will also be using the online tax research platform of Bloomberg Tax (BNA). I will enroll you in BNA. You will be assign a username and password for the website: https://www.bloombergtax.com.
+
+2. Access to the class site on Blackboard 
+COURSE DESCRIPTION: Students will have to opportunity to develop their tax research skills through practical exercises. The class will expose students to primary sources, including the Internal Revenue Code, Internal Revenue Service (IRS) regulations and the Court Cases, with sample case studies and the use of research and practice tools used by many tax practitioners. Students will also learn how to communicate the results of their tax research through various methods used by professionals. We will use BNA Tax to research various tax issues throughout the semester. Professionals and CPAÕs use this research site in practice. 
+We will also look at current topics and news in tax. There will be discussion about current tax trends and items in the news. We will review the not-so recently passed tax legislation, The Tax Cuts and Jobs Act of 2017 and other recently passed legislation.
+---
+will be discussion about current tax trends and items in the news. We will review the not-so recently passed tax legislation, The Tax Cuts and Jobs Act of 2017 and other recently passed legislation.
+
+Prerequisite: Sch Mgmt 736 Taxes and Business Decisions (may be waived in certain circumstances) 
+COURSE GOAL: Students will have an understanding of the role tax research plays in accounting firms, industry and with the IRS. Students will also understand the benefit and application of tax research applications and the role they play in tax research. 
+Students will partake in a tax research case that once complete will provide the student with a certificate in tax research issued from BNA Tax. 
+INSTRUCTIONAL METHOD AND COURSE INFORMATION:",
+test,pj6yXyI1A7Gbnqzy,summarization,What are the learning outcomes of this course?,Students will improve their writing abilities by explaining how they reasoned about computations in a series of logical steps.,bm25_fallback,73.80952380952381,Syllabus. Multivariable Calculus::017,"rates of change and cumulative change efficiently.
+
+¥ 
+Communication: Students will develop their writing skills by articulating their reasoning of computations through a sequence of logical steps.
+
+¥ 
+Contextualizing: Students will apply the theoretical concepts of calculus to real-world and theoretical problems, such as finding the position or distance traveled of an object moving in three dimensional space, or using density functions to calculate total mass, total charge, or total probability.",
+train,lt9OtmRIeptCgpb7,summarization,How much homework will I need to do in this class?,Group homework grades are closely tied to individual grade.,fuzzy,100.0,CS Syllabus for 568::003,"Exams will be based upon the readings and material presented in class. 
+Grading 
+Areas Percent of 
+Final Grade 
+Project 40% 
+Exam 30% 
+Reading Report 30% 
+& Class 
+Participation* 
+Total Points 100%
+
+*Note, 5% of your course grade will be based on the instructor'sÕ judgment of your level of learning , whether you have learned more or less than is reflected in the points you have earned. This judgment will be influenced by your class and group participation. Thus, regular attendance and active participation in group and class meetings is in your interest. 
+Converting group grades to individual grades 
+Group homework grades are closely tied to individual grade. For example, if the group grade is 25 points, each individual member is likely to receive 25 points. However, to avoid rewarding free riding, distinctions will be made among individuals. We will not have adequate personal information to distinguish among group members for group work. Therefore in assigning individual grades, private evaluations from all group members will be solicited at the end of the course.",
+train,nhy1WMnLTQCNe0Ok,summarization,Could you give me some details on the assignment late submission policy for this course?,Each student has one chance of late submission with no point deduction during the semester. Other late submission before late due date without advance permission by the instructor will cause a grade deduction.,fuzzy,100.0,GEOG468668syllabusGIS_2023::009,"email attachment or link to your shared document will not be considered for grading and meeting deadline. If you use Google document, you must download a copy in .docs or .pdf and upload to Moodle.
+
+3. 
+Assignment late submission policy Both due date and late due date are noted in each assignment. The late due date is normally 7 days after the due date. All exercises must be turned in by the hours the exercises are due. Each student has one chance of late submission with no point deduction during the semester. Other late submission before late due date without advance permission by the instructor will cause a grade deduction. No lab assignment will be accepted after one week following the due date unless arranged with the instructor before the deadline.
+
+4. 
+Missing mid-term project, final project presentation, final project report, or >=3 assignments will result in an F for the course, no matter what your final grade is.",
+test,CQOs1ISRXqyyNgQZ,summarization,What is the importance of Mid-terms in this class?,The two mid-term exams are not cumulative,fuzzy,100.0,151 syllabus fall 2022 Rounds::009|151 syllabus fall 2022 Rounds::010,"is a discussion forum that allows text, voice and video communication. It is free. In the context of this class you will use Discord to get answers to questions about the class and the content.
+
+You can also use it to collaborate with others in class on homework and quizzes. You can also use it to find people to study with. Finally you can use it DURING CLASS Ð to ask questions of me (<PROF_FIRST_NAME> that is). If you donÕt want to raise your hand, you can just post your question to the Òin classÓ questions channel. 
+¥ Find our class signup link on the top of the moodle page. 
+¥ Grading: 
+2 Exams 40 % (20% each) 1 Final Exam 24% Discussion problem sets 20% Wednesday Quizzes 15% 
+i> clicker cloud/REEF: 1% for attendance 
+Grade Scale A=93-100% C=73-76.9 % A-=90-92.9% C-=70-72.9 % B+=87-89.9 % D+=67-69.9 % B=83-86.9 % D=60-66.9 % B-=80-82.9 % F=0-59.9 % C+=77-79.9 % 
+Examinations: Two examinations will be held on 6 October and 10 November. A final exam will be held during finals period the date, time and room will be on spire. The two mid-term exams are not cumulative Ð you will be assessed on the material covered since the previous exam.
+---
+exam will be held during finals period the date, time and room will be on spire. The two mid-term exams are not cumulative Ð you will be assessed on the material covered since the previous exam.
+
+However often there is material you need to know from the previous session. Mid-terms are Thursday evenings at 7 PM. They are designed to take 1 hour, but you are given 2 hours. If you need longer because of disability accommodations, you will need to contact me. If you have a conflict with another classÕs exam we can provide an early exam IF the last digit of our spire number is HIGHER than theirs. The final exam is cumulative. 
+Make.up Exam Policy: Students with a valid excuse for missing an exam must present it to me before the exam. If the excuse is valid and verified, I will drop that exam. Students may do this only once in a semester. An exam missed without a valid excuse will be recorded as a zero. A schedule conflict is not a valid reason for missing an exam. 
+Exam Replacement: If you score higher on the final exam than on one of your mid-term exams, 
+the final exam score will replace that mid-term exam score. This is only true if you take both ¥ Exam 1: 75% ¥ Exam 2: 85%",
+test,boqSVVwZpk0mQN7l,summarization,What is the grading breakdown for this course?,Individual assignments 20%,fuzzy,88.46153846153845,MGMNT 462_ Syllabus - Spring 2023::016,"you miss classes due to illness (contact me). 
+Weekly Discussion Questions on BBL: By each Friday morning, I will post a discussion question on BBL based on the material covered in class that week.
+
+Students should briefly respond to the question by the following Monday by class time (12:20pm) on BBL. These are expected to be short (1-2 paragraphs) and should take 10-15 minutes to complete. There will be at least 10 total discussion questions and you can miss up to 3 posts and still get full credit (i.e. 7 total). 
+Assignments: There will be 2 individual assignments and 2 group assignments: 
+(1) Social entrepreneur profile 
+You will research and collect information about a social entrepreneur whose work you find exciting and inspiring. I will post a guide on BBL on what needs to be included in the write-up and the expected formatting. The assignment should be a maximum of two pages long, not counting a list of references. There will be an ÒAssignmentÓ link posted in the BBL folder for the date when it is due.",
+train,TVvXTRosEUnRWQJ5,multi factual,Which assignment is worth the most points?,Exams § Mid-term 1 (80 pts) § Mid-term 2 (80 pts) 160,bm25_fallback,52.83018867924528,MKTG 497G Customer Insight Syllabus S2023::017,"
+Group Research Project: 
+The culmination of the course will be a group research project. I will form teams based on student interests and experience in an effort to create well-rounded groups.
+
+Each project will involve identifying a research problem, proposing specific research questions, collecting and analyzing qualitative data, and creating actionable insights. Projects will be graded in five parts: 
+1. 
+Group project plan (10 pts)
+
+2. 
+Data collection and analysis report (50 pts)
+
+3. 
+Customer journey map (80 pts)
+
+4. 
+Executive summary (80 pts)
+
+5. 
+Class presentation (80 pts)",
+val,MthRyKO6z0cgurDH,multi factual,What topics will we be discussing in class from 9/23 through 9/30?,T 9/28 No-No Boy,fuzzy,100.0,ENG 204 syllabus_FA 2021::016,"of a EurasianÓ 
+Week 3: US Imperialism & Migration of Filipino Workers 
+Th 9/16 Geoffrey Dunn & Mark Shwartz, Dollar a Day Ten Cents a Dance (1984); Carlos Bulosan, ""The Story of a Letter"" (1946)
+
+Group presentation on Carlos Bulosan 
+T 9/21 Carlos Bulosan, Part 2 from America Is in the Heart (1946) 
+Weeks 4 Ð 5: Representations of Japanese American Internment during WWII 
+Th 9/23 John Okada, No-No Boy (1957)
+
+Group presentation on John Okada 
+T 9/28 No-No Boy Th 9/30 No-No Boy 
+Week 6: Between Two Empires and Patriarchy 
+T 10/5 Hisaye Yamamoto, ÒSeventeen Syllables,Ó ÒThe Legend of Miss SasagawaraÓ (1950s) Th 10/7 Yamamoto, ÒWilshire BusÓ 
+Weeks 7 Ð 8: Gender and the Construction of Asian American Identities 
+T 10/12 Maxine Hong Kingston, The Woman Warrior (1976) Ð ÒNo Name Woman,Ó ""White Tigers""",
+test,sxA20lyFJvUR8gM0,multi factual,How many exams will be conducted?,The midterm and final will be conducted via Gradesource,fuzzy,100.0,cs466_sp21_info_redacted::005,"
+Make-Up Policy: There will be no makeups on homework. To allow for excused absences, I will drop your lowest homework score. Makeups on an exam will be given at the discretion of the instructor.
+
+A legitimate and verifiable excuse is required. If the excuse is approved, the makeup will be given within one week of the missed test. 
+Exams: There will be comprehensive (up to that point in the class) 100 points midterm as well as a comprehensive (across the entire course) 200 points final exam. The midterm and final will be conducted via Gradesource. 
+Grades: Your raw score in the class is computed as .5 á HW/500 + .25 á M/100 + .25 á F/200 where HW is your total number of homework points, M is your points on the midterm, and F is your points on the final exam. Your grade will be no lower than the following cutoffs on the raw score: 
+.8 to 1 A 
+.6 to .799 B 
+.4 to .599 C 
+< .4 F",
+train,TVvXTRosEUnRWQJ5,multi factual,Which assignment is worth the most points?,Class Participation § Posted in two 50-point parts after each mid-term exam 100,bm25_fallback,56.96202531645569,MKTG 497G Customer Insight Syllabus S2023::010,"held on Tuesdays. These sessions will involve in-class data analysis or case study discussions. Specific instructions and materials for each lab will be provided during the class prior to the lab.
+
+Your preparation for and participation in lectures and labs is a key aspect of your learning and your grade. Not only will your preparation help you participate meaningfully in lectures and class exercises, but it also increases your ability to understand and remember the material we are learning and practicing. Based on my daily participation notes, I will assign grades for class participation after each mid-term exam. This allows me to grade holistically and account for student improvement and development over the course of the semester. A grading rubric below provides details about what I look for in class participation. 
+Class sessions may be recorded and posted for later viewing in the Course Blackboard site, but these recordings are not a substitute for in-class participation. Your voice and name may be included in these recordings as part of your participation. Do not share any portion of these videos outside of class, as that will be FERPA violation.",
+test,eDfBTrHW80UdzuhS,summarization,What are the requirements for the paper?,"4) Reform Proposal: In about two pages, you will present your reform proposal for mitigating the bias you have identified.",fuzzy,99.18032786885246,Legal 297BL Syllabus::008,"the legal activity you have identified? What evidence is there to suggest that bias has infiltrated the legal activity you have identified? What type of bias is it and why is this bias problematic?
+
+4) Reform Proposal: In about two pages, you will present your reform proposal for mitigating thebias you have identified. Be sure to address the following: How might you diminish or eliminate thebias you have identified? What actors are involved in regulating the act you have identified? What strategy do you think is the best way to get the actors involved in setting policy in this area to remedy the bias you have identified? 
+Students must submit a one-page PDF version of the proposal of the reform they plan to focus on and at least four relevant references on Moodle no later than 9:00PM on March 24th. In one (double-spaced) page, the proposal should address the following: 1) What legal activity are you planning to write about?; 2) What form of bias do you plan to write about?; 3) What reform do you plan torecommend? In addition, you need to submit four relevant references about bias in the legal activity you plan to write about.",

@@ -1,0 +1,15 @@
+# local environment
+.venv/
+.claude/
+__pycache__/
+.ipynb_checkpoints/
+
+# third-party dataset (clone it yourself, see README)
+data/raw/syllabusqa/
+
+# own documents: keep the folder, not the files
+data/raw/own_docs/*
+!data/raw/own_docs/.gitkeep
+
+# unrelated to this project
+8_sentiment_analysis.ipynb

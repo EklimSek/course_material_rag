@@ -1,0 +1,19 @@
+# Base: Anaconda Python 3.12 (venv created with --system-site-packages) provides pandas, scikit-learn, nltk.
+# GPU PyTorch first:  pip install torch --index-url https://download.pytorch.org/whl/cu124
+pandas
+scikit-learn
+nltk
+rapidfuzz
+rank_bm25
+sentence-transformers
+datasets
+transformers
+accelerate
+pypdf
+python-docx
+rouge-score
+bert-score
+tqdm
+matplotlib
+seaborn
+ipykernel

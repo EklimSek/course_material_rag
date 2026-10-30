@@ -9,6 +9,13 @@ The team is SEK Eklim, KEO Phlyna, REN Vireakyuth and CHHEOUN Chanvistar (AUPP).
 2. **Stage 2:** better retrieval without training: a reranker and hybrid search (BGE + BM25).
 3. **Stage 3:** QLoRA fine-tuning of the LLM on SyllabusQA RAG prompts, as the paper's SFT + RAG did. This is the only trained component, so it must not be dropped.
 
+**Direction extended (2026-10-30):** the project grows into a multi-turn educational chatbot over uploaded lecture PDFs, with short-term and long-term memory and the fine-tuned LLM from Stage 3. The approved design is in **`ARCHITECTURE.md`**; follow it, and treat its section 0 (decisions A1–A7) as the defaults until the team changes them. Key points:
+- The app runs CPU-only on 16 GB RAM (Qwen2.5-1.5B as a Q4 GGUF through `llama-cpp-python`). The GPU is only for QLoRA training and batch evaluation.
+- PyMuPDF extraction, **no OCR**. Pages with little or no text are flagged and reported, never silently accepted.
+- BGE-small for chunks and memories. ChromaDB has two collections, `lecture_chunks` and `user_memories`. SQLite is the source of truth.
+- Only lecture excerpts are citable. Memories and history go in separate prompt sections.
+- MVP = Phases 1–7 plus a basic Streamlit UI, using the base model. Fine-tuning (Phase 9) starts once the prompt format is frozen in Phase 6.
+
 The old retriever-training pipeline (src/, notebooks 00–07, silver qrels, TF-IDF/BM25 results, guides, `plan.md`) was moved to `archive/old_retriever_pipeline/` for reference only.
 
 ## Environment
@@ -60,8 +67,24 @@ The paper used BM25 with k = 5. Its human answers are "Yes"/"No" for yes/no ques
 - [ ] Stage 2: add a reranker and hybrid search.
 - [ ] Stage 3: QLoRA fine-tuning of the LLM.
 - [ ] Own documents, the Streamlit demo and the report.
+- [x] Architecture blueprint approved (`ARCHITECTURE.md`, 2026-10-30). No application code yet.
+- Chatbot roadmap (`ARCHITECTURE.md` §14):
+  - [ ] 1 Project setup
+  - [ ] 2 PDF extraction
+  - [ ] 3 Preprocessing and chunking
+  - [ ] 4 Embedding and ChromaDB
+  - [ ] 5 Basic RAG
+  - [ ] 6 Grounded answers and citations (freeze the prompt format)
+  - [ ] 7 Short-term memory (MVP checkpoint)
+  - [ ] 8 Long-term memory
+  - [ ] 9 QLoRA fine-tuning
+  - [ ] 10 Integration
+  - [ ] 11 Streamlit UI
+  - [ ] 12 Evaluation and optimization
+  - [ ] Own evaluation set: 50–100 questions with gold passages, built during Phases 2–5
 
 ## Conventions
-- Write code inline in notebook cells, not hidden in `.py` modules. Notebooks find the project root themselves, so they work from `notebooks/` or from the root.
+- **Experiments** (evaluation, dataset building, fine-tuning) are written inline in notebook cells, not hidden in `.py` modules. Notebooks find the project root themselves, so they work from `notebooks/` or from the root.
+- **The chatbot app** is the exception (decided 2026-10-30). It lives in the importable `chatbot/` package plus `app.py` and `pages/`, because Streamlit and the tests need importable code. See `ARCHITECTURE.md` §13.
 - Never tune on test. Model and checkpoint selection uses val only.
 - Write results to `results/` as CSV.

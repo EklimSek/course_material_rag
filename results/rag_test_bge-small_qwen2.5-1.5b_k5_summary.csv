@@ -1,12 +1,12 @@
 ,,questions,ROUGE-L,BERTScore,abstain rate,false abstain
-overall,overall,1103,0.315,0.602,0.278,0.248
-type,multi factual,158,0.356,0.683,0.025,0.025
-type,multi reasoning,158,0.127,0.484,0.525,0.525
-type,no answer,155,0.455,0.65,0.465,
-type,single factual,158,0.356,0.66,0.07,0.07
-type,single reasoning,158,0.135,0.506,0.506,0.506
-type,summarization,158,0.256,0.633,0.044,0.044
-type,yes/no,158,0.52,0.595,0.316,0.316
-class,explicit,474,0.41,0.646,0.137,0.137
-class,implicit,474,0.173,0.541,0.359,0.359
-class,insufficient info,155,0.455,0.65,0.465,
+overall,overall,35,0.262,0.582,0.286,0.3
+type,multi factual,5,0.23,0.628,0.2,0.2
+type,multi reasoning,5,0.053,0.484,0.6,0.6
+type,no answer,5,0.208,0.46,0.2,
+type,single factual,5,0.26,0.565,0.2,0.2
+type,single reasoning,5,0.068,0.471,0.6,0.6
+type,summarization,5,0.311,0.656,0.0,0.0
+type,yes/no,5,0.7,0.811,0.2,0.2
+class,explicit,15,0.397,0.668,0.2,0.2
+class,implicit,15,0.144,0.537,0.4,0.4
+class,insufficient info,5,0.208,0.46,0.2,

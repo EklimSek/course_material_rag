@@ -1,4 +1,7 @@
-run,split,prompt,few_shot,hash,questions,score,ROUGE-L,BERTScore,ROUGE-L raw,BERTScore raw,no-answer acc,false abstain,ROUGE-L explicit,ROUGE-L implicit,ROUGE-L insufficient,citation problems,tau,gated ROUGE-L,gated BERTScore,gated no-answer acc,gated false abstain,logged
-rag_val_bge-small_qwen2.5-1.5b_k5_v1_e48f1b93_n140,val,v1,False,e48f1b93,140,0.45,0.306,0.595,0.299,0.592,0.2,0.083,0.441,0.154,0.356,0.007,0.0,0.306,0.595,0.2,0.083,2026-11-16 14:50
-rag_val_bge-small_qwen2.5-1.5b_k5_v0_08cfc352_n140,val,v0,False,08cfc352,140,0.439,0.292,0.585,0.292,0.585,0.4,0.283,0.392,0.156,0.405,0.014,0.0,0.292,0.585,0.4,0.283,2026-11-15 17:51
-rag_val_bge-small_qwen2.5-1.5b_k5_v0_08cfc352,val,v0,False,08cfc352,957,0.463,0.318,0.607,0.317,0.606,0.519,0.262,0.409,0.16,0.523,0.02,0.0,0.318,0.607,0.519,0.262,2026-11-15 16:51
+run,split,prompt,few_shot,hash,questions,score,ROUGE-L,BERTScore,ROUGE-L raw,BERTScore raw,no-answer acc,false abstain,ROUGE-L explicit,ROUGE-L implicit,ROUGE-L insufficient,citation problems,tau,gated ROUGE-L,gated BERTScore,gated no-answer acc,gated false abstain,logged,yes/no acc,with reason,said No not NF
+rag_val_bge-small_qwen2.5-1.5b_k5_v2_d0c8dd7e_n140,val,v2,False,d0c8dd7e,140,0.453,0.298,0.609,0.284,0.602,0.35,0.1,0.392,0.167,0.407,0.0,0.0,0.298,0.609,0.35,0.1,2026-11-16 17:32,0.75,0.5,3.0
+rag_val_bge-small_qwen2.5-1.5b_k5_v1_e48f1b93_n140,val,v1,False,e48f1b93,140,0.45,0.306,0.595,0.299,0.592,0.2,0.083,0.441,0.154,0.356,0.007,0.0,0.306,0.595,0.2,0.083,2026-11-16 17:31,0.75,0.25,6.0
+rag_val_bge-small_qwen2.5-1.5b_k5_v0_08cfc352_n140,val,v0,False,08cfc352,140,0.439,0.292,0.585,0.292,0.585,0.4,0.283,0.392,0.156,0.405,0.014,0.0,0.292,0.585,0.4,0.283,2026-11-16 17:28,0.45,0.25,0.0
+rag_val_bge-small_qwen2.5-1.5b_k5_v3_e9cf28ee_n140,val,v3,False,e9cf28ee,140,0.433,0.275,0.592,0.269,0.588,0.2,0.058,0.351,0.172,0.354,0.0,0.0,0.275,0.592,0.2,0.058,2026-11-16 17:33,0.75,0.7,6.0
+rag_val_bge-small_qwen2.5-1.5b_k5_v4_93f9ffb7_n140,val,v4,False,93f9ffb7,140,0.412,0.249,0.574,0.249,0.58,0.4,0.225,0.295,0.151,0.406,0.0,0.0,0.249,0.574,0.4,0.225,2026-11-16 17:36,0.45,0.45,1.0
+rag_val_bge-small_qwen2.5-1.5b_k5_v0_08cfc352,val,v0,False,08cfc352,957,0.463,0.318,0.607,0.317,0.606,0.519,0.262,0.409,0.16,0.523,0.02,0.0,0.318,0.607,0.519,0.262,2026-11-15 16:51,,,

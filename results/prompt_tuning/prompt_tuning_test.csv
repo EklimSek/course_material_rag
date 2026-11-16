@@ -1,0 +1,2 @@
+run,split,prompt,few_shot,hash,questions,score,ROUGE-L,BERTScore,ROUGE-L raw,BERTScore raw,no-answer acc,false abstain,ROUGE-L explicit,ROUGE-L implicit,ROUGE-L insufficient,citation problems,yes/no acc,with reason,said No not NF,tau,gated ROUGE-L,gated BERTScore,gated no-answer acc,gated false abstain,logged
+rag_test_bge-small_qwen2.5-1.5b_k5_v4_93f9ffb7,test,v4,False,93f9ffb7,1103,0.439,0.28,0.599,0.28,0.602,0.387,0.149,0.304,0.213,0.41,0.0,0.658,0.722,19,0.0,0.28,0.599,0.387,0.149,2026-11-16 22:26

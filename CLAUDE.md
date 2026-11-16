@@ -42,7 +42,7 @@ All code is written **inline in the notebook cells**, which the team runs themse
 
 | Notebook | What it does | Output |
 |---|---|---|
-| `01_baseline_rag_syllabusqa.ipynb` | **Stage 1.** Chunks the syllabi (1,000 / 200), embeds them with BGE, takes the top-5 chunks from the question's own syllabus, answers with Qwen 1.5B (greedy, max 256 tokens, batched, resumable), then scores ROUGE-L and BERTScore (`deberta-xlarge-mnli`, as in the paper) plus no-answer accuracy and the false-abstain rate. Compares the scores with the paper's Table 4 | `results/rag_<split>_<run>.csv`, `_scored.csv`, `_summary.csv`, `comparison_with_paper_*.csv` |
+| `01_baseline_rag_syllabusqa.ipynb` | **Stage 1.** Chunks the syllabi (1,000 / 200), embeds them with BGE, takes the top-5 chunks from the question's own syllabus, answers with Qwen 1.5B (greedy, max 256 tokens, batched, resumable), then scores ROUGE-L and BERTScore (`deberta-xlarge-mnli`, as in the paper) plus no-answer accuracy and the false-abstain rate. Compares the scores with the paper's Table 4 | `results/answers/rag_<split>_<run>.csv`, `results/scored/…_scored.csv`, `results/summaries/…_summary.csv`, `results/comparison_with_paper/`, `results/prompt_tuning/` |
 
 ### Paper reference (Table 4, test set)
 | Model | ROUGE-L | BERTScore |
@@ -62,8 +62,16 @@ The paper used BM25 with k = 5. Its human answers are "Yes"/"No" for yes/no ques
   - No-answer accuracy is 0.465.
   - The false-abstain rate is **0.248**: Qwen refuses about half of the reasoning questions.
   - About 44% of the ROUGE comes from yes/no and no-answer questions, whose human answers are very short. Without them, ROUGE-L is 0.246.
-  - Results are in `results/rag_test_bge-small_qwen2.5-1.5b_k5_*.csv`.
-- [ ] Do any prompt tuning on **val**, never on test.
+  - Results are in `results/<type>/rag_test_bge-small_qwen2.5-1.5b_k5*.csv`.
+- [x] **Full val run, v0 prompt (957 questions):** ROUGE-L 0.318, BERTScore 0.607, no-answer accuracy 0.519, false abstain 0.262 (`results/<type>/rag_val_bge-small_qwen2.5-1.5b_k5_v0_08cfc352*`).
+- [x] **Prompt-tuning setup in notebook 01 (2026-11-15).**
+  - Prompt versions v0–v3 plus optional few-shot from train (section 5).
+  - The run name includes a hash of the prompt and settings. Trial runs save scores with a `_n140` suffix.
+  - `postprocess()` adds code guardrails (section 8).
+  - The retrieval-score gate is in section 12. It doesn't help with BGE-small: the median top-1 score is 0.66 for answerable questions vs 0.62 for no-answer ones.
+  - Runs are logged to `results/prompt_tuning/prompt_tuning_val.csv` (section 13), and `data/prompts/rag_prompt_<v>.json` is the freeze (section 14).
+  - The dev baseline (v0, 140 questions) is logged.
+- [ ] Run v1–v3 (+ few-shot) on 140 val questions, confirm the winner on full val, freeze it, then run test once. The Stage 3 data must load the frozen JSON.
 - [ ] Stage 2: add a reranker and hybrid search.
 - [ ] Stage 3: QLoRA fine-tuning of the LLM.
 - [ ] Own documents, the Streamlit demo and the report.
@@ -87,4 +95,10 @@ The paper used BM25 with k = 5. Its human answers are "Yes"/"No" for yes/no ques
 - **Experiments** (evaluation, dataset building, fine-tuning) are written inline in notebook cells, not hidden in `.py` modules. Notebooks find the project root themselves, so they work from `notebooks/` or from the root.
 - **The chatbot app** is the exception (decided 2026-10-30). It lives in the importable `chatbot/` package plus `app.py` and `pages/`, because Streamlit and the tests need importable code. See `ARCHITECTURE.md` §13.
 - Never tune on test. Model and checkpoint selection uses val only.
-- Write results to `results/` as CSV.
+- Write results to `results/` as CSV, one folder per file type:
+  - `answers/`: raw model answers, which are also the resume cache.
+  - `scored/`: per-question scores.
+  - `summaries/`: overall and per-type tables.
+  - `comparison_with_paper/`.
+  - `prompt_tuning/`: one row per run.
+  - A new kind of output gets its own folder (e.g. `training/`).

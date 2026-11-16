@@ -1,0 +1,15 @@
+model,group,ROUGE-L,BERTScore
+LLaMA-2-7B,Zero-shot,0.086,0.476
+LLaMA-2-13B,Zero-shot,0.083,0.475
+LLaMA-2-70B,Zero-shot,0.09,0.485
+LLaMA-2-7B + RAG,Zero-shot + RAG,0.111,0.488
+LLaMA-2-13B + RAG,Zero-shot + RAG,0.119,0.497
+LLaMA-2-70B + RAG,Zero-shot + RAG,0.146,0.52
+LLaMA-2-7B + SFT,SFT,0.25,0.585
+LLaMA-2-13B + SFT,SFT,0.269,0.614
+LLaMA-2-7B + SFT + RAG,SFT + RAG,0.405,0.674
+LLaMA-2-13B + SFT + RAG,SFT + RAG,0.429,0.702
+LLaMA-2-13B + SFT + RAG + CoT,SFT + RAG,0.429,0.702
+GPT-4 + Retrieval Assistant*,GPT-4,0.26,0.593
+Human*,Human,0.419,0.684
+"Qwen2.5-1.5B + BGE RAG (ours, prompt v2, val, n=957)",Zero-shot + RAG,0.309,0.6129999756813049

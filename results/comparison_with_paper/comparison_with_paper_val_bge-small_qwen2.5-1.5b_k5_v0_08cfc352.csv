@@ -12,4 +12,4 @@ LLaMA-2-13B + SFT + RAG,SFT + RAG,0.429,0.702
 LLaMA-2-13B + SFT + RAG + CoT,SFT + RAG,0.429,0.702
 GPT-4 + Retrieval Assistant*,GPT-4,0.26,0.593
 Human*,Human,0.419,0.684
-"Qwen2.5-1.5B + BGE RAG (ours, test, n=35)",Zero-shot + RAG,0.262,0.5820000171661377
+"Qwen2.5-1.5B + BGE RAG (ours, prompt v0, val, n=957)",Zero-shot + RAG,0.318,0.6069999933242798

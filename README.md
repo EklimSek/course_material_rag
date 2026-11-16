@@ -11,7 +11,12 @@ A student asks a question about a course syllabus. The system retrieves the rele
 | Paper: LLaMA-2-70B + RAG, zero-shot | 0.146 | 0.520 |
 | **Ours: BGE-small + Qwen2.5-1.5B, k = 5** | **0.315** | **0.602** |
 
-The full outputs are in `results/`. You can open the CSVs without running anything.
+The full outputs are in `results/`, and you can open the CSVs without running anything. Each kind of file has its own folder:
+- `summaries/`: the score tables.
+- `answers/`: the model's answers.
+- `scored/`: each answer with its scores.
+- `comparison_with_paper/`: our scores next to the paper's.
+- `prompt_tuning/`: the log of prompt experiments.
 
 ## Setup (Windows, once)
 

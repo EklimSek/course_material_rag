@@ -1,0 +1,4 @@
+run,split,prompt,few_shot,hash,questions,score,ROUGE-L,BERTScore,ROUGE-L raw,BERTScore raw,no-answer acc,false abstain,ROUGE-L explicit,ROUGE-L implicit,ROUGE-L insufficient,citation problems,tau,gated ROUGE-L,gated BERTScore,gated no-answer acc,gated false abstain,logged
+rag_val_bge-small_qwen2.5-1.5b_k5_v1_e48f1b93_n140,val,v1,False,e48f1b93,140,0.45,0.306,0.595,0.299,0.592,0.2,0.083,0.441,0.154,0.356,0.007,0.0,0.306,0.595,0.2,0.083,2026-11-16 14:50
+rag_val_bge-small_qwen2.5-1.5b_k5_v0_08cfc352_n140,val,v0,False,08cfc352,140,0.439,0.292,0.585,0.292,0.585,0.4,0.283,0.392,0.156,0.405,0.014,0.0,0.292,0.585,0.4,0.283,2026-11-15 17:51
+rag_val_bge-small_qwen2.5-1.5b_k5_v0_08cfc352,val,v0,False,08cfc352,957,0.463,0.318,0.607,0.317,0.606,0.519,0.262,0.409,0.16,0.523,0.02,0.0,0.318,0.607,0.519,0.262,2026-11-15 16:51

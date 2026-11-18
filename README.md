@@ -78,6 +78,41 @@ Both looked like instruction problems, so we tried fixing the prompt before movi
 | v3 | 30% of yes/no questions were refused, and answers gave no reason | "Yes."/"No." plus one short reason | Reasons on 70% of yes/no answers, but it answered 16 of 20 unanswerable questions, 6 of them with "No". **Rejected.** |
 | v4 | v3 treated "the syllabus doesn't mention it" as "No" | "No" only when the syllabus says no; otherwise "No/insufficient information"; never answer with a related fact about something else | Passed the floor on 140 questions. **Chosen.** |
 
+**Before vs after: real examples**
+
+These are real answers from the 140 val questions. "Human" is the answer written in the SyllabusQA dataset.
+
+*v1: stop refusing answers that can be worked out*
+> **Q:** Do I have to have taken MATH 101 before taking this class?
+> **Human:** No, you only need have taken Math 132 before this class.
+> **Before (v0):** No/insufficient information ❌ *(the syllabus lists Math 132, so the answer can be worked out)*
+> **After (v1):** No ✅
+
+The side effect, and the reason v1 was rejected:
+> **Q:** Can i use radium watches on the lab? *(the syllabus never mentions this)*
+> **Before (v0):** No/insufficient information ✅
+> **After (v1):** No. ❌ *(invented)*
+
+*v2: complete sentences instead of fragments*
+> **Q:** what are the total points given to exam1?
+> **Before (v1):** 100 pts
+> **After (v2):** Exam 1 is worth 100 points. ✅
+
+*v3: yes/no with a reason*
+> **Q:** Is this course offered during the Spring semester of 2023?
+> **Before (v0):** Yes *(correct, but no reason, so the student can't check it)*
+> **After (v3):** Yes. The course description states it is offered in the Spring, 2023. ✅
+
+*v4: "No" is not the same as "not mentioned"*
+> **Q:** Is this class graded on a curve? *(the syllabus never mentions a curve)*
+> **Before (v3):** No. ❌ *(a made-up policy)*
+> **After (v4):** No/insufficient information. ✅
+
+*v4 is not perfect: a remaining failure for Stage 3*
+> **Q:** Do we need a cell phone?
+> **Human:** Yes
+> **v4:** No. ❌
+
 **Why v4 over v0 and v2 (full val, 957 questions)**
 - **Reasoning questions improved.** Wrong refusals fell from 57% to 41% for single reasoning and from 52% to 29% for multi reasoning, with a higher BERTScore. Factual and summarization answers stayed the same.
 - **The lower overall score is a style penalty.** It comes almost entirely from yes/no questions, where "Yes. [reason]" is compared with a bare human "Yes".

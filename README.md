@@ -80,38 +80,18 @@ Both looked like instruction problems, so we tried fixing the prompt before movi
 
 **Before vs after: real examples**
 
-These are real answers from the 140 val questions. "Human" is the answer written in the SyllabusQA dataset.
+These are real answers from the 140 val questions. "Human" is the answer written in the SyllabusQA dataset. Questions are quoted exactly, typos included.
 
-*v1: stop refusing answers that can be worked out*
-> **Q:** Do I have to have taken MATH 101 before taking this class?
-> **Human:** No, you only need have taken Math 132 before this class.
-> **Before (v0):** No/insufficient information ❌ *(the syllabus lists Math 132, so the answer can be worked out)*
-> **After (v1):** No ✅
+| Version | What it fixes | Question | Human answer | Before | After | Result |
+|---|---|---|---|---|---|---|
+| **v1** | Refusing answers that can be worked out | Do I have to have taken MATH 101 before taking this class? | No, you only need have taken Math 132 before this class. | **v0:** No/insufficient information ❌ | **v1:** No ✅ | Fixed: the syllabus lists Math 132, so the answer can be worked out |
+| **v1** (side effect) | – | Can i use radium watches on the lab? | No/insufficient information | **v0:** No/insufficient information ✅ | **v1:** No. ❌ | Broken: an invented answer, so v1 was **rejected** |
+| **v2** | Fragments instead of sentences | what are the total points given to exam1? | The total points given to exam1 is 100 points. | **v1:** 100 pts ⚠️ | **v2:** Exam 1 is worth 100 points. ✅ | Fixed: a complete sentence |
+| **v3** | Yes/no with no reason | Is this course offered during the Spring semester of 2023? | Yes | **v0:** Yes ⚠️ | **v3:** Yes. The course description states it is offered in the Spring, 2023. ✅ | Fixed: the student can see why |
+| **v4** | Saying "No" when the syllabus is silent | Is this class graded on a curve? | No/insufficient information | **v3:** No. ❌ | **v4:** No/insufficient information. ✅ | Fixed: no made-up policy |
+| **v4** (still wrong) | – | Do we need a cell phone? | Yes | – | **v4:** No. ❌ | Not fixed: left for Stage 3 |
 
-The side effect, and the reason v1 was rejected:
-> **Q:** Can i use radium watches on the lab? *(the syllabus never mentions this)*
-> **Before (v0):** No/insufficient information ✅
-> **After (v1):** No. ❌ *(invented)*
-
-*v2: complete sentences instead of fragments*
-> **Q:** what are the total points given to exam1?
-> **Before (v1):** 100 pts
-> **After (v2):** Exam 1 is worth 100 points. ✅
-
-*v3: yes/no with a reason*
-> **Q:** Is this course offered during the Spring semester of 2023?
-> **Before (v0):** Yes *(correct, but no reason, so the student can't check it)*
-> **After (v3):** Yes. The course description states it is offered in the Spring, 2023. ✅
-
-*v4: "No" is not the same as "not mentioned"*
-> **Q:** Is this class graded on a curve? *(the syllabus never mentions a curve)*
-> **Before (v3):** No. ❌ *(a made-up policy)*
-> **After (v4):** No/insufficient information. ✅
-
-*v4 is not perfect: a remaining failure for Stage 3*
-> **Q:** Do we need a cell phone?
-> **Human:** Yes
-> **v4:** No. ❌
+✅ correct  ⚠️ correct but not helpful enough  ❌ wrong
 
 **Why v4 over v0 and v2 (full val, 957 questions)**
 - **Reasoning questions improved.** Wrong refusals fell from 57% to 41% for single reasoning and from 52% to 29% for multi reasoning, with a higher BERTScore. Factual and summarization answers stayed the same.

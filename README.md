@@ -49,6 +49,47 @@ Notebook sections 12–14 are the tuning tools:
 - **13, run log and selection rule:** `results/prompt_tuning/`.
 - **14, prompt freeze:** Stage 3 loads it.
 
+### Why we made each decision
+
+**Why tune the prompt at all.** The first full test run with v0 showed two problems:
+- The model refused 25% of answerable questions, including about half of the reasoning questions.
+- Yes/no answers were a bare "Yes"/"No" with no explanation, which is not much help to a student.
+
+Both looked like instruction problems, so we tried fixing the prompt before moving on to training.
+
+**How we tested fairly**
+
+| Decision | Why |
+|---|---|
+| Tune on **val** only, run **test** once at the end | Choosing a prompt by its test score would make the test result meaningless. The notebook blocks test runs unless the prompt is frozen. |
+| Quick runs on **140 val questions** (20 per type), then confirm on the full val split | One full val run takes about 25 minutes, and a 140-question run takes about 4. This let us try many versions quickly with every question type covered equally. |
+| Each version adds **one change** to the one before | So we can tell which change caused which effect. |
+| A **hash of the prompt and settings** in every result file name | An earlier 35-question run had overwritten the full test results. With the hash, a new prompt always writes a new file and old answers are never reused by mistake. |
+| Results sorted into **folders by file type** | Prompt tuning created many files per run, and one flat folder became hard to read. |
+| **No-answer floor**: a version may not be more than 0.03 below v0 on no-answer accuracy | v1 showed that a prompt can raise its score by never refusing, which means inventing answers to questions the syllabus doesn't answer. The floor stops this from looking like a win. |
+| Track **yes/no accuracy, "with reason" and "said No"** separately | ROUGE punishes the reasons we wanted, so we needed measures that show whether the yes/no goal was met. |
+
+**Why each prompt version**
+
+| Version | What we saw before it | What we changed | What happened |
+|---|---|---|---|
+| v1 | Qwen answered "not found" to *"Do I need MATH 101?"* when the syllabus listed Math 132. The answer had to be worked out, not copied. | Allowed answers that are worked out from rules and dates. | Wrong refusals fell from 28% to 8%, but no-answer accuracy fell from 0.40 to 0.20. **Rejected.** |
+| v2 | Answers like "10%", answers starting with "[3]" and long copied passages | Complete sentences, citations at the end, no long quotes | Best score, but it still invented answers (no-answer accuracy 0.35, below the floor). |
+| v3 | 30% of yes/no questions were refused, and answers gave no reason | "Yes."/"No." plus one short reason | Reasons on 70% of yes/no answers, but it answered 16 of 20 unanswerable questions, 6 of them with "No". **Rejected.** |
+| v4 | v3 treated "the syllabus doesn't mention it" as "No" | "No" only when the syllabus says no; otherwise "No/insufficient information"; never answer with a related fact about something else | Passed the floor on 140 questions. **Chosen.** |
+
+**Why v4 over v0 and v2 (full val, 957 questions)**
+- **Reasoning questions improved.** Wrong refusals fell from 57% to 41% for single reasoning and from 52% to 29% for multi reasoning, with a higher BERTScore. Factual and summarization answers stayed the same.
+- **The lower overall score is a style penalty.** It comes almost entirely from yes/no questions, where "Yes. [reason]" is compared with a bare human "Yes".
+- **v2 vs v4.** v2 was slightly better on answerable questions, but v4 correctly refused about 6 more unanswerable questions. For a student assistant, a made-up deadline or policy does more harm than "not found".
+- **Honest note.** On full val, v4 missed the no-answer floor by one question (65/135 vs 66), so choosing it over v0 was a judgement call for the yes/no goal, not a strict pass of the rule.
+
+**Other decisions**
+- **Retrieval-score gate turned off (τ = 0).** We tried it because the model invents answers to unanswerable questions. But the BGE-small best-chunk score is almost the same for answerable (0.66) and unanswerable (0.62) questions, so any cut-off blocks good questions as well. We will retry it with reranker scores in Stage 2.
+- **Prompt frozen to a JSON file.** Stage 3 fine-tunes Qwen on this exact prompt. If the prompt changed later, the model would see inputs it was never trained on. Loading the file, instead of copying the text, keeps training and inference identical.
+- **Few-shot examples built but not used.** They make every prompt longer and slower. We stopped once v4 met the goal, and few-shot can still be tried before Stage 3 starts.
+- **Stopped prompt tuning after v4.** Five versions moved the score by only about 0.02. The remaining weak spots, reasoning and unanswerable questions, are what fine-tuning (Stage 3) fixes. In the paper, fine-tuning raised ROUGE-L from 0.146 to 0.429.
+
 The full outputs are in `results/`, and you can open the CSVs without running anything. Each kind of file has its own folder:
 - `summaries/`: the score tables.
 - `answers/`: the model's answers.

@@ -1,0 +1,165 @@
+Fall 2026 Semester
+
+ITM 454-Natural Language Processing
+
+Final Project
+
+Final Project Guidelines
+
+Objective:
+
+The final project is designed to provide students with hands-on experience applying
+Natural Language Processing concepts and techniques to solve real-world problems.
+
+Learning Objectives:
+
+By completing this project, students will demonstrate their ability to:
+
+- Apply fundamental NLP techniques including text preprocessing, tokenization,
+and normalization
+- Implement Machine Learning approaches for NLP tasks
+- Analyze and implement advanced NLP concepts including language models,
+embeddings, and neural networks
+- Design and develop practical NLP applications using modern frameworks and
+libraries
+- Evaluate NLP techniques for low-resource languages
+
+Final Project Requirements
+Group Formation
+
+- Group Size: 3-4 students per group
+- Groups must be self-formed and registered on Canvas
+- Individual projects are allowed upon request based on reasons (Note that we
+only have 3 days for the presentation).
+Technical Requirements
+1. Text Preprocessing Pipeline (for statistical ML)
+
+Explain how you perform text pre-processing step-by-step including:
+
+- Tokenization approach (regex, word_tokenize, etc.)
+- Text normalization techniques (case folding, stemming, lemmatization, remove
+punctuations)
+- Any other data cleaning or pre-processing
+
+For NN or transformer-based approach, explain how the pre-processing is done in the
+model.
+
+2. Machine Learning Implementation
+
+Any one of the machine learning (statistical, neural network, transformers) approach
+required including training or fine-tuned a model.
+
+3. NLP Tasks
+
+Choose at least one:
+
+- Named Entity Recognition (NER)
+- Part-of-Speech (POS) tagging
+- Text Classification
+- Sentiment analysis
+- Text Generation
+- Information extraction
+- Question Answering (RAG)
+- etc.
+
+Suggested approach:
+
+1. Choose 1 NLP task that interest you
+2. Find relevant datasets
+3. Implement statistical ML
+4. Compare with NN models/Transformer-based models
+Suggested Project Categories:
+You can feel free to choose any projects on your own, but here are some suggestions for
+inspiration:
+
+1. Text Classification & Sentiment Analysis
+
+- Spam detection, Malicious email detection
+- News article categorization
+- Social media content moderation (Polarization, harmful content detection)
+
+2. Language Understanding & Generation
+
+- Text completion/generation system
+- Grammar/writing assistant
+- Machine translation
+
+3. Speech Applications
+
+- Basic Automatic Speech Recognition (ASR)
+- Text to speech
+
+4. Low-Resource Language Applications
+
+- Khmer text processing tools
+- Khmer ASR
+
+Deliverables:
+1. Project Proposal
+
+Due Date: Session 10 (refer to syllabus for each section)
+
+You may feel free to discuss your idea with me before submission. Earlier submissions
+are also subject to earlier approval.
+
+Format: 1-page PDF document
+
+Content:
+
+- Project title and team members
+- Problem statement
+- Proposed approach and methodology
+- Dataset description
+- Expected outcomes and evaluation metrics
+2. Progress Report
+
+Due Date: Session 21 - (refer to syllabus for each section)
+
+Format: A simple face-to-face discussion on the progress, and any support needed.
+Feedback will be based on the progress.
+
+3. Final Submission
+
+Due Date: Session 28 - Section 001: Nov 29, 2026 | Section 002: Nov 19, 2026
+
+Code Repository (on github or Google Colab)
+
+- Complete, well-documented code
+- If using .py files:
+o requirements.txt file
+o README.md with setup instructions
+- If using Jupyter notebook, include instructions in the cells and packages
+installation at the top.
+
+4. Final Presentation
+
+Date: Sessions 28-30 - (refer to syllabus for each section)
+
+Format: 15-minute presentation + 5-minute Q&A
+
+Content:
+
+- Problem statement
+- Technical approach and implementation
+- Results demonstration (live demo preferred)
+- Evaluation and analysis
+- Challenges and limitations
+
+Suggested Dataset Guidelines:
+
+Data Sources
+
+- Public Datasets: Kaggle, HuggingFace, Github, UCI ML Repository
+- APIs: Reddit API, News APIs, or any publicly available API
+- Web Scraping: Follow ethical guidelines (robot.txt)
+FAQ:
+
+Q: What if our initial approach doesn't work well?
+
+A: Document the approach, analyze why it didn't work, and plan for an alternative.
+Learning from failures is valuable and will be positively evaluated. You can also check
+with me as soon as possible when this happens.
+
+Good luck with your projects!
+
+*This document was co-created with Claude.*

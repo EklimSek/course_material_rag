@@ -1,0 +1,63 @@
+Summer 2025 Semester
+
+ICT 309 - Fundamentals of Artificial Intelligence
+
+3 credits
+
+Final Project
+
+Final Project Guidelines
+
+Objective:
+
+The objective of this Final Project is to apply any, or a combination of concepts learnt in this class over time. You are to show problem- solving skills, knowledge of AI concepts, ability to work productively within a group and create something or solve a particular problem.
+
+Final Project Requirements:
+
+1. Group formation: You must form your own group of 4 students.
+
+2. Topic: You will have to choose your own topic. It could be anything as long as it fulfills the project requirements.
+
+3. Presentation: Create no more than 6 slide for final presentation, which consists of:
+
+- What your idea is all about? (idea, use & usefulness).
+
+- How does it work?
+
+- Any challenges encountered.
+
+- A brief explanation on each member contributions.
+
+- At the end of your slide, you must also include:
+
+- References. A list of reference, along with citation if you refer to any external sources.
+
+- No Plagiarism or Over-reliance on AI:
+
+You may use AI for assistance, but do not copy and paste AI-generated content as your own work. If you rely too heavily on AI, you will receive a zero score.
+
+4. Demo: A short demo is required to showcase your collective work. (No need elaborate technical explanation during the presentation, as it will be done in your final report to be submitted online on CANVAS.
+
+5. Presentation Details:
+
+The presentation will be 15 minutes in total including:
+
+a. Presentation: 10 min
+
+b. Demo: 3 min
+
+c. Q&A: 2 min
+
+Presentation Date: (Week 15)
+
+Group order will be decided randomly.
+
+Submission Requirements: Week 15 or as per instructor announcement.
+
+1. Your slide presentation and final project .Word document are to be submitted together by week 15. Uploaded to the: Final Project FOLDER on Canvas
+
+Note: There will be marks deducted for any PDF submissions.
+
+Your final project is to be submitted in .Word doc.
+
+Your final in-class presentation in .PPT doc

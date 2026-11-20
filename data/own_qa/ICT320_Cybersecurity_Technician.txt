@@ -1,0 +1,249 @@
+Fall 2025 Semester
+ICT 320-Cybersecurity Technician
+3 credits
+
+Instructor/Professor: Phallideth PHEN
+Class Location: Classroom C4
+Class Time: TF 10:15AM - 11:45AM
+E-mail: p.phen@aupp.edu.kh
+Office Location:
+Office Hours:
+______________________________________________________________________
+
+Course Introduction:
+The course Cybersecurity Technician (ICT 320) provides a total foundational cybersecurity
+domain coverage with key concepts in each domain combined with practical hands-on labs and
+critical thinking challenges producing cyber security technologists. The course is aligned with
+part of the EC-Council C|CT program, an educational program that goes above and beyond
+some of the more common entry-level cybersecurity programs.
+
+Course Learning Outcomes (CLOs):
+
+CLO
+# CLO Major PLO #
+Classification
+Understand key concepts in cyber security, including Knowledge,
+1 1,2
+information security and network security. Skill
+Explain the fundamentals of key issues in the information
+security world, including the information security threats,
+Knowledge,
+2 vulnerabilities, vulnerabilities, and attacks. And 2,3
+Skill
+understand the information security controls, relevant
+laws, and standard procedures.
+Evaluate and assess a network security level, choosing and Knowledge,
+3 3,4
+applying the appropriate technique and tools. Skill
+Understand professional, ethical and social issues and
+Knowledge,
+4 responsibility of cyber security and the risk management 5,6
+Skill
+concepts, phase, and frameworks.
+
+Textbooks:
+Required
+1. EC-Council C|CT Course Subscription (Link:
+https://www.eccouncil.org/programs/certified-cybersecurity-technician-
+certification/#coursemodule)
+
+Additional Resources:
+Additional resources will be available on Canvas.
+
+1 | Cybersecurity Technician
+Technical Requirements:
+To complete the assignments, you will need access to a computer, printer, and the
+Internet. If you do not own a computer and printer and/or don't have access to the Internet,
+you may use the computer lab to complete your assignments.
+
+This course will use Canvas. It will be your gateway to homework and reading assignments,
+as well submission of homework, acknowledgment of reading assignments, and issuance
+of grades. It is imperative that you know how to access and navigate Canvas. Your grade
+will, to a certain degree, depend on how well you can access and navigate Canvas. Please
+contact the IT Department if you are having difficulty accessing your Canvas account.
+
+Course Structure:
+While we will have lectures in this class, this course has been designed to encourage you to
+be active in your learning and engage your classmates. The required reading might be
+demanding, challenging and rigorous. However, we will devote class time to discussion and
+in-class activities. This will ensure that you maximize your opportunities to ask questions
+and engage your classmates through group activities. As such, it is important you do the
+assigned readings before each class and come prepared to discuss the assigned material.
+
+Course Requirements:
+The course includes a final exam with both objective and subjective questions based on
+lecture materials and other provided resources. Additionally, an individual or team project
+will take place in the last month of the semester, and all assignments must be submitted by
+the deadlines.
+
+Grading Criteria:
+
+Assessment % or points of class grade CLO # Due Date
+Attendance/Participation 10 1,2 Dec 05, 2025
+In Class Quiz 15 1,2 Every Lecture
+Group Presentation 15 1,2 Nov 28, 2025
+Midterm Written Exam 20 3,4 Oct 10, 2025
+Individual Assignment 15 1,2 Nov 2, 2025
+Final Written Exam 25 3,4 Dec 05, 2025
+TOTAL 100% or total pts
+
+Grading Scale: You will receive a letter grade based on the grading scale specified in the
+AUPP Academic and Students Regulations. (see here)
+
+Course Policy:
+Behavior: Professional courtesy and etiquette are required at all times in the classroom.
+Please respect the right of other students not to be disturbed, distracted, or interrupted in
+their learning by your behavior. This includes:
+- Punctuality. It reflects that you are ready and willing to undertake the task at hand and
+are respectful of others involved;
+- Interruptions, private conversation, note passing, and texting are not allowed;
+- Cell phones should be turned off or on silent mode;
+- Electronic devices will be exclusively used for course related work.
+- Participation in class discussion is an essential part of the class.
+2 | Cybersecurity Technician
+At the discretion of the Instructor, violations of the above may result in a penalty such as
+a grade reduction, being asked to leave class for the day, withdrawal from the course,
+and/or disciplinary action under the Student Code of Conduct.
+
+Communication: It is essential for students to communicate to the instructor any needs,
+concerns or questions during the conduct of the course. I have an open-door policy. I believe
+that if a student has an issue to bring up, I must make myself available until all questions are
+answered and the issues are resolved. Consequently, I have posted certain office hours when I
+will be available to meet. If you need to meet outside of those times, You can always contact
+me for an appointment. Please note that any pertinent issues MUST be addressed early in the
+course before they become a serious hindrance to your coursework. Please do not hesitate to
+contact me if you have any concerns.
+
+Attendance: Student attendance is essential for maximizing the value of the academic
+experience. If a student does not attend class he/she cannot participate and will deprive
+himself/herself and the rest of the class from this experience. Consequently, students are
+required to attend all sessions to receive full credit for the course.
+- Should a student need to be excused from attending class, he/she will be expected to
+make arrangements with the instructor prior to missing a class.
+- Students will only be allowed a 10% of unexcused absences from the class.
+- Except for the most extraordinary circumstances, any student who has more than 10%
+of unexcused absences will receive a full letter reduction from their final grade.
+- Furthermore, any student who is absent for 25% of class time or more will fail the
+class automatically.
+- Consequently, the students must communicate early with the professor or bring
+documentation after an emergency absence. Do not expect a favorable resolution to
+any unexcused absences if you delay bringing it up until the of the course.
+
+Late Work:
+To receive credit, assignments must be turned in on time. Late work will receive a 5%
+reduction for every day of class it is late.
+
+Incomplete Grade: Requests for incompletes are processed in accordance with the AUPP
+procedures outlined in the university catalog. In summary, requests for incompletes will be
+considered at the discretion of the faculty member when:
+- The student has completed a substantial portion of the course work, and
+- Student and faculty have signed a statement agreeing to the work that needs to be
+completed.
+The student must complete all work in the semester immediately following the semester in
+which the grade of Incomplete was earned, or the grade will be changed to F.
+
+Withdrawals: Withdrawals are processed in accordance with procedures outlined in the
+AUPP catalog. (See here.)
+
+Academic Integrity: Academic dishonesty will not be tolerated and is considered a serious
+offense. Academic integrity is a basic principle that requires all students to take credit
+only for the ideas and efforts that are their own.
+
+3 | Cybersecurity Technician
+ - For the first incident of plagiarism, accidental or intentional, the student will
+receive a first warning from the instructor, an automatic failure on the assignment
+and the incident will be reported to the VPSAA.
+- For the second incident, the student will receive a second warding from the VPSAA
+and will fail the course.
+- A third incident may lead to suspension or expulsion, as determined by the
+VPSAA. To avoid problems, learn to use the APA format for all references. See
+here for the APA guide.
+
+Students with Disability: AUPP is committed to making reasonable accommodations for
+students with disabilities. Students with any type of impairment that may make it difficult to
+succeed in this course are encouraged to inform the teacher as soon as possible in writing
+or through a private meeting. Any information will be kept confidential. Please note,
+however, that accommodation can only be granted in cases of a documented disability, and
+that you must request an accommodation before it can be given on any assignment, exam, or
+in-class activity.
+
+Course Schedule
+
+Date Topic Activity Material
+Introduction to Cyber Security and
+Week Introduction to Cyber briefing about important points of the Lecture Slide Presentation and
+1 Security course syllabus. the course syllabus
+
+Threat Sources, Threat Actors/Agents,
+Information Security
+Week Malware and its Types, Vulnerabilities,
+Threats and
+2-3 and Types of Vulnerabilities
+Vulnerabilities
+Information Security Attacks, Hacking
+Week Information Security Methodologies and Frameworks,
+4-5 Attacks Overview of Information Security Attacks
+
+Information Security Fundamentals,
+Week Network Security Networks Security Fundamentals
+6 Fundamentals
+Activity: Group Assignment/Presentation
+Access Control Principles, Terminologies,
+Identification,
+Week and Models, and Identity and Access
+Authentication, and
+7 Management (IAM)
+Authorization
+Midterm Written Exam
+Week 7 Midterm Written Exam - 1 hours
+
+Regulatory Frameworks, Laws and Acts,
+Network Security Information Security Governance and
+Week
+Controls: Administrative Compliance Programs, and available
+8
+Controls training
+
+Physical Security, and Controls,
+Workplace Security, Environment
+Network Security
+Controls and Network Security Protocols,
+Week Controls: Physical
+Network Segmentation, Firewall, Proxy,
+9 Security and Technical
+VPN, Antivirus and Anti Malware
+Controls
+
+4 | Cybersecurity Technician
+ Threat Hunting, Threat Intelligence Feeds
+Network Security
+Week and Sources, Vulnerability Assessment,
+Assessment Techniques
+10 Ethical Hacking, Penetration Testing
+and Tools
+Data Security and Data Privacy
+Week
+Data Security
+11 Activity: Group Assignment/Presentation
+
+Release Individual
+Week
+Assignment (Data Individual Assignment (Data Privacy)
+11
+Privacy)
+Week Business Continuity and Business Continuity and Disaster
+12 Disaster Recovery Recovery
+Week Risk management concepts, phase and
+Risk management
+13-14 frameworks
+Week
+Revision Week
+15
+Week
+Final Exam - Exam: 2 hours
+16
+
+Note: The contents of this syllabus may be subject to change. Students will be notified of
+any changes.
+
+5 | Cybersecurity Technician

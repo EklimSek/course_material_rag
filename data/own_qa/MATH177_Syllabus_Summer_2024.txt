@@ -1,0 +1,732 @@
+Summer 2024 Semester
+Math 177-011&012 -Elementary Statistics
+3 credits
+
+Instructor and Contact Information:
+Instructor: Dr. Chandara KOEM (Mr.)
+Classroom Location: D2
+Class Time: Math 177-011: 8:00AM-9:30AM (M, T, W, TH & F)
+Math 177-012: 9:40AM-11:10AM (M, T, W, TH & F)
+Email: c.koem@aupp.edu.kh
+Phone: (+855) 95 63 09 63 (Telegram)
+Office Location: B13.15
+Office Hours: (Appointment by Email or Telegram)
+___________________________________________________________________________
+
+Note: This syllabus is intended to provide guidance as to students' and the professor's
+obligations for this course, and to provide an outline of topics to be covered during
+the semester. However, the professor reserves the right to modify syllabus items as
+needs arise. Students will be notified in advance of any modifications. If you have
+questions about anything related to class, please feel free to visit me during my office
+hours or if my office hours conflict with your class schedule, contact me to make an
+appointment.
+
+COURSE INTRODUCTION
+This course provides basic introduction to Statistics, a subject that is applied and encountered in various
+areas ranging from science and social studies to business and economics. This introduction course
+discusses both basic descriptive (variable, measures of central tendency and variation, graphs,
+histograms, etc.) and inferential statistics (correlation, regression, central limit theorem, hypothesis
+testing, etc.)
+
+CATALOG COURSE DESCRIPTION
+As the name indicates, Elementary Statistics (MATH 177) is a basic introduction to
+statistics. This class is structured around an online ALEKS college class, that uses artificial
+intelligence (AI) and state of the art technology to enhance the student's learning
+experience. Online work will be complemented by classroom discussions, demonstrations and
+assignments designed to engage the student actively in the learning process.
+
+COURSE LEARNING OUTCOMES (CLOS)
+In this class, students will gain an appreciation for the need to collect and analyze quantitative
+data. They will, at its completion, be able to:
+
+1 | Course Name
+ CLO
+# CLO GE PLO #
+Classification
+Draw reasonable conclusions about the world around us
+1 1, 2, 3, 4 Skill & Behavior
+from data that has been gathered.
+Use the Central Limit Theorem and standard normal
+2 and t-distribution tables to generate confidence intervals 1, 2, 6 Skill
+for population parameters.
+
+Work with bivariate data to measure co-variability, and
+3 1, 2, 6 Knowledge
+to understand its relationship to causation.
+
+Calculate conditional and marginal
+4 distributions for nominal, bivariate data. 1, 2, 3, 4 Knowledge
+
+Knowledge &
+5 Perform simple regression analysis. 1, 2, 6
+Skill
+6 Test hypotheses about population parameters. 1, 2, 6 Skill
+
+During the course there will be opportunities to relate the subject matter to Cambodia and its society,
+culture and environment.
+TOPICS COVERED
+- Arithmetic and algebra review
+- Slope and lines
+- Descriptive statistics
+- Correlation and simple linear regression
+- Probability
+- Random variables and distributions: Binomial distribution, normal Distribution, t-
+distribution, etc.
+- Confidence interval and hypothesis testing
+- Chi-square test
+- Inferences for regression and ANOVA
+
+TEXTBOOKS
+Required: None
+
+Supplementary:
+Bluman, A. G. (2017). Elementary Statistics: A Step By Step Approach, 10th Edition,
+New York: McGraw-Hill. ISBN10: 1259755339 | ISBN13: 9781259755330
+
+Additional Resources:
+Additional resources will be available on Canvas.
+
+Technical Requirements:
+To complete the assignments, you will need access to a computer, printer, and the Internet. If
+you do not own a computer and printer and/or don't have access to the Internet, you may use
+the computer lab to complete your assignments.
+
+AUPP courses make use of the Canvas online learning management system. While the specific
+functions of Canvas used in particular courses may vary, Canvas may be used to provide class
+2 | MATH 177-Elementary Statistics
+materials such as homework, reading assignments, materials used in class (e.g., PPTs),
+submission of assignments, online exams, and notification of grades. Therefore, it is imperative
+that you know how to access and navigate Canvas. Your grade will, to a certain degree, depend
+on how well you can access and navigate Canvas. To learn about Canvas, you can view a
+Canvas Canvas Overview video and can access the Canvas Student Guide for additional
+information. Students are also assigned an AUPP email address which they should check
+regularly. Please check with the IT Department if you are having difficulty accessing your
+Canvas account, AUPP e-mail account, have forgotten your username/password, or would like
+to have your AUPP e-mail automatically forwarded to a personal account.
+
+COURSE STRUCTURE
+While we will have lectures in this class, this course has been designed to encourage you to be
+active in your learning and engage your classmates. The required reading might be demanding,
+challenging and rigorous. However, we will devote class time to discussion and in-class
+activities. This will ensure that you maximize your opportunities to ask questions and engage
+your classmates through group activities. As such, it is important you do the assigned readings
+before each class and come prepared to discuss the assigned material.
+
+COURSE REQUIREMENTS
+In this course, students will study both in person with their instructor on campus and
+individually online. Class sessions will include a variety of teaching and learning activities
+including, without limitation, some or all of the following: lectures and class discussion,
+discussion of assigned readings, individual and/or group research projects, oral presentations,
+watching assigned videos, quizzes/tests and exams.
+
+ALEKS Class (50%): Students are expected to complete the entire, online ALEKS
+Introduction to Statistics class. ALEKS stands for Assessment and LEarning in Knowledge
+Spaces. It is based upon original, theoretical work in a field of study called "Knowledge Space
+Theory (Links to an external site.)." It uses ground-breaking technology developed from
+research at New York University and the University of California, Irvine, by a team of
+software engineers, mathematicians, and cognitive scientists with the support of a multi-
+million-dollar grant from the National Science Foundation. ALEKS is an innovation in higher
+education, which uses AI (artificial intelligence) to assess each student individually and
+continuously. For ALEKS access, it may require you to have ALEKS access code (provided
+by your instructor) and to provide your login and password. Therefore, please remember your
+login and password.
+
+Statistical Study (5%): Students will break up into groups to develop and execute a research
+study. After they have analyzed their results, they will submit their findings to the instructor
+and present them to the entire class. They will be graded on both the quality of their study and
+the quality of their presentation. The professor will not accept late submissions as a rule.
+However, if an exception is made, points will be deducted.
+
+Pre-class quiz on Canvas (10%): To strengthen students' knowledge and in-class
+participations, students will be required to do quiz on Canvas before any class. This will help
+students achieve their daily learning goal as expected. These quizzes cover the topics students
+expect to learn via ALEKS, related videos and materials.
+
+3 | MATH 177-Elementary Statistics
+ Midterm Exam (15%): In the middle of the class, students will be required to take a midterm
+exam given by ALEKS or set on Canvas.
+
+Final Exam (15%): At the end of the class, students will be required to take a final exam
+given by ALEKS or set on Canvas.
+
+Class Participation and Attendance (5%): Students are expected to take an active part in
+classroom discussions and learning activities. Throughout the course, each student is expected
+to interact with the instructor, either asking questions or answering, at least 5 times. They
+should, of course, diligently take notes on all presentations and complete any assignment/Quiz
+that is given on Canvas. During class, students will often have time to work on ALEKS and
+check in with the instructor. The instructor is there to help them if they are having any
+technical issues or trouble in understanding any of the materials covered by ALEKS.
+
+Grading Criteria:
+Please provide a description of how you intend to calculate the final grade:
+
+% or points of
+Assessment CLO # Due Date
+class grade
+Class (only if Active) Participation and
+5% 1, 2, 3, 4, 5, 6 Throughout the course
+Attendance
+Statistical Study 5% 1, 2, 3, 4, 5, 6 Week 6
+
+Quiz 10% 1, 2, 3, 4, 5, 6 Every class
+Until the end of the course
+ALEKS 50% 1, 2, 3, 4, 5, 6
+(June 26, 2024)
+Midterm Exam 15% 1, 3, 5 June 05, 2024
+Final Exam 15% 2, 4, 6 June 24, 2024
+TOTAL 100%
+
+GRADING SCALE
+You will receive a letter grade based on the grading scale specified in AUPP Academic and
+Students Regulations. (see here) (i.e., A = 93-100%, A- = 90-92%, B+ = 87-89%, B = 83-86%,
+B- = 80-82%, C+ = 77-79%, C = 73-76%, etc.)
+
+Course Policy:
+Behavior: Professional courtesy and etiquette are required at all times in the classroom. Please
+respect the right of other students not to be disturbed, distracted, or interrupted in their learning
+by your behavior. This includes:
+- Punctuality. It reflects that you are ready and willing to undertake the task at hand and
+are respectful of others involved;
+- Interruptions, private conversation, note passing, and texting are not allowed;
+- Cell phones should be turned off or on silent mode;
+- Electronic devices will be exclusively used for course related work.
+- Participation in class discussion is an essential part of the class.
+At the discretion of the instructor, violations of the above may result in a penalty such as a grade
+reduction, being asked to leave class for the day, withdrawal from the course, and/or
+disciplinary action under the Student Code of Conduct.
+
+4 | MATH 177-Elementary Statistics
+Communication: It is essential for students to communicate to the instructor any needs,
+concerns, or questions during the conduct of the course. I have an open-door policy. I believe
+that if a student has an issue to bring up, I must make myself available until all questions are
+answered and the issues are resolved. Consequently, I have posted certain office hours when I
+will be available to meet. If you need to meet outside of those times, you can always contact
+me for an appointment. Please note that any pertinent issues MUST be addressed early in the
+course before they become a serious hindrance to your coursework. Please do not hesitate to
+contact me if you have any concerns.
+
+ATTENDANCE: Student attendance is essential for maximizing the value of academic
+experience. If a student does not attend class, he/she cannot participate and will deprive
+himself/herself and the rest of the class from this experience. Consequently, students are
+required to attend all sessions to receive full credit for the course. Should a student need to be
+excused from attending class, he/she will be expected to set arrangements with the instructor
+prior to missing a class. Students will only be allowed a 10% of unexcused absences from the
+class. Except for the most extraordinary circumstances, any student who has more than 10%
+of unexcused absences will receive a full letter reduction from their final grade. Furthermore,
+any student who is absent for 25% of class time or more will fail the class automatically.
+Consequently, the students must communicate early with the professor or bring
+documentation after an emergency absence. Do not expect a favorable resolution to any
+unexcused absences if you delay bringing it up until the of the course.
+
+MISSED EXAM: A missed exam/test can only be made up if there is a valid reason for
+missing the exam as determined by the instructor. A make-up exam must be taken before the
+next class meeting, or your grade will be a zero. The instructor may allow an exception if an
+emergency condition exists. Please contact the instructor to arrange a time for the make-up
+exam. If you miss the exam without prior notice to your instructor, you will get zero points
+for the exam/test.
+
+LATE WORK: All assignments are due in class and/or online on the agreed-upon date. To
+receive credit, assignments must be turned in on time. Late assignments will result in a penalty
+equal to 5% of the full grade for the assignment for each day an assignment is late.
+
+INCOMPLETE GRADE: Requests for incompletes are processed in accordance with the
+AUPP procedures outlined in the university catalog. In summary, requests for incompletes
+will be considered at the discretion of the faculty member when:
+- The student has completed a substantial portion of the course work, and
+- The student and faculty have signed a statement agreeing to the work that needs to
+be completed.
+
+The student must complete all work in the semester immediately following the semester in which the
+grade of Incomplete was earned, or the grade will be changed to F.
+
+WITHDRAWALS: Withdrawals are processed in accordance with procedures outlined in the
+AUPP catalog. (See here.)
+5 | MATH 177-Elementary Statistics
+ACADEMIC INTEGRITY: Academic dishonesty will not be tolerated and is considered a
+serious offense. Academic integrity is a basic principle that requires all students to take credit
+only for the ideas and efforts that are their own. For the first incident of plagiarism, accidental
+or intentional, the student will receive a first warning from the instructor, an automatic failure
+on the assignment and the incident will be reported to the VPSAA. For the second incident,
+the student will receive a second warding from the VPSAA and will fail the course. A third
+incident may lead to suspension or expulsion, as determined by the VPSAA. To avoid
+problems, learn to use the APA format for all references. See here for the APA guide.
+
+Students are responsible for understanding and following the academic integrity policies
+(as well as other policies) specified in the AUPP Catalog and Student Handbook.
+
+STUDENTS WITH DISABILITY: AUPP is committed to making reasonable
+accommodation for students with disabilities. Students with any type of impairment that may
+make it difficult to succeed in this course are encouraged to inform the teacher as soon as
+possible in writing or through a private meeting. Any information will be kept confidential.
+Please note, however, that accommodation can only be granted in cases of a documented
+disability, and that you must request accommodation before it can be given on any assignment,
+exam, or in-class activity.
+
+COURSE CONTENT AND SCHEDULE
+
+Date Topic Activity Material
+Week 1 - Introduction to Syllabus 1. Watch lecture 1. ALEKS
+- Introduction to ALEKS videos and answer 2. Canvas
+May Module 1 Quizzes on 3. Textbook
+13-19 (13 Topics) Canvas/ALEKS.
+2. Read text.
+Estimated Time on ALEKS: 52m
+Holiday 3. Attend the lecture
+1. Decimal place value: Tenths class.
+May 14 and hundredths (2m) 4. Work on ALEKS.
+2. Rounding decimals (2m) 5. Discussion.
+3. Order of operations with
+whole numbers (4m)
+4. Order of operations with
+whole numbers and grouping
+symbols (4m)
+5. Introduction to converting a
+decimal to a percentage (2m)
+6. Converting between
+percentages and decimals
+(5m)
+7. Converting a percentage to a
+fraction in simplest form
+(4m)
+8. Converting a fraction to a
+percentage: Denominator of
+20, 25, or 50 (3m)
+9. Finding a percentage of a
+whole number (4m)
+
+6 | MATH 177-Elementary Statistics
+ 10. Writing a ratio as a
+percentage (3m)
+11. Solving a two-step equation
+with integers (5m)
+12. Solving a linear equation
+with several occurrences of
+the variable: Variables on
+the same side and
+distribution (7m)
+13. Solving a linear equation
+with several occurrences of
+the variable: Variables on
+both sides and distribution
+(7m)
+
+Module 2 1. Watch lecture 1. ALEKS
+(13 Topics) videos and answer 2. Canvas
+Estimated Time on ALEKS: 1h 56m Quizzes on 3. Textbook
+14. Graphing a line given its Canvas/ALEKS.
+2. Read text.
+equation in slope-intercept
+3. Attend the lecture
+form: Integer slope (8m) class.
+15. Graphing a line given its 4. Work individually
+equation in slope-intercept on ALEKS.
+form: Fractional slope (9m) 5. Discussion.
+16. Y-intercept of a line (3m)
+17. X- and y-intercepts of a line
+given the equation in
+standard form (11m)
+18. Graphing a line by first
+finding its x- and y-
+intercepts (8m)
+19. Graphing a line through a
+given point with a given
+slope (6m)
+20. Writing the equation of a
+line given the y-intercept and
+another point (6m)
+21. Classification of variables
+(3m)
+22. Classification of variables
+and levels of measurement
+(9m)
+23. Discrete versus continuous
+variables (5m)
+Week 2 Module 2 (Cont.)
+24. Interpreting a double bar
+May graph (8m)
+20-26 25. Histograms for grouped data
+(31m)
+Holiday 26. Interpreting relative
+May 22 frequency histograms (9m)
+
+7 | MATH 177-Elementary Statistics
+ Module 3 1. Watch lecture 1. ALEKS
+(13 Topics) videos and answer 2. Canvas
+Estimated Time: 2h 35m Quizzes on 3. Textbook
+27. Constructing a frequency Canvas/ALEKS.
+2. Read text.
+distribution and a frequency
+3. Attend the lecture
+polygon (21m) class.
+28. Cumulative distributions and 4. Work individually
+ogives (13m) on ALEKS.
+29. Interpreting a stem-and-leaf 5. Discussion.
+display (5m) 1. Watch lecture
+30. Interpreting a pie chart (8m) videos and answer
+31. Computations from pie Quizzes on
+charts (10m) Canvas/ALEKS.
+32. Summation of indexed data 2. Read text.
+3. Attend the lecture
+(14m)
+class.
+33. Rejecting unreasonable 4. Work individually
+claims based on average on ALEKS.
+statistics (7m) 5. Discussion.
+34. Weighted mean: Tabular
+data (9m)
+35. Comparing means without
+calculation (10m)
+36. Approximating the mean of
+a data set given a histogram
+(18m)
+37. Mean, median, and mode:
+Computations (15m)
+38. Comparing the mean,
+median, and mode of a data
+set (13m)
+39. Making reasonable
+inferences based on
+proportion statistics (12m)
+
+Module 4 1. ALEKS
+(14 Topics) 2. Canvas
+Estimated Time: 2h 42m 3. Textbook
+40. Population standard
+deviation (16m)
+41. Sample standard deviation
+(15m)
+42. Comparing standard
+deviations without
+calculation (7m)
+43. Approximating the standard
+deviation of a data set given
+a histogram (32m)
+44. Chebyshev's theorem (25m)
+
+8 | MATH 177-Elementary Statistics
+ Week 3 45. Percentiles (16m)
+46. Constructing a box-and-
+whisker plot (20m)
+May 27 47. Sketching the least-squares
+- regression line (4m)
+June 02 48. Linear relationship and the
+sample correlation
+coefficient (10m)
+49. Interpreting the slope of the
+least-squares regression line
+(8m)
+50. Interpreting the equation of
+the least-squares regression
+line to make predictions
+(9m)
+51. Relating the sample
+correlation coefficient and
+the parameters of the least-
+squares regression line
+(29m)
+52. Using summations to
+compute the sample
+correlation coefficient and
+the slope of the least-squares
+regression line (25m)
+53. Simple linear regression:
+Explained and unexplained
+variation (17m)
+
+Module 5 1. Watch lecture 1. ALEKS
+(13 Topics) videos and answer 2. Canvas
+Estimated Time: 1h 47m Quizzes on 3. Textbook
+54. Factorial expressions (9m) Canvas/ALEKS.
+2. Read text.
+55. Introduction to permutations
+3. Attend the lecture
+and combinations (11m) class.
+56. Permutations and 4. Work individually
+combinations: Problem type on ALEKS.
+1 (11m) 5. Discussion.
+57. Outcomes and event
+probability (10m)
+58. Calculating relative
+frequencies in a contingency
+table (5m)
+59. Calculating relative
+frequencies in a contingency
+table: Advanced (6m)
+60. Probability of independent
+events: Decimal answers
+(13m)
+61. Probability of dependent
+events: Decimal answers
+(8m)
+
+9 | MATH 177-Elementary Statistics
+ 62. Probabilities involving two
+rolls of a die: Decimal
+answers (19m)
+63. Probabilities of draws with
+replacement (9m)
+64. Word problem involving the
+probability of a union or an
+intersection (6m)
+65. Probability of the union and
+intersection of independent
+events (9m)
+66. Probability of the union of
+mutually exclusive events
+and independent events
+(10m)
+
+Week 4 Module 6 1.
+(13 Topics)
+June Estimated Time: 2h 37m
+3-9 67. Conditional probability:
+Basic (18m)
+68. Intersection and conditional
+probability (16m)
+69. Tree diagrams for
+conditional probabilities
+(17m)
+70. Law of total probabilities
+(22m)
+71. Bayes' theorem (33m)
+72. Discrete probability
+distribution: Basic (9m)
+73. Discrete probability
+distribution: Word problems
+(7m)
+74. Expectation and variance of
+a random variable (22m)
+75. Binomial problems: Mean
+and standard deviation
+(13m)
+76. Binomial problems: Basic
+(13m)
+77. Binomial problems:
+Advanced (11m)
+78. Standard normal
+probabilities (14m)
+79. Standard normal values:
+Basic (12m)
+Practice Midterm Exam (Canvas)
+Midterm Exam (Module 1-6)
+# Topics/Questions = 20
+Estimated Time: 1h30m
+Date: June 05
+
+10 | MATH 177-Elementary Statistics
+ Module 7 1. Watch lecture 1. ALEKS
+(14 Topics) videos and answer 2. Canvas
+Estimated Time: 2h 48m Quizzes on 3. Textbook
+80. Standard normal values: Canvas/ALEKS.
+2. Read text.
+Advanced (14m)
+3. Attend the lecture
+81. Normal versus standard class.
+normal curves (10m) 4. Work individually
+82. Normal distribution: Finding on ALEKS.
+a probability, basic (14m) 5. Discussion.
+83. Normal distribution: Finding
+a raw score (16m)
+84. Central limit theorem:
+Sample mean (19m)
+85. Central limit theorem:
+Sample proportion (29m)
+86. Normal approximation to
+binomial (22m)
+87. Selecting appropriate
+distributions for constructing
+confidence intervals for the
+population mean (10m)
+88. Confidence interval for the
+population mean: Use of the
+standard normal (17m)
+
+Week 5 Module 7 (Cont.) 1. Watch lecture 1. ALEKS
+(14 Topics) videos and answer 2. Canvas
+June Estimated Time: 1h 03m Quizzes on 3. Textbook
+89. t distribution (17m) Canvas/ALEKS.
+10-16
+2. Read text.
+90. Confidence interval for the
+3. Attend the lecture
+population mean: Use of the class.
+t distribution (20m) 4. Work individually
+91. Confidence interval for a on ALEKS.
+population proportion (14m) 5. Discussion.
+92. Chi-square distribution
+(10m)
+93. Confidence interval for the
+population standard
+deviation (19m)
+
+Module 8
+(15 Topics)
+Estimated Time: 2h 59m
+94. Choosing and calculating
+test statistics for hypothesis
+tests on the population mean
+(21m)
+95. Determining null and
+alternative hypotheses for a
+test of a population mean
+(7m)
+96. Hypothesis test for the
+population mean: Z test
+
+11 | MATH 177-Elementary Statistics
+ using the critical value
+method (25m)
+97. Hypothesis test for the
+population mean: Z test
+using p values (22m)
+98. Hypothesis test for the
+population mean: t test using
+the critical value method
+(18m)
+99. Hypothesis test for the
+population mean: t test using
+the p value method (17m)
+100. Determining null and
+alternative hypotheses for a
+test of a population
+proportion (4m)
+101. Hypothesis test for a
+population proportion using
+the critical value method
+(16m)
+102. Hypothesis test for a
+population proportion using
+the p value method (17m)
+103. Determining null and
+alternative hypotheses for a
+test of a population variance
+or standard deviation (7m)
+104. Hypothesis test for the
+population variance or
+standard deviation using the
+critical value method (25m)
+105. Hypothesis test for the
+population variance or
+standard deviation using the
+p value method (16m)
+106. Choosing an appropriate
+sample size (15m)
+107. Type I and Type II errors
+(12m)
+108. Type I and Type II errors
+and power (33m)
+Module 9 (Cont.)
+(13 Topics)
+Estimated Time: 2h 33m
+
+109. Hypothesis test for the
+difference of population
+means: Z test (30m)
+110. Hypothesis test for the
+difference of population
+means: Paired comparisons
+(30m)
+111. Hypothesis test for the
+difference of population
+12 | MATH 177-Elementary Statistics
+ means: t test for populations
+with equal variances (29m)
+112. Hypothesis test for the
+difference of population
+proportions (30m)
+113. Hypothesis test for the ratio
+of population variances
+(25m)
+Contingency tables: Expected
+frequencies (9m)
+
+Week 06 114. Hypothesis test for the 1. Watch lecture 1. ALEKS
+difference of population videos and answer 2. Canvas
+June means: Z test (30m) Quizzes on 3. Textbook
+115. Hypothesis test for the Canvas/ALEKS.
+17-23
+2. Read text.
+difference of population
+3. Attend the lecture
+means: Paired comparisons class.
+(30m) 4. Work individually
+116. Hypothesis test for the on ALEKS.
+difference of population 5. Discussion.
+means: t test for populations
+with equal variances (29m)
+117. Hypothesis test for the
+difference of population
+proportions (30m)
+118. Hypothesis test for the ratio
+of population variances
+(25m)
+119. Contingency tables:
+Expected frequencies (9m)
+120. Chi-square goodness-of-fit
+test (30m)
+121. Chi-square test of
+independence (30m)
+
+13 | MATH 177-Elementary Statistics
+ Module 10 1. Watch lecture 1. ALEKS
+(9 Topics) videos and answer 2. Canvas
+Estimated Time: 3h 39m Quizzes on 3. Textbook
+122. Confidence intervals and Canvas/ALEKS.
+prediction intervals from simple 2. Read text.
+linear regression (40m) 3. Attend the lecture
+123. Hypothesis tests for the class.
+correlation coefficient and the 4. Work individually
+slope of the least-squares on ALEKS.
+regression line (20m) 5. Discussion.
+124. ANOVA: Mean squares and the
+common population variance
+(20m)
+125. ANOVA: Degrees of freedom
+and the F statistic (13m)
+126. ANOVA: Hypothesis tests and
+the ANOVA table (33m)
+127. Interpreting group means from
+a factorial design (20m)
+128. Two-way, independent-samples
+ANOVA (31m)
+129. Sign test (18m)
+130. Wilcoxon signed-ranks test
+(24m)
+
+Week 07 Practice Final Exam (Canvas) 1. Watch lecture 1. ALEKS
+videos and answer 2. Canvas
+June Submission Statistical Study Report, Quizzes on 3. Textbook
+Slides for Presentation (Canvas) Canvas/ALEKS. 4. Assigned
+24-26
+2. Read text. Exam on
+Presentation for Statistical Study (8 3. Review on ALEKS
+minutes each group) ALEKS.
+4. Discussion.
+Final Exam (Module 6-10) 5. Work individually
+# Topics/Questions = 20 on Practice Final
+Estimated Time: 1h 30m Exam.
+Date: Apr 25 6. Complete
+remaining topics
+# ALEKS Topics due: June 26 on ALEKS.
+7. Work individually
+on Final Exam.
+July 1 Grade Due
+Details about the course content can be found in the ALEKS Syllabus. (Math177-011, Math177-0012)
+
+Week 1 2 3 4 5 6
+Mid-
+Content's 17% 34% 51% term 68% 85% 100%
+Progress (%) Exam Statistical Final
+ALEKS
+Study Due Exam
+Number of 23 44 66 88 110 130
+Topics
+
+M, T, W, M, T, W, M, T, W, June 05 M, T, W, M, T, W, M, T, W,
+Date June 21 June 24 June 26
+TH, F TH, F TH, F TH, F TH, F TH, F
+
+ALEKS Pie Content
+Note: The contents of this syllabus may be subject to change. Students will be notified of any changes.
+
+14 | MATH 177-Elementary Statistics

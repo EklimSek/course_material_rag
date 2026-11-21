@@ -1,0 +1,257 @@
+Course Syllabus
+
+ICT 309 - Fundamentals of Artificial Intelligence
+
+3 credits (3 Classroom Credits)
+
+School Name: Digital Technologies
+
+Program Name: ITC
+
+Semester: Spring 2026
+
+Class Schedule: (1) Monday Thursday 12:00 PM - 01:30 PM Lecture Theater C2
+
+(3) Tuesday Friday 08:30 AM - 10:00 AM Lecture Theater B3
+
+(4) Tuesday Friday 01:45 PM - 03:15 PM Lecture Theater D3
+
+(5) Monday Thursday: 08:30 AM - 10:00 AM Classroom C25
+
+Prof.'s Name: Dr. Kenneth Lee Sutherland
+
+Degree & Major: PhD in Medical Physics and Engineering
+
+Contact Info: k.sutherland@aupp.edu.kh
+
+Office Location: D11
+
+Office Hours: Wednesday: 8:00 AM - 4:00 PM (by appointment)
+
+Note: The syllabus is intended to provide guidance as to students' and the professor's obligations for this course. However, the professor reserves the right to modify syllabus items as needs arise, and students will be notified of any modifications.
+
+___________________________________________________________________________
+
+Course Description
+
+This course, Fundamentals of Artificial Intelligence, provides a comprehensive introduction to the core concepts, techniques, and applications of AI. Designed for students with basic programming and mathematical knowledge, the course explores key topics such as machine learning, neural networks, search algorithms, knowledge representation, and ethical considerations in AI. Through a combination of theoretical foundations and hands-on projects, students will gain an understanding of how AI systems are designed, trained, and deployed in real-world scenarios. The course emphasizes both classical AI approaches and modern advancements, ensuring a well-rounded perspective on the field. Artificial Intelligence is transforming industries, from healthcare to finance, and this course will equip students with the foundational skills needed to engage with AI technologies critically and creatively. By the end of the course, students will be able to implement basic AI models, analyze their strengths and limitations, and discuss the societal implications of AI. 
+
+Table 1: Program Learning Outcomes (PLOs)
+
++--------+-----------------------------------------------------------------------------------------------------------+
+| PLO # | PLO Statement |
+| | |
+| | By the end of the program, students will be able to: |
++========+===========================================================================================================+
+| 1 | Students will develop the ability to think critically and creatively. |
++--------+-----------------------------------------------------------------------------------------------------------+
+| 2 | Students will apply qualitative, quantitative, and/or analytical reasoning. |
++--------+-----------------------------------------------------------------------------------------------------------+
+| 3 | Students will acquire proficiency in written communication. |
++--------+-----------------------------------------------------------------------------------------------------------+
+| 4 | Students will acquire proficiency in oral communications |
++--------+-----------------------------------------------------------------------------------------------------------+
+| 5 | Students will develop an awareness & understanding of global issues & ethical action in a global context. |
++--------+-----------------------------------------------------------------------------------------------------------+
+| 6 | Students will develop skills essential to information literacy. |
++--------+-----------------------------------------------------------------------------------------------------------+
+| 7 | Students will develop an awareness of social responsibility in both global and domestic contexts. |
++--------+-----------------------------------------------------------------------------------------------------------+
+| 8 | Students will develop the skills necessary to acquire technological competency. |
++--------+-----------------------------------------------------------------------------------------------------------+
+
+Table 2: Course Learning Outcomes (CLOs)
+
+---------------------------------------------------------------------------------------------------------------------------------------------------
+ # CLO Major PLO # CLO Classification
+---- --------------------------------------------------------------------------------------------------------- --------------- --------------------
+1 Explain foundational concepts and real-world applications of AI in an accessible, non-technical manner. 1,2,3,4 Knowledge, Skill
+
+2 Interpret the basic principles behind how AI systems learn, make decisions, and solve problems. 1,2,3,4 Knowledge, Skill
+
+3 Discuss the ethical, social, and cultural implications of AI technologies. 1,2,3,4 Knowledge, Skill
+
+4 Compare common AI approaches and evaluate their strengths and limitations in various contexts. 1,2,3,4,5,6 Knowledge, Skill
+
+5 Collaborate on simple, conceptual designs of AI-driven solutions to everyday problems. 1,2,3,4,5 Knowledge, Skill
+
+6 Communicate AI-related ideas clearly to both technical and non-technical audiences. 3,4,5 Knowledge, Skill
+---------------------------------------------------------------------------------------------------------------------------------------------------
+
+Statement of relevance to Cambodia: During the course there will be opportunities to relate the subject matter and assessments to the Cambodian context. 
+
+Course Structure:
+
+While we will have lectures in this class, this course has been designed to encourage you to be active in your learning and engage your classmates. The required reading might be demanding, challenging and rigorous. However, we will devote class time to discussion and in-class activities. This will ensure that you maximize your opportunities to ask questions and engage your classmates through group activities. As such, it is important you do the assigned readings before each class and come prepared to discuss the assigned material.
+
+Course Requirements:
+
+Students are expected to participate actively in class discussion and attempt any assessments given.
+
+Table 3: Course Assessments
+
+------------------------------------------------------------------------
+Assessment % of Course Grade CLO # Due Date
+---------------- -------------------- -------------- -------------------
+Assignments 20 1,2,3,4,5,6 Check in canvas
+
+Midterm Exam 20 1,2,3,4,5,6 Check in canvas
+
+Final Project 60 4,5,6 Check in canvas
+
+TOTAL 100% or total pts
+------------------------------------------------------------------------
+
+Grading Scale: You will receive a letter grade based on the AUPP grading scale.
+
+Table 4: Course Outline
+
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| Session | CLO Ref. # | Lesson Learning Outcome (LLO) | T&L Method | Material |
+| | | | | |
+| [1.5 hr] | | The lesson enables students to: | | |
++============+==============+==========================================================================================+===============================================================================================================+======================================================================================================+
+| 1 | 1&2 | Introduction to AI and Its Impact on Society | Define AI, explore historical context, myths vs. reality. | Lecture slide and Notes, Textbook and Reading materials, |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 2 | 1&2 | Practical examples on the applications of AI | current uses. Group Discussion | Online Resources and Hands-on Assignments |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 3 | 1&2 | AI in Business: Capabilities and Limitations | Case study: AI in customer service, logistics, and e-commerce. | Lecture slide and Notes, Textbook and |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 4 | 4&5 | Practical examples, group work & discussions on AI in Business | Debate: Is AI always the right choice? | Reading materials, Online Resources and Hands-on Assignments |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 5 | 1&2 | How AI Works (Conceptually) | Explain machine learning and rule-based systems at a high level | Lecture slide and Notes, Textbook and Reading materials, |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 6 | 4,5,6 | Practical examples, group work & discussions on How AI Works | real-world analogies (e.g., learning like a child). Interactive demo video analysis. | Online Resources and Hands-on Assignments |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 7 | 1&2 | Understanding machine learning in AI | What is machine learning? Explore Machine learning fundamentals. | Lecture slide and Notes, Textbook and Reading materials, |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 8 | 4,5,6 | Practical examples, group work & discussions on machine learning in AI | Activity: Video + group discussion | Online Resources and Hands-on Assignments |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 9 | 1&2 | Neural Networks & Deep Learning (Conceptual) | Simplified explanation of neural networks and deep learning; | Lecture slide and Notes, Textbook and Reading materials, |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 10 | 4,5,6 | Practical examples, group work & discussions on Neural Networks & Deep Learning | example walkthroughs (image recognition, translation). Video + group discussion. | Online Resources and Hands-on Assignments |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 11 | 1&2 | Generative AI-Models Applications & Foundations | Hands-on with image/text recognition demos. | Lecture slide and Notes, Textbook and Reading materials, |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 12 | 4,5,6 | Practical examples, group work & discussions on Generative AI-Models Applications | Case analysis: AI in surveillance vs. accessibility. | Online Resources and Hands-on Assignments |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 13 | 1&2 | Robotics and Physical AI | What robots can and cannot do. Watch examples of warehouse robots and medical robots. | Lecture slide and Notes, Textbook and Reading materials |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 14 | 4,5,6 | Practical examples, group work & discussions on Robotics and Physical AI | In-class roleplay: Build an AI robot use-case pitch. | Online Resources and Hands-on Assignments |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 15 | 1&2 | AI Strategy and Business Integration | Explore how companies adopt AI strategically. | Lecture slide and Notes, Textbook and Reading materials |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 16 | 4,5,6 | Practical examples, group work & discussions on AI Strategy and Integration | Workshop: Evaluate a fictional company's AI strategy. | Online Resources and Hands-on Assignments |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 17 | 1&2 | The Human Side of AI in Organizations | Roles in an AI-ready company. | Lecture slide and Notes, Textbook and Reading materials |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 18 | 4,5,6 | Practical examples, group work & discussions on The Human Side of AI | Group exercise: What skills does your team need? | Online Resources and Hands-on Assignments |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 19 | 1,2&3 | AI in Marketing | Personalized advertising, customer segmentation. | Lecture slide and Notes, Textbook and Reading materials, |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 20 | 4,5,6 | Practical examples, group work & discussions on AI in Marketing | Analyze and critique real-world examples. | Online Resources and Hands-on Assignments |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 21 | 1,2&3 | AI in Finance | Risk assessment, fraud detection, trading bots. | Lecture slide and Notes, Textbook and Reading materials, Online Resources and Hands-on Assignments |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 22 | 4,5,6 | Practical examples, group work & discussions on AI in Finance | Case study comparison: Ethical dilemmas in finance AI. | Online Resources and Hands-on Assignments |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 23 | 1&2 | AI and Big Data | Understand big data's role in AI. Activity: Match data types to use-cases. | Lecture slide and Notes, Textbook and Reading materials, Online Resources and Hands-on Assignments |
+| | | | | |
+| | | | Explore data bias, sources, and privacy. | |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 24 | 4,5,6 | Practical examples, group work & discussions on AI and Big Data | Activity: Analyze biased datasets | Online Resources and Hands-on Assignments |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 25 | 1&2 | AI and Cybersecurity | Threat detection and response with AI. | Lecture slide and Notes, Textbook and Reading materials, Online Resources and Hands-on Assignments |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 26 | 4,5,6 | Practical examples, group work & discussions on AI and Cybersecurity | Discussion: Can we trust AI to protect us? | Online Resources and Hands-on Assignments |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 27 | 1,2&3 | Ethical and Social Implications of AI | Deep dive into fairness, bias, regulation, privacy. | Lecture slide and Notes, Textbook and Reading materials, Online Resources and Hands-on Assignments |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 28 | 4,5,6 | Practical examples, group work & discussions on ethical issues and social Implications | Class debate: Should AI be regulated more strictly? | Online Resources and Hands-on Assignments |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 29 | 1,2&3 | The Future of AI & Final Reflections | Where is AI headed? Scenario planning activity: Imagine AI in 10 years. Wrap-up discussion of key concepts. | Lecture slide and Notes, Textbook and Reading materials, Online Resources and Hands-on Assignments |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+| 30 | 4,5,6 | Final Project Presentations | Presentations | Online Resources |
++------------+--------------+------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------+
+
+Materials
+
+Required Textbook
+
+Artificial Intelligence: A Modern Approach by Stuart J. Russell and Peter Norvig is the 4th Edition, published by Pearson in 2024.
+
+Supplementary References
+
+Additional resources are available on Canvas.
+
+Class Policy
+
+Behavior: Professional courtesy and etiquette are required at all times in the classroom. Please respect the right of other students not to be disturbed, distracted, or interrupted in their learning by your behavior. This includes:
+
+- Punctuality. It reflects that you are ready and willing to undertake the task at hand and are respectful of others involved;
+
+- Interruptions, private conversation, note passing, and texting are not allowed;
+
+- Cell phones should be turned off or on silent mode;
+
+- Electronic devices will be exclusively used for course related work.
+
+- Participation in class discussion is an essential part of the class.
+
+At the discretion of the Instructor, violations of the above may result in a penalty such as a grade reduction, being asked to leave class for the day, withdrawal from the course, and/or disciplinary action under the Student Code of Conduct.
+
+Communication: It is essential for students to communicate to the instructor any needs, concerns or questions during the conduct of the course. I have an open-door policy. I believe that if a student has an issue to bring up, I must make myself available until all questions are answered and the issues are resolved. Consequently, I have posted certain office hours when I will be available to meet. If you need to meet outside of those times, you can always contact me for an appointment. Please note that any pertinent issues MUST be addressed early in the course before they become a serious hindrance to your coursework. Please do not hesitate to contact me if you have any concerns.
+
+Attendance: Student attendance is essential for maximizing the value of the academic experience. If a student does not attend class he/she cannot participate and will deprive himself/herself and the rest of the class from this experience. Consequently, students are required to attend all sessions to receive full credit for the course. Should a student need to be excused from attending class, he/she will be expected to make arrangements with the instructor prior to missing a class. Students will only be allowed a 10% of unexcused absences from the class. Furthermore, any student who is absent for 25% of class time or more will fail the class automatically. Consequently, the students must communicate early with the professor or bring documentation after an emergency absence. Do not expect a favorable resolution to any unexcused absences if you delay bringing it up until the of the course.
+
+Late Work: To receive credit, assignments must be turned in on time. You must turn in assignments by the specified date and time; any work submitted late will be subject to a penalty of 10% for the first 24 hours, and 25% for any late submission arrived within the last class of the semester.
+
+Incomplete Grade: Requests for incompletes are processed in accordance with the AUPP procedures outlined in the university catalog. In summary, requests for incompletes will be considered at the discretion of the faculty member when:
+
+- The student has completed a substantial portion of the course work, and
+
+- Student and faculty have signed a statement agreeing to the work that needs to be completed.
+
+The student must complete all work in the semester immediately following the semester in which the grade of Incomplete was earned, or the grade will be changed to F.
+
+Withdrawals: Withdrawals are processed in accordance with procedures outlined in the AUPP catalog. (See here.)
+
+Academic Integrity: Academic dishonesty will not be tolerated and is considered a serious offense. Academic integrity is a basic principle that requires all students to take credit only for the ideas and efforts that are their own. For the first incident of plagiarism, accidental or intentional, the student will receive a first warning from the instructor, an automatic failure on the assignment and the incident will be reported to the VPSAA. For the second incident, the student will receive a second warding from the VPSAA and will fail the course. A third incident may lead to suspension or expulsion, as determined by the VPSAA. To avoid problems, learn to use the APA format for all references. See here for the APA guide.
+
+Students with Disability: AUPP is committed to making reasonable accommodations for students with disabilities. Students with any type of impairment that may make it difficult to succeed in this course are encouraged to inform the teacher as soon as possible in writing or through a private meeting. Any information will be kept confidential. Please note, however, that accommodation can only be granted in cases of a documented disability, and that you must request an accommodation before it can be given on any assignment, exam, or in-class activity.
+
+While we will have lectures, you are encouraged to be active in your learning and engage your classmates. The required reading may be demanding, challenging, and rigorous. However, we will devote class time to discussion and in-class activities. This will ensure that you maximize your opportunities to ask questions and engage your classmates through group activities. As such, it is important you do the reading before each class and come prepared to discuss the material.
+
+Behavior
+
+Professional courtesy and etiquette are required at all times in the classroom. Please respect the right of other students not to be disturbed, distracted, or interrupted in their learning by your behavior. This includes:
+
+- Punctuality reflects that you are respectful of everyone in class.
+
+- Interruptions, private conversation, note passing, and texting are not allowed.
+
+- Cell phones should be turned off or on silent mode.
+
+- Electronic devices will be exclusively used for course related work.
+
+- Participation in class discussion is an essential part of the class.
+
+At the discretion of the professor, violations of the above may result in a penalty such as a grade reduction, being asked to leave class for the day, withdrawal from the course, and/or disciplinary action under the Student Code of Conduct.
+
+Communication
+
+It is essential for students to communicate to the instructor any needs, concerns, or questions as early as possible. I have posted certain office hours when I will be available to meet. If you need to meet outside of those times, you can always contact me for an appointment. Please note that any pertinent issues MUST be addressed early in the course before they become a serious hindrance to your coursework. Please do not hesitate to contact me if you have any concerns.
+
+Attendance
+
+Student attendance is essential for maximizing the value of the academic experience. Any student who is absent for 25% or more of class time will fail the class automatically.
+
+Academic Integrity
+
+Academic dishonesty will not be tolerated and is considered a serious offense. Academic integrity is a basic principle that requires all students to take credit only for the ideas and efforts that are their own. For incidents of plagiarism, the student will receive a warning, failure on the assignment, failure of the course, suspension, or expulsion-as determined by the professor and school dean. The professor may set up Turnitin for plagiarism check on specific Canvas assignments.
+
+Students with Disability
+
+AUPP is committed to making reasonable accommodations for students with disabilities. Students with any type of impairment that may make it difficult to succeed in this course are encouraged to inform the teacher as soon as possible in writing or through a private meeting. Any information will be kept confidential. Please note, however, that accommodation can only be granted in cases of a documented disability, and that you must request an accommodation before it can be given on any assignment, exam, or in-class activity.
+
+More policies can be found in the AUPP Academic and Student Policies & Regulations.

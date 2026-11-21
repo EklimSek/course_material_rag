@@ -1,0 +1,368 @@
+Course Syllabus
+ITM 454-Natural Language Processing
+3 credits (3 Classroom Credits)
+
+School Name: Digital Technologies
+Program Name: Information Technology Management (ITM)
+Semester: Fall 2026
+Class Schedule: (001) Mon/Wed 8:30-10:00AM; (002) Tue/Fri 8:30-10:00AM
+Classroom: (001) D29, (002) B5
+Prof.'s Name: Monyrath BUNTOUN
+Degree & Major: MSc. in Computer Science
+Contact Info: m.buntoun@aupp.edu.kh
+Office Location: B5
+Office Hours: Mon/Wed: 1:00PM-4:00PM
+
+Note: The syllabus is intended to provide guidance as to students' and the professor's
+obligations for this course. However, the professor reserves the right to modify syllabus items
+as needs arise, and students will be notified of any modifications.
+___________________________________________________________________________
+
+Course Description
+Natural Language Processing (NLP) introduces students to the core concepts and techniques of enabling
+computers to understand, interpret, and generate human language. Covering topics such as text
+processing, sentiment analysis, and modern trends in NLP. This course equips students with practical
+skills and theoretical knowledge to build applications like chatbots and language models, bridging the
+gap between technology and communication.
+
+Table 2: Course Learning Outcomes (CLOs)
+
+CLO CLO Statement CLO Class
+Ref. # By the end of the course, students will be able to:
+1 Demonstrate proficiency in fundamental NLP techniques including text Skill
+preprocessing, tokenization, regular expressions, and text normalization
+to prepare raw text data for computational analysis.
+2 Apply Machine Learning (ML) approaches to NLP tasks such as text Skill
+classification, sentiment analysis, using appropriate algorithms and
+evaluation metrics.
+3 Analyze and implement advanced NLP concepts including language Skill
+models, n-grams, embeddings, neural networks, and transformer
+architectures for text processing applications.
+4 Design and develop practical NLP applications such as chatbots, Skill
+Information Extraction systems, Text Summarization tools, and
+Automatic Speech Recognition systems using modern frameworks and
+libraries.
+
+1
+ 5 Evaluate and adapt NLP techniques for low-resource languages, Skill
+particularly in Khmer.
+Statement of relevance to Cambodia: During the course there will be opportunities to relate
+the subject matter and assessments to the Cambodian context, particularly through exploration
+of NLP applications for low-resource languages like Khmer.
+
+Table 3: Course Assessments
+Assessment Task % of Course CLO Ref. # Due Session #
+Grade
+Midterm Exam 20 1, 2, 3 14
+In-class Exercises 25 1, 2, 3, 4, 5 On Canvas
+Assignment 20 1, 2, 3, 4 On Canvas
+Final Project 35 1, 2, 3, 4, 5 28
+TOTAL 100%
+
+Grading Scale: You will receive a letter grade based on the AUPP grading scale.
+
+Table 4: Course Outline
+
+Session CLO Lesson Learning Outcome (LLO)
+[1.5 hr]- Ref. # Topic The lesson enables students to: T&L Method Material
+Date
+1 The course Orientation - Explain the expectations of -Mini lecture -Course Syllabus
+(001) instructor and students and how -Qs & As -Slide
+17.8.26 to meet those expectations.
+
+(002) - Introduce the course syllabus and
+18.8.26 assessment activities.
+2 Introduction to NLP & - Define Natural Language -Lecture -Slide
+(001) NLTK Processing (NLP) and its -Case Study
+19.8.26 applications in modern -Reflection
+technology.
+(002)
+21.8.26 - Introduce NLTK and set up the
+coding environment.
+3 1 Introduction to Text - Apply tokenization techniques to -Demonstration -Slide
+(001) Processing & segment text into meaningful -Problem-Solving
+24.8.26 Tokenization units.
+
+(002) - Extract meaningful information
+25.8.26 from the tokens using basic text
+processing techniques.
+4 1 Regular Expressions & - Construct regular expressions for -Demonstration -Slide
+(001) Text Normalization pattern matching in text. -Problem-Solving -Jurafsky and Martin
+26.8.26 (2026), Chapter 2.
+- Apply text normalization
+(002) techniques including stemming
+28.8.26 and lemmatization.
+
+- Implement text cleaning
+procedures for real-world data.
+5 3 Language Models & N- - Explain the concept of language -Demonstration -Slide
+(001) grams modeling and probability -Problem-Solving -Jurafsky and Martin
+31.8.26 estimation. (2026), Chapter 3.
+
+2
+(002) - Build n-gram language models
+1.9.26 from text corpora.
+
+- Evaluate language model
+performance.
+6 2 Introduction to ML for - Introduce fundamental machine -Demonstration -Slide
+(001) NLP learning techniques used in NLP. -Problem-Solving
+2.9.26 -Final Project
+- Distinguish between supervised Announcement
+and unsupervised learning in
+(002) NLP contexts.
+4.9.26
+7 2 Text Classification - Implement feature extraction & -Demonstration -Slide
+(001) representation techniques for text -Problem-Solving -Jurafsky and Martin
+7.9.26 classification. (2026), Chapter 4.
+- Implement a text classification
+(002) model using existing ML
+8.9.26 algorithms.
+
+- Evaluate classification
+performance using appropriate
+metrics.
+8 2 Sentiment Analysis - Implement rule-based and -Demonstration -Slide
+(001) machine learning approaches to -Problem-Solving -Jurafsky and Martin
+9.9.26 sentiment analysis. -Assignment 1 (2026), Chapter 4.
+- Apply feature engineering
+(002) techniques specific to sentiment
+11.9.26 classification.
+9 3 Part-of-Speech (POS) - Explain the linguistic -Demonstration -Slide
+(001) tagging foundations of Part-of-Speech. -Problem-Solving
+14.9.26
+- Implement rule-based and
+(002) statistical POS tagging
+15.9.26 algorithms.
+10 3 Named Entity - Identify and classify named -Demonstration -Slide
+(001) Recognition (NER) entities in text using rule-based -Problem-Solving
+16.9.26 and ML approaches.
+
+(002) - Implement sequence labeling
+18.9.26 techniques for NER tasks.
+11 3 Context-Free - Define context-free grammars -Demonstration -Slide
+(001) Grammars (CFG) & and their role in syntactic -Problem-Solving -Jurafsky and Martin
+21.9.26 Dependency Parsing analysis. (2026), Chapters 18
+& 19.
+(002) - Construct grammar rules for
+22.9.26 natural language phenomena.
+
+- Apply parsing algorithms to
+analyze sentence structure.
+
+- Explain dependency grammar
+theory and tree structures.
+12 4 Information Extraction - Understand the broader aspect of -Demonstration -Slide
+(001) (IE) Information Extraction (IE) and -Problem-Solving -Jurafsky and Martin
+23.9.26 the techniques involved. (2026), Chapter 20.
+- Build a simple knowledge graphs
+(002) from unstructured text using IE
+25.9.26 techniques.
+
+3
+ 13 1, 2, Midterm Revision
+(001) 3, 4
+28.9.26
+
+(002)
+29.9.26
+14 1, 2, Midterm Exam
+(001) 3, 4
+30.9.26
+
+(002)
+2.10.26
+15 4 Vector Embeddings - Explain the concept of distributed -Demonstration -Slide
+(001) word representations. -Problem-Solving
+5.10.26
+Understand the mathematical
+(002) foundations of vector space models.
+6.10.26
+16 4 Vector Embeddings - Implement Word2Vec and -Demonstration -Slide
+(001) GloVe embedding algorithms. -Problem-Solving
+7.10.26 -Assignment 2
+- Evaluate word embeddings using
+(002) intrinsic and extrinsic methods.
+9.10.26
+17 4 Introduction to Neural - Design neural network -Demonstration -Slide
+(001) Network for Text architectures for text -Problem-Solving
+14.10.26 Classification classification.
+
+- Evaluate model performance
+(002)
+using appropriate metrics.
+13.10.26
+18 4 Introduction to Neural - Optimize neural network training -Demonstration -Slide
+(001) Network for Text for text data. -Problem-Solving
+19.10.26 Classification
+- Implement CNN and RNN
+(002) variants for text processing.
+16.10.26
+19 4 Transformers - Explain attention mechanisms in -Demonstration -Slides
+(001) Architecture neural sequence models. -Problem-Solving -Vaswani et al.
+21.10.26 (2017b)
+- Understand transformer
+(002) architecture and its applications
+20.10.26 in NLP.
+20 4 Transformers - Applied Transformers in Text -Demonstration -Slides
+(001) Architecture Classification. -Problem-Solving -Vaswani et al.
+26.10.26 (2017b)
+- Explore the potential of applying
+(002) Transformers to the Final Project.
+23.10.26
+21 1, 2, Final Project Progress - Present preliminary results and -One-on-one
+(001) 3, 4, 5 Feedback progress of final project. meeting for all
+28.10.26 groups
+- Incorporate feedback to improve
+project methodology and
+(002) implementation.
+27.10.26
+22 4 RAG and Agents - Explain the core concepts of -Demonstration -Slide
+(001) Retrieval-Augmented Generation -Problem-Solving
+2.11.26 (RAG), including retrieval,
+
+(002)
+4
+30.10.26 indexing, and generation
+components.
+
+- Explain the concept of AI agents
+and how they extend language
+models with tool use and
+reasoning.
+
+- Set up a local open-source model
+using Ollama for experiments.
+23 4 RAG and Agents - Build a simple RAG pipeline -Demonstration -Slide
+(001) using an open-source Ollama -Problem-Solving
+4.11.26 model for retrieval-augmented
+generation.
+(002) - Evaluate the strengths and
+3.11.26 limitations of RAG and agent-
+based approaches compared to
+standalone language models.
+24 4 Automatic Speech - Explain the components of -Demonstration -Slide
+(001) Recognition (ASR) Automatic Speech Recognition -Problem-Solving -Jurafsky and Martin
+11.11.26 (ASR) systems. (2026), Chapter 16.
+- Implement basic ASR
+preprocessing and feature
+(002) extraction.
+6.11.26
+25 4 Automatic Speech - Apply neural approaches to -Demonstration -Slide
+(001) Recognition (ASR) speech-to-text conversion. -Problem-Solving -Jurafsky and Martin
+16.11.26 (2026), Chapter 16.
+- Build end-to-end ASR
+(002) applications using modern
+frameworks.
+10.11.26
+26 5 NLP for low-resource - Identify challenges specific to -Case Study -Slide
+(001) language low-resource language.
+18.11.26
+- Evaluate methodologies and
+(002) approaches used in low-resource
+language processing.
+13.11.26
+- Identify and analyze research
+papers focused on Khmer NLP
+applications.
+27 1, 2, Final Project - Assist with any critical errors
+(002) 3, 4, 5 Emergency Assistance within the project.
+17.11.26
+28 1, 2, Final Project - Present and demonstrate their -Student's
+(001) 3, 4, 5 Presentation NLP project Presentation
+30.11.26
+
+(002)
+20.11.26
+29 1, 2, Final Project - Present and demonstrate their -Student's
+(001) 3, 4, 5 Presentation NLP project Presentation
+2.12.26
+
+(002)
+27.11.26
+30 1, 2, Final Project - Present and demonstrate their -Student's
+(002) 3, 4, 5 Presentation NLP project Presentation
+1.12.26
+
+5
+Materials
+Required Textbook
+- Daniel Jurafsky and James H. Martin. 2026. Speech and Language Processing: An
+Introduction to Natural Language Processing, Computational Linguistics, and Speech
+Recognition with Language Models, 3rd edition. Online manuscript released January 6, 2026.
+https://web.stanford.edu/~jurafsky/slp3.
+
+Supplementary References
+- Stanford CS 224N | Natural Language Processing with Deep Learning. (n.d.).
+https://web.stanford.edu/class/cs224n/
+
+- Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, L., &
+Polosukhin, I. (2017b). Attention is All you Need. arXiv (Cornell University), 30, 5998-6008.
+https://arxiv.org/pdf/1706.03762v5
+
+Additional resources will be available on Canvas.
+
+Technical Requirements
+This course will use Canvas. It will be your gateway to assignments, submission of
+assignments, and issuance of grades. It is imperative that you know how to access and navigate
+Canvas. Please contact the IT Department if you are having difficulty accessing your Canvas
+account.
+
+Aside from Canvas, the minimum technical requirements for this course are:
+- Laptop with Internet Access. Make sure to bring your laptop with you to all sessions as there
+will be lab practices that requires using laptop.
+- Download and install the latest version of Python (highly recommend version > 3.12) for your
+OSs from: https://www.python.org/downloads
+
+The choice of the compiler (IDE) is up to you, and the most popular choices are:
+- VS Code (highly recommended).
+- Jupyter Notebook.
+- Google Colab.
+
+For VS Code, please make sure to also install the Jupyter Notebook extensions as most of the
+code provided will be in notebook format (.ipynb). Instructions will be provided.
+
+Class Policy
+Behavior
+Professional courtesy and etiquette are required at all times in the classroom. Please respect
+the right of other students not to be disturbed, distracted, or interrupted in their learning by your
+behavior. This includes:
+- Punctuality reflects that you are respectful of everyone in class.
+- Interruptions, private conversation, note passing, and texting are not allowed.
+- Cell phones should be turned off or on silent mode.
+- Electronic devices will be exclusively used for course related work.
+- Participation in class discussion is an essential part of the class.
+
+At the discretion of the professor, violations of the above may result in a penalty such as a
+grade reduction, being asked to leave class for the day, withdrawal from the course, and/or
+disciplinary action under the Student Code of Conduct.
+6
+ Communication
+It is essential for students to communicate to the instructor any needs, concerns, or questions as
+early as possible. I have posted certain office hours when I will be available to meet. If you need to
+meet outside of those times, you can always contact me for an appointment. Please note that any
+pertinent issues MUST be addressed early in the course before they become a serious hindrance to your
+coursework. Please do not hesitate to contact me if you have any concerns.
+
+Attendance
+Student attendance is essential for maximizing the value of the academic experience. Any
+student who is absent for 25% or more of class time will fail the class automatically.
+
+Academic Integrity
+Academic dishonesty will not be tolerated and is considered a serious offense. Academic
+integrity is a basic principle that requires all students to take credit only for the ideas and efforts that
+are their own. For incidents of plagiarism, the student will receive a warning, failure on the
+assignment, failure of the course, suspension, or expulsion-as determined by the professor and
+school dean. The professor may set up Turnitin for plagiarism check on specific Canvas assignments.
+
+Students with Disability
+AUPP is committed to making reasonable accommodations for students with disabilities.
+Students with any type of impairment that may make it difficult to succeed in this course are
+encouraged to inform the teacher as soon as possible in writing or through a private meeting. Any
+information will be kept confidential. Please note, however, that accommodation can only be granted
+in cases of a documented disability, and that you must request an accommodation before it can be
+given on any assignment, exam, or in-class activity.
+
+More policies can be found in the AUPP Academic and Student Policies & Regulations.
+
+7

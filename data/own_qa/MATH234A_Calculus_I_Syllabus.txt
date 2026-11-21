@@ -1,0 +1,172 @@
+Fall 2026 Semester
+MATH 234A - Analytic Geometry and Calculus I
+5 credits
+
+Instructor/Professor: Dr. Cheab Sovuthy
+Class Location: Lecture Theater C13.1 (TLC)
+Class Time: 01:45PM - 04:15PM MW (001) & 10:15AM -12:45PM TF (002)
+Office Location: B15.2
+Office Hours: 8.00am - 5.00pm
+E-mail: s.cheab@aupp.edu.kh
+______________________________________________________________________
+
+Course Introduction:
+IT students benefit from studying analytical geometry and calculus as these fields provide
+essential mathematical tools for understanding and developing algorithms. Analytical
+geometry helps in visualizing and manipulating data in multidimensional spaces, crucial for
+graphics and computer-aided design. Calculus is fundamental for analyzing algorithms'
+efficiency and developing solutions for optimization problems, which are prevalent in IT.
+
+Course Learning Outcomes (CLOs):
+
+CLO Major PLO CLO Classification
+# #
+1 Understand functions as models of real-world 1,2,3,4,5,6 Knowledge, Skill
+phenomena, applying them to analyze and solve
+problems in computer science contexts.
+2 Grasp the concept of limits and derivatives, using 1,2,3,4,5,6 Knowledge, Skill
+them to develop algorithms and analyze
+computational complexities.
+3 Apply differentiation rules to optimize algorithms, 1,2,3,4,5,6 Knowledge, Skill
+improve data analysis techniques, and model dynamic
+systems in computer science.
+4 Utilize differentiation in various applications to solve 1,2,3,4,5,6 Knowledge, Skill
+complex computational problems.
+
+5 Learn integration techniques to solve problems in 1,2,3,4,5,6 Knowledge, Skill
+computer science, including computing areas,
+volumes, and solving differential equations.
+
+Note: Mastering these concepts can enhance Cambodia's technological advancement,
+empowering locals to innovate in AI, data analysis, and optimization.
+
+1 | Analytic Geometry and Calculus I
+Textbooks:
+Required:
+1. Calculus: Early Transcendentals, 8th Edition by James Stewart
+Additional Resources:
+Additional resources will be available on Canvas.
+
+Technical Requirements:
+
+This course will use Canvas. It will be your gateway to homework and reading assignments, as
+well submission of homework, acknowledgment of reading assignments, and issuance of
+grades. It is imperative that you know how to access and navigate Canvas. Your grade will, to
+a certain degree, depend on how well you can access and navigate Canvas. Please contact the
+IT Department if you are having difficulty accessing your Canvas account.
+
+Course Structure:
+While we will have lectures in this class, this course has been designed to encourage you to be
+active in your learning and engage your classmates. More practice exercises will be provided
+from time to time for you to do in your own time. Practice makes progress towards mastering
+the subject. This also allows you to score high, hence better final grade.
+
+Course Requirements:
+There will be assignments, quizzes, midterm and final exams. The exam will include both
+objective and subjective questions, e.g., multiple choice, short answer, and short essay. They
+will be based on lectures material and other learning resources provided during the course.
+
+Grading Criteria:
+Please provide a description of how you intend to calculate the final grade:
+
+Assessment % or points of class grade CLO # Due Date
+Assignment & Quiz 40% 1,2,3,4,5 Weekly
+Mid Term Exam 30% 1,2,3 Week 8
+Final Exam 30% 3,4,5 After Week 15
+TOTAL 100%
+Note: Subject to change. Students will be notified when required.
+
+Grading Scale: You will receive a letter grade based on the grading scale specified in the
+AUPP Academic and Students Regulations. (see here)
+
+Course Policy:
+Behavior: Professional courtesy and etiquette are required at all times in the classroom. Please
+respect the right of other students not to be disturbed, distracted, or interrupted in their
+learning by your behavior. This includes:
+- Punctuality. It reflects that you are ready and willing to undertake the task at hand and
+are respectful of others involved;
+- Interruptions, private conversation, note passing, and texting are not allowed;
+- Cell phones should be turned off or on silent mode;
+- Electronic devices will be exclusively used for course related work.
+- Participation in class discussion is an essential part of the class.
+At the discretion of the Instructor, violations of the above may result in a penalty such as a
+grade reduction, being asked to leave class for the day, withdrawal from the course, and/or
+2 | Analytic Geometry and Calculus I
+disciplinary action under the Student Code of Conduct.
+
+Communication: It is essential for students to communicate to the instructor any needs,
+concerns or questions during the conduct of the course. I have an open-door policy. I believe
+that if a student has an issue to bring up, I must make myself available until all questions are
+answered and the issues are resolved. Consequently, I have posted certain office hours when I
+will be available to meet. If you need to meet outside of those times, you can always contact
+me for an appointment. Please note that any pertinent issues MUST be addressed early in the
+course before they become a serious hindrance to your coursework. Please do not hesitate to
+contact me if you have any concerns.
+
+Attendance: Student attendance is essential for maximizing the value of academic experience.
+If a student does not attend class, he/she cannot participate and will deprive himself/herself and
+the rest of the class from this experience. Consequently, students are required to attend all
+sessions to receive full credit for the course. Should a student be excused from attending class,
+he/she will be expected to make arrangements with the instructor prior to missing a class.
+Students will only be allowed a 10% of unexcused absences from the class. Furthermore, any
+student who is absent for 25% of class time or more will fail the class automatically.
+Consequently, the students must communicate early with the professor or bring documentation
+after an emergency absence. Do not expect a favorable resolution to any unexcused absences
+if you delay bringing it up until the of the course.
+
+Late Work:
+To receive credit, assignments must be turned in on time.
+
+Incomplete Grade: Requests for incompletes are processed in accordance with the AUPP
+procedures outlined in the university catalog. In summary, requests for incompletes will be
+considered at the discretion of the faculty member when:
+- The student has completed a substantial portion of the course work, and
+- Student and faculty have signed a statement agreeing to the work that needs to be
+completed.
+The student must complete all work in the semester immediately following the semester in
+which the grade of Incomplete was earned, or the grade will be changed to F.
+
+Withdrawals: Withdrawals are processed in accordance with procedures outlined in the
+AUPP catalog. (See here.)
+
+Academic Integrity: Academic dishonesty will not be tolerated and is considered a serious
+offense. Academic integrity is a basic principle that requires all students to take credit only
+for the ideas and efforts that are their own. For the first incident of plagiarism, accidental or
+intentional, the student will receive a first warning from the instructor, an automatic failure
+on the assignment and the incident will be reported to the VPSAA. For the second incident,
+the student will receive a second warding from the VPSAA and will fail the course. A third
+incident may lead to suspension or expulsion, as determined by the VPSAA. To avoid
+problems, learn to use the APA format for all references. See here for the APA guide.
+
+Students with Disability: AUPP is committed to making reasonable accommodations for
+students with disabilities. Students with any type of impairment that may make it difficult to
+succeed in this course are encouraged to inform the teacher as soon as possible in writing or
+3 | Analytic Geometry and Calculus I
+through a private meeting. Any information will be kept confidential. Please note, however,
+that accommodation can only be granted in cases of a documented disability, and that you
+must request an accommodation before it can be given on any assignment, exam, or in-class
+activity.
+
+Course Schedule
+
+Date Topic Activity Material
+Week 1 Functions and Models Lecture, Tutorial, Discussion In Canvas/Paper
+Week 2 Functions and Models Lecture, Tutorial, Discussion In Canvas/Paper
+Week 3 Functions and Models Lecture, Tutorial, Discussion In Canvas/Paper
+Week 4 Limits and Derivatives Lecture, Tutorial, Discussion In Canvas/Paper
+Week 5 Limits and Derivatives Lecture, Tutorial, Discussion In Canvas/Paper
+Week 6 Limits and Derivatives Lecture, Tutorial, Discussion In Canvas/Paper
+Week 7 Differentiation Rules Lecture, Tutorial, Discussion In Canvas/Paper
+Week 8 Mid Term Exam Exam In Canvas/Paper
+Week 9 Differentiation Rules Lecture, Tutorial, Discussion In Canvas/Paper
+Week 10 Application of Differentiation Lecture, Tutorial, Discussion In Canvas/Paper
+Week 11 Application of Differentiation Lecture, Tutorial, Discussion In Canvas/Paper
+Week 12 Application of Differentiation Lecture, Tutorial, Discussion In Canvas/Paper
+Week 13 Integrals Lecture, Tutorial, Discussion In Canvas/Paper
+Week 14 Integrals Lecture, Tutorial, Discussion In Canvas/Paper
+Week 15 Application of Integrals Lecture, Tutorial, Discussion In Canvas/Paper
+Week 16 Final Exam Exam In Canvas/Paper
+
+Note: The contents of this syllabus may be subject to change.
+
+4 | Analytic Geometry and Calculus I

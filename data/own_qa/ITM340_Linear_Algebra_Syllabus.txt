@@ -1,0 +1,118 @@
+Summer 2026 - 3 credits
+
+Course Description
+
+In this course, we will explore fundamental concepts and techniques essential to
+understanding and solving a wide range of mathematical, scientific, and IT problems. Over
+the duration of this course, six key topics that form the backbone of linear algebra will be
+covered: Systems of Linear Equations, Matrix Algebra, Determinants, Vector Spaces,
+Eigenvalues and Eigenvectors, and Orthogonality and Least Squares.
+
+Course Outline:
+
+Unit 1: Linear Equations in Linear Algebra - systems of linear equations - row reduction and
+echelon forms - vector equations - the matrix equation - solution sets of linear systems -
+linear independence - introduction to linear transformations
+
+Unit 2: Matrix Algebra - matrix operations, the inverse of a matrix, characterizations of
+invertible matrices, partitioned matrices, and matrix factorizations - the Leontief input-output
+model - applications to computer graphics
+
+Unit 3: Determinants - introduction to determinants, properties of determinants, Cramer's
+rule, volume, and linear transformations
+
+Unit 4: Vector Spaces - vector spaces and subspaces - null spaces, column spaces, row
+spaces - coordinate systems - the dimension of a vector space - change of basis - digital
+signal processing - applications to difference equations
+
+Unit 5: Eigenvalues and Eigenvectors - eigenvectors and eigenvalues - the characteristic
+equation - diagonalization - eigenvectors and linear transformations - complex eigenvalues -
+discrete dynamical systems - applications to differential equations - applications to Markov
+chains
+
+Unit 6: Orthogonality and Least Squares - inner product, length, and orthogonality -
+orthogonal sets - orthogonal projections - the Gram-Schmidt process - Least-squares
+problems - machine learning and linear models - inner product spaces - applications of inner
+product spaces
+
+Course Assessments:
+
+Assessment Task | % of Course Grade | Due Session #
+Assignments + Quiz | 30 | Check in Canvas
+Mid-Term | 30 | Week 5
+Final Exam | 40 | Week 9
+TOTAL | 100%
+
+Materials
+Required Textbook
+Linear Algebra and Its Applications by David C. Lay et al. ISBN: 978-1-292-35121-6
+
+Class Policy
+
+Preparation
+
+While we have lectures, you are encouraged to be active in your learning and engage your
+classmates. The required reading may be demanding, challenging, and rigorous. However,
+we will devote class time to discussion and in-class activities. This will ensure that you
+maximize your opportunities to ask questions and engage your classmates through group
+activities. As such, it is important that you read the material before each class and come
+prepared to discuss it.
+
+Behavior
+
+Professional courtesy and etiquette are always required in the classroom. Please respect
+other students' right to learn without being disturbed, distracted, or interrupted by your
+behavior. This includes:
+
+Punctuality reflects that you are respectful of everyone in class.
+Interruptions, private conversations, passing, and texting are not allowed.
+Cell phones should be turned off or put in silent mode.
+Electronic devices will be exclusively used for course-related work.
+Participation in class discussions is essential.
+
+At the professor's discretion, violations of the above may result in penalties such as a grade
+reduction, being asked to leave class for the day, withdrawal from the course, and/or
+disciplinary action under the Student Code of Conduct.
+
+Communication
+
+It is essential for students to communicate any needs, concerns, or questions to the
+instructor as early as possible. I have posted certain office hours when I will be available to
+meet. If you need to meet outside those times, you can always contact me to schedule an
+appointment. Please note that you must address any pertinent issues early in the course
+before they become a serious hindrance to your coursework. Please do not hesitate to
+contact me if you have any concerns.
+
+Attendance
+
+Student attendance is essential for maximizing the value of academic experience. Any
+student who is absent for 25% or more of class time will automatically fail the class.
+
+Academic Integrity
+
+Academic dishonesty will not be tolerated and is considered a serious offense. Academic
+integrity is a basic principle requiring all students to take credit only for their own ideas and
+efforts. For incidents of plagiarism, the student will receive a warning, failure on the
+assignment, failure of the course, suspension, or expulsion-as determined by the professor
+and school dean. The professor may set up Turnitin for plagiarism checks on specific
+Canvas assignments.
+
+Students with Disability
+
+AUPP is committed to making reasonable accommodations for students with disabilities.
+Students with any impairment that may make it difficult to succeed in this course are
+encouraged to inform the teacher as soon as possible, in writing or in a private meeting. Any
+information will be kept confidential. Please note, however, that accommodation can only be
+granted in cases of documented disability and that you must request accommodation before
+it can be given for any assignment, exam, or in-class activity.
+
+More policies can be found in the AUPP Academic and Student Policies & Regulations (link
+to an external site.).
+
+Class Schedule:       Monday, Tuesday, Thursday, and Friday: 12:00 PM - 01:30 PM
+
+Classroom:            Lecture Theater - D2
+
+Contact Info:         k.georgeantony@aupp.edu.kh
+
+Office Location:     B4

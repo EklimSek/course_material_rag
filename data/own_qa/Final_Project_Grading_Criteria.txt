@@ -1,0 +1,67 @@
+Grading Criteria for Final Project Submission
+
+Final Grade Breakdown:
+
+-   Idea (35%): Creativity, relevance, complexity, and alignment with learning objectives (Highlighted in the syllabus).
+
+-   Execution (35%): Quality/complexity/realistic, functionality, ease of use, and user experience.
+
+-   Usefulness & Navigating Tech Troubleshooting (30%): Usefulness and ability to shown problem-solving ability, tool selection, and adaptation of new technologies/tools.
+
++---------------------------------------------+--------------------------------------------------------------------------+------------------------------------------------------------------------------------------------+
+| Phase                                       | Tasks                                                                    | Graded Criteria                                                                                |
++=============================================+==========================================================================+================================================================================================+
+| 1. Proposal (Idea)                          | - Brainstorm project ideas.                                              | Idea (35%):                                                                                    |
+|                                             | - Research feasibility.                                                  | - Creativity & innovation.                                                                     |
+|                                             | - Define scope & objectives.                                             | - Relevance & usefulness to real-world problems.                                               |
+|                                             | - Technology stack.                                                      | - Business model, service to other.                                                            |
++---------------------------------------------+--------------------------------------------------------------------------+------------------------------------------------------------------------------------------------+
+| 2. Design                                   | - Business module, system design.                                        | Business Idea/usefulness (10%)                                                                 |
+|                                             |                                                                          |                                                                                                |
+|                                             |                                                                          | Technical design (10%):                                                                        |
+|                                             |                                                                          | complexity/simplicity.                                                                         |
++---------------------------------------------+--------------------------------------------------------------------------+------------------------------------------------------------------------------------------------+
+| 3. Implementation (Execution)               | - How did you do it? Technical requirements, technology used             | Execution (25%):                                                                               |
+|                                             | features.                                                                | - Clean, efficient code.                                                                       |
+|                                             | - Design & requirements.                                                 | - Feature completeness.                                                                        |
++---------------------------------------------+--------------------------------------------------------------------------+------------------------------------------------------------------------------------------------+
+| 4. Presentation & Knowledge                 | - Demonstrates full understanding and insight into the task & objectives | Execution (10%):                                                                               |
+|                                             |                                                                          | - Demonstrates deep understanding and critical thinking. Strong knowledge of ins and outs...etc. |
+|                                             |                                                                          | Troubleshooting (5%):                                                                          |
+|                                             |                                                                          | - Insightful retrospective.                                                                    |
++---------------------------------------------+--------------------------------------------------------------------------+------------------------------------------------------------------------------------------------+
+| 5. Final Submission                         | - Presentation                                                           | Presentation (5%):                                                                             |
+|                                             |                                                                          | - Impactful demo.                                                                              |
+|                                             | - Demo video if applicable.                                              | Execution (5%):                                                                                |
+|                                             | - Well preparedness & understanding.                                     | - Idea usefulness                                                                              |
+|                                             |                                                                          |                                                                                                |
+|                                             |                                                                          | - Presentation success/Answer questions...etc.                                                 |
++---------------------------------------------+--------------------------------------------------------------------------+------------------------------------------------------------------------------------------------+
+
+Key Tips for Success
+
+1.  Idea (35%):
+
+    -   Avoid: Generic projects (e.g., basic website). Do: Solve niche problems (e.g.,
+
+2.  Execution (35%):
+
+    -   How did the group do it? What is the role of each member?
+
+3.  Originality & usefulness (30%):
+
+    -   How original is your idea? Something that is really interesting and useful to others around you and society in general.
+
+Example Project Ideas
+
+Do something that is useful and of interest to you or your community. For instance:
+
+-   Website or application for specific purpose: Students create a personal or business App/website using any technology, to provide a service or serve a useful purpose.
+
+-   Writing a Program: Students can write a programs in languages like Python or JavaScript to illustrate basic coding concepts for a useful program.
+
+-   Data Management Project: A group of students can design and populate a basic database using Microsoft Access or Google Sheets to organize and analyze data.
+
+-   AI or IT Ethics Case Study: A group of students research and present on topics such as data privacy, cyberbullying, impact of AI on.......
+
+-   Network Setup Simulation: A group of students design a small home or office network layout, explaining devices and connections.

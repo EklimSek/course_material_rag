@@ -1,0 +1,297 @@
+Course Syllabus
+ICT 360-Introduction to Internet of Things
+3 Credits (3 Classroom Credit)
+
+School Name: Digital Technologies
+Program Name: Degree & Major
+Semester: Fall 2025
+Class Schedule: Mon/Thurs: (001) 08:30-10:00; (002) 12:00-01:30; (003) 01:45-03:15
+Classroom: Emerging Tech Lab-Robotic and IoT
+Prof.'s Name: Mr. SENG Theara
+Degree & Major: Master in Electronics and Robotics
+Contact Info: Email: t.seng@aupp.edu.kh
+Office Location: B15-Faculty Reception, Emerging Tech Lab-Robotic and IoT
+Office Hours: 8:00AM-5:00PM
+
+Note: The syllabus is intended to provide guidance as to students' and the professor's
+obligations for this course. However, the professor reserves the right to modify syllabus items
+as needs arise, and students will be notified of any modifications.
+___________________________________________________________________________
+
+Course Description
+This course introduces students to the fundamentals of Internet of Things (IoT) through
+hands-on projects using the Raspberry pi platform. Over 16 weeks, learners will explore how
+to connect devices, integrate sensors and actuators, and build applications that bridge the
+physical and digital worlds. Each week features a new device or module, giving students
+broad exposure to real-world IoT components and applications.
+
+Students will gain practical experience in device programming, data collection, remote
+control, and visualization. Along the way, they will design interactive systems, connect
+devices to cloud services, and learn how multiple IoT nodes can communicate with each
+other. By the end of the course, participants will be able to design, implement, and present a
+working IoT prototype that demonstrates core concepts of connectivity, automation, and data-
+driven applications.
+
+Table 1: Program Learning Outcomes (PLOs)
+
+PLO PLO Statement
+Ref. By the end of the program, students will be able to:
+#
+1 Demonstrate advanced knowledge in ICT concepts.
+2 Acquire expertise in ICT fields, enabling them to address complex ICT challenges
+effectively.
+
+1
+ 3 Develop critical thinking and problem-solving skills, applying them to analyze and
+resolve complex ICT-related issues and challenges
+4 Cultivate effective communication and teamwork abilities, facilitating
+collaboration and knowledge sharing in multidisciplinary ICT environments.
+5 Exemplify ethical responsibility and effective interpersonal skills, enabling them to
+collaborate professionally and make ethically informed decisions.
+6 Excel in quantitative analysis, leverage cutting-edge information technology, and
+communicate effectively, enhancing their ICT problem-solving and communication
+abilities.
+7 Demonstrate proficiency in executing technical tasks, practical applications, or
+laboratory experiments relevant to their chosen field of study.
+
+Table 2: Course Learning Outcomes (CLOs)
+[All sections of the same course must share the same CLOs.]
+CLO CLO Statement CLO Class PLO Ref. #
+Ref. By the end of the course, students will be able to:
+#
+1 Understand the architecture, components, and real-
+world applications of IoT systems. Knowledge, 1,2,3,4
+Skill
+2 Set up and program a Raspberry Pi as an edge
+device for IoT projects. Knowledge, 1,2,3,4
+Skill
+3 Read and process data from multiple sensors using Knowledge, 1,4,5
+Python. Skill
+4 Send and receive data via MQTT and HTTP using Knowledge, 1,2,3,4
+public and private cloud services. Skill
+5 Visualize real-time sensor data on custom Knowledge, 1,2,3,4
+dashboards using Firebase, Node-RED, and Skill
+Grafana.
+6 Control devices remotely via mobile apps and web Knowledge, 3,4,5,6
+interfaces. Skill
+7 Implement voice-controlled actions using Amazon Knowledge, 3,4,5,6
+Alexa. Skill
+8 Design and build a complete IoT project integrating Knowledge, 3,4,5,6
+multiple platforms and communication methods. Skill
+
+Statement of relevance to Cambodia: During the course there will be opportunities to relate
+the subject matter and assessments to the Cambodian context.
+
+Table 3: Course Assessments
+[Use multiple types of assessment and provide rubrics for writing work.]
+Assessment Task % of CLO Ref. # Due Session #
+Course
+Grade
+Mini Project 20% 1,2,3,4,5,6,7,8 Check Canvas
+Quizzes 15% 1,2,3,4,5,6,7,8 Check Canvas
+Assignment 15% 1,2,3,4,5,6,7,8 Check Canvas
+Midterm Exam 10% 1,2,3,4 Check Canvas
+Final Project 20% 1,2,3,4,5,6,7,8 Check Canvas
+Lab 20% 1,2,3,4,5,6,7,8 Check Canvas
+TOTAL 100%
+
+Grading Scale: You will receive a letter grade based on the AUPP grading scale.
+
+Table 4: Course Outline
+
+Sessio CL Topic Lesson Learning Outcome (LLO) T&L Method Material
+n O The lesson enables students to:
+[1.5 Ref.
+hr] #
+1 1,2 Toolchain - Install ESP32 IDE and drivers Demo + Guided Laptops, ESP32,
+Setup & First - Upload and run a blink program Setup USB cables, IDE
+Flash - Use Serial Monitor for debugging
+- Troubleshoot flashing issues
+2 1,3 Telegram Relay - Wire relay safely with ESP32 Demo + Lab ESP32, relay
+Control - Create and configure a Telegram bot module, Telegram
+- Implement ON/OFF commands
+- Verify relay state feedback
+3 1,2,3 DHT11 Rule - Interface DHT11 sensor Code-along + Lab ESP32, DHT11,
+with Telegram - Read and validate temperature data relay
+- Apply rule-based control logic
+- Send alerts via Telegram
+4 1,2 Ultrasonic - Explain ultrasonic distance Mini-lecture + ESP32, HC-SR04,
+Sensor with I2C measurement Lab LCD1602 (I2C)
+LCD - Measure distance using HC-SR04
+- Configure I2C communication
+- Display formatted data on LCD
+5 1,2,3 Local HTTP - Configure ESP32 Wi-Fi station mode Guided Lab ESP32, sensors,
+,5 Control & Web - Build a local web server browser
+UI - Display sensor data on web UI
+- Control hardware via browser
+6 1,2,3 IR Sensor & - Decode IR or obstacle sensor signals App Demo + Lab ESP32, IR sensor,
+Blynk - Configure Blynk dashboard Blynk
+Introduction - Map hardware events to virtual pins
+- Analyze control latency
+7 1,2,3 Servo Control - Control servo using PWM Lab + Quiz ESP32, SG90
+,5 via Blynk + - Map slider values to angles servo, Blynk
+Quiz - Apply motion limits and smoothing
+- Assess understanding via quiz
+8 1,4 Mini Project 1 - - Define system requirements Studio Build Team kits, checklist
+Hardware - Draw architecture diagrams
+Design - Wire sensors and actuators safely
+- Perform power and safety checks
+9 2,3,4 Mini Project 1 - - Implement firmware logic Sprint Lab ESP32, Git
+Software - Integrate UI or alerts repository
+- Apply version control practices
+- Test system functionality
+10 3,4,5 Mini Project 1 - - Demonstrate system features Presentations Hardware,
+Demonstration - Explain design decisions slides/video
+
+3
+ - Reflect on reliability and UX
+- Receive peer feedback
+11 2,3,5 BME280 with - Interface BME280 sensor Flow Demo + Lab ESP32, BME280,
+Node-RED - Stream data to Node-RED Node-RED
+- Build real-time dashboard
+- Configure threshold alerts
+12 3,5 InfluxDB & - Store sensor data in InfluxDB Walkthrough + InfluxDB, Grafana
+Grafana - Query time-series data Lab
+- Create real-time dashboards
+- Analyze 24-hour trends
+13 3,5 MQTT + - Publish data using MQTT Walkthrough + ESP32, MQTT,
+Grafana - Subscribe via Node-RED Lab Node-RED,
+Dashboard - Store MQTT data in InfluxDB Grafana
+- Design scalable dashboards
+14 1,2,3 Color Sensor - Interface color sensor Demo + Lab ESP32, TCS34725
+,5 Analytics - Classify detected colors
+- Log color counts
+- Visualize data with charts
+15 1,2 Motor Control - Explain H-bridge principles Mini-lecture + ESP32,
+(H-Bridge & - Control motor speed and direction Lab L298N/DRV8833,
+PWM) - Implement PWM signals motor
+- Discuss flyback and current limits
+16 2,3,4 MIT App - Build Android app UI Guided Lab Android/Emulator,
+Inventor + - Connect app to Firebase MIT App, ESP32
+Firebase - Control ESP32 remotely
+- Measure system latency
+17 2,3,4 Mobile App - Add status feedback Studio Lab Same as Session 16
+Polishing & - Implement debounce logic
+Auth - Apply simple authentication
+- Improve usability
+18 1,4 Mini Project 2 - - Select suitable components Studio Build Team kits
+Hardware - Design power domains
+- Update wiring diagrams
+- Verify electrical safety
+19 2,3,4 Mini Project 2 - - Implement device communication Sprint Lab Laptops, servers
+,5 Software I - Build dashboards
+- Add alarms and logging
+- Test system stability
+20 2,3,4 Mini Project 2 - - Refine firmware logic Sprint Lab Laptops, servers
+,5 Software II - Optimize cloud integration
+- Improve error handling
+- Prepare for demo
+21 3,4,5 Mini Project 2 - - Present completed system Presentations Project kits
+Demo - Conduct peer review
+- Document improvements
+- Reflect on teamwork
+22 1,2,3 RFID Data - Read RFID UID Mini Lecture ESP32, RFID
+Logging - Store data in Google Sheets reader, server
+- Handle read errors
+- Discuss logging use cases
+23 2,3 Firebase Lamp - Use Firebase REST/SDK Demo + Lab ESP32, relay,
+Control - Sync cloud state with ESP32 Firebase
+- Control relay remotely
+- Verify feedback loop
+24 1,2,3 RFID with - Read RFID UID Demo + Lab ESP32,
+Firestore - Write attendance records MFRC522/PN532
+- Handle retries and failures
+- Validate stored data
+
+4
+25 2,3,4 RFID Flask - Build Flask API endpoints Code-along + Lab Flask server,
+Dashboard - Display attendance tables Firebase SDK
+- Filter records by date
+- Connect backend to Firestore
+26 2,3,4 Dashboard - Add CSV export feature Lab + Mini Same as Session 25
+,5 Refinement - Apply attendance rules Presentations
+- Add charts and summaries
+- Document APIs
+27 1,4,5 Final Project - Define project scope Design Studio Planning templates,
+Planning & - Design system architecture kits
+Hardware - Assemble hardware safely
+- Plan milestones
+28 2,3,4 Final Project - Implement core firmware Sprint Lab Laptops, servers
+,5 Software & - Select cloud platform
+Cloud - Add logging and alerts
+- Perform integration testing
+29 3,4,5 Final Project - Demonstrate working system Presentations + Slides, demo rigs
+Presentation - Defend design choices Q&A
+(Day 1) - Discuss security and power trade-offs
+- Answer technical questions
+30 3,4,5 Final Project - Continue demonstrations Presentations + Same as Session 29
+Presentation - Reflect on learning outcomes Reflection
+(Day 2) - Provide course feedback
+- Summarize key takeaways
+
+Materials
+Required Textbook
+- Peter Waher (2022). Mastering Internet of Things with ESP32: Practical IoT
+Development with Sensors, Actuators, and Cloud Platforms. Packt Publishing.
+
+Supplementary References
+- Additional resources will be available on Canvas.
+- Claus Kuhnel (2021). Getting Started with ESP32 Development Using MicroPython.
+Elektor International Media.
+- Pradeeka Seneviratne (2018). Internet of Things with ESP32. Packt Publishing.
+- Peter Waher (2020). Mastering Internet of Things: Design and Build IoT Solutions with
+Cloud Integration. Packt Publishing.
+
+Class Policy
+Preparation
+While we will have lectures, you are encouraged to be active in your learning and engage your
+classmates. The required reading may be demanding, challenging, and rigorous. However, we will
+devote class time to discussion and in-class activities. This will ensure that you maximize your
+opportunities to ask questions and engage your classmates through group activities. As such, it is
+important you do the reading before each class and come prepared to discuss the material.
+
+Behavior
+Professional courtesy and etiquette are required at all times in the classroom. Please respect
+the right of other students not to be disturbed, distracted, or interrupted in their learning by your
+behavior. This includes:
+- Punctuality reflects that you are respectful of everyone in class.
+- Interruptions, private conversation, note passing, and texting are not allowed.
+- Cell phones should be turned off or on silent mode.
+- Electronic devices will be exclusively used for course related work.
+
+5
+ - Participation in class discussion is an essential part of the class.
+
+At the discretion of the professor, violations of the above may result in a penalty such as a
+grade reduction, being asked to leave class for the day, withdrawal from the course, and/or
+disciplinary action under the Student Code of Conduct.
+
+Communication
+It is essential for students to communicate to the instructor any needs, concerns, or questions as
+early as possible. I have posted certain office hours when I will be available to meet. If you need to
+meet outside of those times, you can always contact me for an appointment. Please note that any
+pertinent issues MUST be addressed early in the course before they become a serious hindrance to your
+coursework. Please do not hesitate to contact me if you have any concerns.
+
+Attendance
+Student attendance is essential for maximizing the value of the academic experience. Any
+student who is absent for 25% or more of class time will fail the class automatically.
+
+Academic Integrity
+Academic dishonesty will not be tolerated and is considered a serious offense. Academic
+integrity is a basic principle that requires all students to take credit only for the ideas and efforts that
+are their own. For incidents of plagiarism, the student will receive a warning, failure on the
+assignment, failure of the course, suspension, or expulsion-as determined by the professor and
+school dean. The professor may set up Turnitin for plagiarism check on specific Canvas assignments.
+
+Students with Disability
+AUPP is committed to making reasonable accommodations for students with disabilities.
+Students with any type of impairment that may make it difficult to succeed in this course are
+encouraged to inform the teacher as soon as possible in writing or through a private meeting. Any
+information will be kept confidential. Please note, however, that accommodation can only be granted
+in cases of a documented disability, and that you must request an accommodation before it can be
+given on any assignment, exam, or in-class activity.
+
+More policies can be found in the AUPP Academic and Student Policies & Regulations.
+
+6

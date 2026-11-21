@@ -1,0 +1,579 @@
+Study Guide: Artificial Intelligence - Introduction, History, Applications, and Societal Impact
+
+Part 1: Introduction to AI
+
+I. Defining Intelligence and Artificial Intelligence
+
+-   Intelligence: A complex property of living beings, enabling knowledge acquisition, understanding, application, problem-solving, and learning from experience.
+
+-   Artificial Intelligence (AI): The ability of machines to perform tasks typically requiring human intelligence. This involves systems that can reason, learn, act, and analyze data on a scale beyond human capabilities.
+
+II. Types of AI
+
+-   Weak AI (Narrow AI): Focuses on specific tasks (e.g., speech recognition, image processing, chatbots). Most current AI falls into this category.
+
+-   Strong or General AI (AGI): Abilities correspond to those of the human mind; can learn, understand independently, and react intelligently to various situations. Does not currently exist.
+
+-   Superintelligence (ASI): Outperforms human intelligence in almost all areas. Does not currently exist.
+
+III. AI, Machine Learning, and Deep Learning
+
+-   Artificial Intelligence: An algorithm that mimics human intelligence.
+
+-   Machine Learning (ML): A category of AI where algorithms improve performance with increased data exposure over time.
+
+-   Supervised Learning: Uses labelled data (known inputs and outputs) for training (e.g., predicting student grades based on past scores).
+
+-   Unsupervised Learning: Works with unlabelled data where outputs are unknown, finding patterns or structures (e.g., clustering customer segments).
+
+-   Reinforcement Learning: Learns through trial and error and interaction with an environment, receiving rewards for desired actions (e.g., a racing car learning to navigate a track).
+
+-   Deep Learning: A specific variant and subset of machine learning using multiple layers of networks (neural networks). Examples include image classification and natural language processing.
+
+IV. Neural Networks
+
+-   Loosely based on the human brain, composed of artificial neurons (perceptrons).
+
+-   Input Layer: Receives data.
+
+-   Hidden Layers: Process input data, can be multiple layers deep (hence "deep learning").
+
+-   Output Layer: Provides the final result.
+
+-   Common Types: Feedforward Neural Networks (FF), Recurrent Neural Networks (RNN), Long/Short Term Memory (LSTM), Convolutional Neural Networks (CNN), Generative Adversarial Networks (GAN).
+
+V. Mathematical Foundations of AI
+
+-   Linear Algebra and Matrices: Essential for data storage and processing (e.g., matrix multiplication).
+
+-   Probability and Statistics: Crucial for pattern recognition and evaluating model performance.
+
+-   Optimisation Algorithms: Used to find the best parameters for an AI model.
+
+-   Deterministic Models: Always produce the same output for a given input, based on fixed rules.
+
+-   Probabilistic Models: Account for uncertainties using probabilities, useful for predictions where not all variables are known.
+
+VI. Explainable Artificial Intelligence (XAI)
+
+-   Aims to make AI decision-making processes transparent and comprehensible.
+
+-   Black Box AI: Systems whose internal workings are difficult to understand or explain.
+
+-   White Box AI: Explainable models where the decision-making process is clear.
+
+-   Examples: Credit scoring models, melanoma detection.
+
+Part 2: History and Evolution of AI
+
+I. Origins and Early Developments (Pre-1950s)
+
+-   17th Century: Rene Descartes speculates on mechanical thinking machines.
+
+-   1842: Ada Lovelace recognizes computers' potential beyond arithmetic.
+
+-   1860s: George Boole develops Boolean algebra, a foundation for logical machines.
+
+-   1914: Leonardo Torres Quevedo builds an electromechanical chess machine.
+
+-   1936: Alan Turing describes the "Turing machine," a theoretical model for computation.
+
+-   1943: McCulloch & Pitts develop the first model of artificial neurons.
+
+-   1949: Donald Hebb describes Hebb's rule of learning.
+
+II. Early AI Development (1950s-1990s)
+
+-   1950: Alan Turing introduces the "Turing Test."
+
+-   1956: Dartmouth Conference - Birth of AI as a research field.
+
+-   1966: ELIZA - first AI-powered chat program.
+
+-   1970s: First "AI winter" due to lack of progress and funding.
+
+-   1980s: Development of expert systems and neural networks.
+
+-   1987: Second "AI winter" due to limited computing power.
+
+-   1997: IBM Deep Blue defeats Garry Kasparov in chess.
+
+III. Milestones in AI Development (2000s-Present)
+
+-   Data-driven AI (2000s-2010s):
+
+-   2011: IBM Watson wins "Jeopardy!".
+
+-   2012: AlexNet revolutionizes deep learning with Convolutional Neural Networks (CNNs).
+
+-   2016: AlphaGo by DeepMind defeats Go master Lee Sedol.
+
+-   Modern AI Era (2020s onwards):
+
+-   2020: GPT-3 revolutionizes natural language processing.
+
+-   2022: ChatGPT and DALL.E bring AI-generated content into the mainstream.
+
+-   2023+: Continued evolution of autonomous AI systems, AI-assisted medicine, and generative models.
+
+Part 3: Applications, Opportunities, and Risks of AI
+
+I. Potential Benefits and Advantages of AI
+
+-   Increased efficiency: Automation of repetitive tasks, saving time and resources.
+
+-   Innovation: New possibilities in autonomous vehicles, advanced medical diagnostics.
+
+-   Personalization: Tailoring content and recommendations (e.g., marketing, education, healthcare).
+
+-   Increased productivity: Optimizing workflows.
+
+-   Improved decision-making: Analyzing large datasets for informed decisions.
+
+-   Quality of life: Faster disease detection and treatment.
+
+-   Automation of Mundane Tasks: Freeing humans for creative work.
+
+-   Patient Empowerment: Personalized health recommendations via wearables and apps.
+
+-   Relieving Medical Practitioners' Workload: Automating administrative tasks and aiding diagnosis.
+
+II. Ethical and Societal Challenges
+
+-   Bias in data: Reinforcement of existing biases, leading to discriminatory results.
+
+-   Transparency: Difficulty in understanding "black box" AI systems, reducing trust.
+
+-   Responsibility: Unclear accountability for wrong decisions (developers, users, or AI?).
+
+-   Labor market: Potential job displacement due to automation.
+
+-   Privacy: Extensive use of personal data raises concerns about surveillance and copyrights.
+
+-   Inequality: Deepening of the digital divide due to uneven access to technologies.
+
+-   Over-reliance on technology: Potential for diminished critical thinking skills.
+
+-   Human interaction: AI cannot replicate social and emotional learning from human connections.
+
+-   Resource constraints: High costs for infrastructure, training, and maintenance.
+
+III. Security Aspects and Data Protection
+
+-   Cybersecurity: AI systems are vulnerable to manipulation and data theft.
+
+-   Responsibility for errors: Serious consequences from faulty algorithms, especially in critical areas.
+
+-   Abuse: Potential for harmful purposes (e.g., deepfakes, automated cyberattacks).
+
+-   Data collection: Large amounts of personal data raise concerns about misuse.
+
+-   Transparency: Users often lack clarity on how their data is used or stored.
+
+-   Regulations: Lack of clear international standards for AI and data handling.
+
+-   Hallucination insurance: Potential need for insurance against incorrect or misleading AI outputs.
+
+-   Deepfakes and misinformation: Challenges for information integrity and media trust.
+
+-   Running out of data: Decreasing human-generated data necessitating synthetic data and novel sources.
+
+-   Shadow AI: Unauthorized AI tools used by employees, requiring stricter data governance.
+
+IV. Various Applications of AI
+
+-   Generative AI: Chatbots (ChatGPT), image/content creation (DALL.E).
+
+-   Voice assistants: Siri, Alexa, Google Assistant.
+
+-   Autonomous driving/vehicles.
+
+-   Medicine: Diagnosis, treatment, personalized medicine, surgical improvements, mental health support.
+
+-   Automation of production processes: Increased efficiency, cost reduction.
+
+-   Predictive maintenance: Maintenance of machines.
+
+-   Software development.
+
+-   Transportation: Traffic management, autonomous vehicles, route optimization.
+
+-   Finance: Fraud detection, algorithmic trading, risk assessment, customer service, fintech.
+
+-   Education: Adaptive learning systems, intelligent tutoring systems, smart content development, automated grading, chatbots for support, emotional/social learning support, assessment and predictive analytics.
+
+-   Social Media and Recommendation Systems.
+
+V. Use of AI in Ropeways (Specific Example)
+
+-   Autonomous operations management.
+
+-   Visual rope inspection.
+
+-   Predictive maintenance.
+
+-   Operational optimization.
+
+-   Energy saving.
+
+-   Automated data evaluation.
+
+-   Security.
+
+Part 4: Regulatory Landscape and Future Outlook
+
+I. Regulations of AI
+
+-   EU AI Act: A broad regulatory approach classifying AI systems into risk categories:
+
+-   Unacceptable risk: Banned (e.g., harmful manipulation, social scoring, untargeted facial recognition).
+
+-   High risk: Authorized but subject to pre- and post-market assessments and obligations (e.g., safety components in critical infrastructure, medical devices, law enforcement).
+
+-   Transparency risk: Subject to information and transparency requirements (e.g., chatbots, AI-generated content labeling).
+
+-   Minimal or no risk: No specific AI Act requirements (e.g., video games, spam filters).
+
+-   General-purpose AI (GPAI): Must maintain technical documentation and comply with copyright law; those exceeding a certain computational threshold (10^25 FLOPs) pose systemic risks and have additional obligations.
+
+-   US Approaches: Cautious, focusing on federal agency assessments of existing authorities, exploration of additional authorities, and voluntary industry commitments. Emphasis on federal government AI uses rather than broad private sector regulation. States are enacting their own AI laws, creating a "patchwork" of regulations.
+
+-   Federal laws have been more targeted, often focusing on R&D, federal agency use, and specific sector applications.
+
+-   NIST AI RMF: Framework for identifying, evaluating, and mitigating AI risks.
+
+-   UK Approach: Principles-based, non-statutory, and cross-sector framework, applying existing technology-neutral regulatory frameworks to AI, with an aim to balance innovation and safety.
+
+-   China's Approach: Targeted AI laws (e.g., Deep Synthesis Rule, Generative AI Measures) influenced by national security and economic development goals, with a heavy government role. Aims for clarity on content labeling.
+
+-   Multi-Country and Bilateral AI Governance Activities: OECD AI Principles, G7 Hiroshima AI Process, UN Global Dialogue on AI Governance, Global Partnership on AI, U.S.-EU Trade and Technology Council, U.S.-India Artificial Intelligence Initiative, AI Safety/Security Summits.
+
+II. Current Developments and Trends
+
+-   Agentic AI: Systems with specialized agents that operate independently to complete multi-step workflows.
+
+-   Generative AI: Continued evolution towards smaller, more efficient models (e.g., Llama 3.1, Mistral Large 2, mini GPT 4o-mini).
+
+-   Edge computing and smaller models: Facilitating ease of use and lower cost, enabling embedding in devices like smartphones.
+
+-   Multimodal AI: Integrating various data types (text, voice, images, video) for more intuitive human-computer interactions.
+
+-   Democratization of AI and easier model creation: User-friendly platforms, API-driven AI, microservices, no-code/low-code platforms, Auto-ML, cloud-based AI services.
+
+-   Quantum AI: Solving complex computational problems faster using qubits, potentially transforming scientific research and model training.
+
+-   Beyond the binary: Bitnet models using ternary parameters for more efficient, less power-intensive processing.
+
+-   Regulation and Ethics: Advancing rigorous risk management, transparency, robustness, and cybersecurity standards globally.
+
+-   Data Usage: Shift towards synthetic data and customized models trained on proprietary datasets; stricter data governance for "shadow AI."
+
+III. Potential Breakthroughs and Innovations (Future Outlook)
+
+-   Quantum computing and AI: Faster, more complex calculations.
+
+-   Autonomous systems: Self-driving cars, drones, weapons.
+
+-   Strong AI (AGI): AI equivalent to human intelligence.
+
+-   Post-Moore computing: Moving beyond traditional architectures (neuromorphic, optical computing).
+
+-   Distributed Internet of AI (Federated AI): Decentralized AI infrastructure for enhanced privacy and reduced latency.
+
+-   Overcoming transformer architecture limitations: Handling larger context windows more efficiently.
+
+-   AI in the c-suite: AI as strategic business partners for decision-making and automation.
+
+-   Societal evolution: Dual role in climate action, improved automation, job reengineering (not just displacement), addressing deepfakes, managing emotional/sociological impacts of human-AI interaction.
+
+IV. Overall Conclusion from the Source Material
+
+-   AI is not a new invention but has a long history.
+
+-   AI will have a significant impact on lives, leading to a new form of cooperation between humans and machines.
+
+-   Computers will not replace humans entirely, at least not soon.
+
+-   Successful AI integration requires adaptability, complementarity with human expertise, transparency, and a deliberate, incremental approach.
+
+-   Collaboration between stakeholders, standardization, education, and robust policies are essential.
+
+Quiz: Artificial Intelligence Basics
+
+Instructions: Answer each question in 2-3 sentences.
+
+1.  What is the fundamental difference between the definition of "intelligence" and "artificial intelligence" as presented in the source material?
+
+2.  Briefly explain the concept of "Weak AI" and provide an example of its application.
+
+3.  How does Machine Learning relate to Artificial Intelligence, and what is a key characteristic of ML algorithms?
+
+4.  Distinguish between "Supervised Learning" and "Unsupervised Learning" in terms of data usage.
+
+5.  Describe the core function of a "Neural Network" and name its three main layers.
+
+6.  What historical event in 1956 is considered the "Birth of AI as a field of research"?
+
+7.  Identify one major benefit and one significant ethical concern associated with AI integration in healthcare, according to the source.
+
+8.  Explain why "Transparency" is highlighted as a concern regarding AI systems, particularly in the context of "black box" models.
+
+9.  According to the EU AI Act, what defines an "Unacceptable risk" AI system, and what is the regulatory consequence for such systems?
+
+10. What is "Multimodal AI," and how does it aim to improve human-computer interaction?
+
+Answer Key for Quiz
+
+1.  Intelligence is a complex property of a living being that allows it to acquire, understand, and apply knowledge, solve problems, and learn from experience. Artificial intelligence, in contrast, refers to the ability of machines to perform tasks that normally require this human intelligence.
+
+2.  Weak AI, also known as narrow AI, focuses on performing specific, defined tasks. Examples include speech recognition, image processing, and chatbots, which are designed for particular functionalities rather than general human-like intelligence.
+
+3.  Machine Learning is a category within artificial intelligence where algorithms are designed to improve their performance over time as they are exposed to more data. A key characteristic is their ability to learn and adapt from data without explicit programming for every possible scenario.
+
+4.  Supervised learning uses labeled data where both inputs and their corresponding outputs are known, allowing the model to learn a mapping between them. Unsupervised learning, conversely, works with unlabeled data, aiming to discover inherent patterns or structures within the data without prior knowledge of the outputs.
+
+5.  A neural network is a computational model loosely based on the human brain, designed to classify and analyze data. Its three main layers are the input layer (receives data), hidden layers (process data), and the output layer (provides the final result).
+
+6.  The Dartmouth Conference in 1956 is widely recognized as the pivotal event that marked the formal birth of artificial intelligence as a distinct field of academic research. This conference brought together leading scientists who established AI as a dedicated discipline.
+
+7.  One major benefit of AI in healthcare is its potential to improve diagnostic accuracy and personalize treatment plans, leading to better patient outcomes. A significant ethical concern is algorithmic bias, where AI systems can perpetuate existing biases in data, potentially leading to discriminatory results in care.
+
+8.  Transparency is a concern because many advanced AI systems operate as "black boxes," meaning their decision-making processes are difficult for humans to understand or interpret. This lack of clarity can reduce trust in AI, especially in critical applications like credit scoring or medical diagnoses.
+
+9.  Under the EU AI Act, "unacceptable risk" AI systems are those that pose a clear threat to people's safety, livelihoods, and fundamental rights, such as harmful manipulation or social scoring. Such systems are outright banned from use.
+
+10. Multimodal AI is an evolving field that integrates various types of data, such as text, voice, images, and video, mimicking how humans communicate. It aims to create more intuitive and comprehensive interactions between humans and computer systems, powering advanced virtual assistants.
+
+Essay Format Questions
+
+1.  Discuss the evolution of Artificial Intelligence from its early theoretical speculations to the modern era of generative AI. What key breakthroughs and "AI winters" shaped this trajectory, and what do these historical periods reveal about the nature of AI development?
+
+2.  Analyze the distinct benefits and significant risks of integrating Artificial Intelligence into the healthcare sector, as outlined in the provided texts. How do concerns about data bias, transparency, and accountability challenge AI's potential to revolutionize patient care?
+
+3.  Compare and contrast the regulatory approaches to Artificial Intelligence taken by the European Union, the United States, and China. What are the philosophical underpinnings and practical implications of each approach (e.g., risk-based, sectoral, government-led) for global AI development and adoption?
+
+4.  Examine the concept of "AI substitution" in the labor market and its broader societal implications. How do the texts suggest humans can adapt to and avoid being replaced by AI, emphasizing the importance of human-AI collaboration rather than pure substitution?
+
+5.  Looking forward, identify and elaborate on three prominent trends or "moonshot" ideas that are expected to shape the future of Artificial Intelligence over the next decade. How might these advancements, such as quantum AI or agentic AI, address current limitations and potentially transform various aspects of daily life?
+
+Glossary of Key Terms
+
+-   Adaptive Learning Technologies: AI-driven systems that personalize educational content and pace to meet individual student needs and learning styles.
+
+-   Agentic AI: AI systems composed of specialized, independent agents that proactively anticipate needs and make autonomous decisions to complete multi-step workflows.
+
+-   AI Winter: Periods in the history of AI research marked by reduced funding and interest due to limited progress or overblown expectations.
+
+-   Algorithmic Bias: Systematic and repeatable errors in a computer system that create unfair outcomes, such as favoring or disfavoring particular groups of people. Often arises from biased training data.
+
+-   Algorithmic Trading: The use of complex computer programs to execute trades at high speeds and volumes, often based on pre-programmed instructions.
+
+-   AlphaGo: An AI program developed by DeepMind that famously defeated Go world champions, showcasing advanced machine learning capabilities in complex strategy games.
+
+-   Artificial General Intelligence (AGI): Hypothetical AI with intellectual capabilities equivalent to a human, able to perform any intellectual task that a human can. Does not currently exist.
+
+-   Artificial Intelligence (AI): The ability of machines to perform tasks that normally require human intelligence, such as learning, problem-solving, decision-making, and understanding language.
+
+-   Artificial Neural Network (ANN): A computational model loosely based on the structure and function of the human brain, consisting of interconnected nodes (neurons) organized in layers.
+
+-   Artificial Superintelligence (ASI): Hypothetical AI that surpasses human intelligence in virtually all aspects, including creativity, problem-solving, and social skills. Does not currently exist.
+
+-   Automated Decision Systems (ADS): Systems that use algorithms to make decisions with little or no human intervention, often a focus of AI regulation.
+
+-   Autonomous Driving/Vehicles: Vehicles equipped with AI systems that allow them to operate without human intervention.
+
+-   Backpropagation: An error-correction algorithm used in neural networks that starts from the output and works backward through the network to adjust weights and improve accuracy.
+
+-   BERT (Bidirectional Encoder Representations from Transformers): A large language model developed by Google, known for its ability to understand the context of words in text.
+
+-   Bias in Data: Occurs when data used to train AI systems is unrepresentative or contains prejudices, leading to biased or discriminatory outcomes from the AI.
+
+-   Bitnet Models: AI models that use ternary parameters (base-3 system) instead of binary (base-2), aiming for more energy-efficient and faster computations.
+
+-   Black Box AI: AI systems whose internal workings and decision-making processes are opaque and difficult for humans to understand or explain.
+
+-   Boolean Algebra: A system of mathematical logic developed by George Boole, foundational to the design of digital electronic circuits and computer programming.
+
+-   ChatGPT: A popular generative AI chatbot developed by OpenAI, known for its ability to generate human-like text and engage in conversational interactions.
+
+-   CHIPS and Science Act (P.L. 117-167): US legislation that included provisions to support AI research and development and the creation of technical standards for safe and trustworthy AI systems.
+
+-   Clustering: An unsupervised learning technique that groups unlabeled data points into clusters based on their similarities.
+
+-   Computational Fluid Dynamics (CFD): A branch of fluid mechanics that uses numerical methods and algorithms to solve and analyze problems that involve fluid flows.
+
+-   Convolutional Neural Networks (CNNs): A type of deep learning neural network primarily used for analyzing visual imagery, effective in tasks like image recognition and classification.
+
+-   DALL.E: A generative AI program developed by OpenAI that creates images from textual descriptions.
+
+-   Data-Driven Decisions: Decisions made based on the analysis of data rather than intuition or observation alone. AI significantly enhances this capability.
+
+-   Deep Learning: A subset of machine learning that uses multi-layered artificial neural networks (deep neural networks) to learn from vast amounts of data, often for complex pattern recognition tasks.
+
+-   Deep Synthesis Rule: China's regulation concerning the use of deepfake technologies in generating or altering digital content.
+
+-   Deepfake Technologies: AI-generated or manipulated media that portray people saying or doing things they didn't, often used for malicious purposes.
+
+-   Democratization of AI: The trend of making AI tools and capabilities more accessible and user-friendly for non-experts, fostering broader innovation.
+
+-   Deterministic Models: Mathematical or computational models that, for a given input, will always produce the same output, operating according to fixed rules and algorithms.
+
+-   Digital Divide: The gap between those who have access to modern information and communications technology and those who do not, potentially exacerbated by unequal access to AI.
+
+-   Distributed Internet of AI (Federated AI): A decentralized AI infrastructure where AI operates across multiple devices and locations, processing data locally to enhance privacy and reduce latency.
+
+-   Edge Computing: Processing data closer to the source of data generation (e.g., IoT devices) rather than sending it to a centralized data center, often used to reduce latency and improve privacy.
+
+-   ELIZA: An early natural language processing computer program developed in the 1960s, known for its ability to simulate human conversation.
+
+-   EU AI Act: A comprehensive regulatory framework enacted by the European Union, classifying AI systems into risk categories with corresponding requirements and obligations.
+
+-   Explainable Artificial Intelligence (XAI): A field of AI research focused on developing AI models that can be understood and interpreted by humans, addressing the "black box" problem.
+
+-   Expert Systems: Early AI systems that used rule-based reasoning to mimic the decision-making ability of a human expert in a specific domain.
+
+-   Facial Recognition Technology (FRT): AI technology that can identify or verify a person by analyzing their facial features.
+
+-   Feedforward Neural Networks (FF): One of the oldest and simplest types of neural networks where data flows in one direction, from input to output, without loops.
+
+-   Financial Conduct Authority (FCA): The conduct regulator for financial services firms and financial markets in the UK.
+
+-   FLOPs (Floating-Point Operations Per Second): A measure of a computer's performance, especially in fields like AI training, indicating the number of floating-point calculations it can perform per second.
+
+-   Generative AI (Gen AI): AI models capable of generating new content, such as text, images, audio, or video, often based on learned patterns from training data.
+
+-   Generative Adversarial Networks (GANs): A class of AI algorithms that involve two neural networks, a generator and a discriminator, competing against each other to produce increasingly realistic synthetic data.
+
+-   General-Purpose AI (GPAI) Models: AI models designed to perform a wide range of distinct tasks and can be integrated into various downstream systems or applications.
+
+-   Global Partnership on AI (GPAI): A multi-stakeholder initiative bringing together experts from various fields to bridge the gap between theory and practice on AI, supporting responsible AI development.
+
+-   GPT-3 (Generative Pre-trained Transformer 3): A large language model that significantly advanced natural language processing capabilities.
+
+-   Hebb's Rule of Learning: A foundational concept in neuroscience and machine learning, stating that "neurons that fire together, wire together," meaning connections between neurons strengthen when they are simultaneously active.
+
+-   High-Risk AI Systems: Under the EU AI Act, systems that pose serious risks to health, safety, or fundamental rights, subjected to strict assessments and monitoring.
+
+-   Hiroshima AI Process: A G7 effort to develop a comprehensive policy framework for AI, including guiding principles and a voluntary code of conduct for AI developers.
+
+-   Human-AI Symbiosis: A collaborative relationship where humans and AI systems work together, each leveraging their respective strengths to achieve better outcomes than either could alone.
+
+-   IBM Deep Blue: A chess-playing computer developed by IBM that defeated world chess champion Garry Kasparov in 1997.
+
+-   IBM Watson: An AI system capable of answering questions posed in natural language, famous for winning on the TV show Jeopardy!
+
+-   Image Classification: A computer vision task where an AI system assigns a label (category) to an image based on its content.
+
+-   Image Processing: The manipulation of digital images using algorithms, often a component of AI applications like computer vision.
+
+-   Informed Consent: Permission granted in the knowledge of the possible consequences, crucial for ethical data use in AI applications, especially in healthcare.
+
+-   Intelligent Tutoring Systems (ITS): AI applications in education that provide personalized, one-on-one instruction and feedback tailored to each student's learning needs.
+
+-   Internet of Things (IoT): The network of physical objects ("things") embedded with sensors, software, and other technologies for the purpose of connecting and exchanging data with other devices and systems over the internet.
+
+-   Labeled Data: Data points that are tagged with one or more labels, indicating a target attribute or class, used in supervised machine learning.
+
+-   Large Language Models (LLMs): AI models trained on vast amounts of text data, capable of understanding, generating, and translating human language.
+
+-   Linear Algebra and Matrices: Mathematical tools used for representing and manipulating data in AI, essential for operations like matrix multiplication.
+
+-   Long/Short Term Memory (LSTM): An advanced type of recurrent neural network capable of learning long-term dependencies, often used in speech recognition and predictive tasks.
+
+-   Machine Learning (ML): A subset of AI that enables systems to learn from data, identify patterns, and make decisions with minimal human intervention.
+
+-   Medical Image Classification: The use of AI, particularly deep learning, to categorize medical images (e.g., X-rays, MRIs) for diagnostic purposes.
+
+-   Minimal or No Risk AI Systems: Under the EU AI Act, AI systems considered to pose very low or negligible risk, subject to no specific regulation.
+
+-   MOOCs (Massive Open Online Courses): Online courses aimed at unlimited participation and open access via the web, which AI can personalize.
+
+-   Moore's Law: The observation that the number of transistors in an integrated circuit doubles approximately every two years, impacting computational power. "Post-Moore computing" refers to exploring new computing paradigms as these limits are approached.
+
+-   Multimodal AI: AI systems capable of processing and understanding information from multiple modalities, such as text, images, audio, and video, simultaneously.
+
+-   Natural Language Processing (NLP): A branch of AI that enables computers to understand, interpret, and generate human language.
+
+-   Neural Networks: See Artificial Neural Network.
+
+-   Neuromorphic Computing: A computing paradigm that mimics the neural structure and operation of the human brain, aiming for more efficient AI hardware.
+
+-   NIST AI RMF (National Institute of Standards and Technology Artificial Intelligence Risk Management Framework): A voluntary framework developed by NIST to help organizations manage the risks associated with AI.
+
+-   Object Classification: A computer vision task where an AI system identifies and labels objects within an image or video.
+
+-   Optical Computing: A computing technology that uses light (photons) instead of electrons to perform calculations, offering potential for faster and more efficient processing for AI.
+
+-   Optimisation Algorithms: Algorithms used in machine learning to find the best set of parameters for a model to minimize errors or maximize desired outcomes.
+
+-   Personalized Medicine: Medical care that is tailored to an individual's specific characteristics, such as their genetic makeup, lifestyle, and environment, often enhanced by AI.
+
+-   Predictive Maintenance: Using AI to analyze data from machinery to predict when maintenance is needed, preventing costly breakdowns.
+
+-   Predictive Modeling: The use of data mining and probability to forecast future outcomes based on historical data.
+
+-   Probabilistic Models: Models that account for uncertainty in data and outcomes by using probabilities, useful for making predictions when not all variables are known.
+
+-   Prompt Engineering: The process of designing and refining input prompts for generative AI models to achieve desired outputs.
+
+-   Quantum AI: A field exploring the use of quantum computing principles to enhance AI capabilities, potentially solving problems beyond classical computers.
+
+-   Recurrent Neural Networks (RNNs): A type of neural network designed to process sequential data, such as time series or natural language, by having connections that form cycles.
+
+-   Regulatory Sandboxes: Frameworks established by regulators to allow firms to test innovative products and services in a controlled environment with reduced regulatory risk.
+
+-   Reinforcement Learning: A type of machine learning where an "agent" learns to make decisions by performing actions in an environment and receiving rewards or penalties based on the outcomes.
+
+-   Robotic Process Automation (RPA): The use of software robots to automate repetitive, rule-based tasks traditionally performed by humans, often in administrative or operational roles.
+
+-   Rule-Based Expert Systems (RBES): Early AI systems that used a set of predefined rules to make decisions or provide advice, often limited by the complexity of human knowledge.
+
+-   Self-Aware AI: Hypothetical AI that possesses consciousness and an understanding of its own existence, similar to human self-awareness. Does not currently exist.
+
+-   Semi-Supervised Learning: A mixed machine learning approach that uses both labeled and unlabeled data for training, often when labeled data is scarce.
+
+-   Sentiment Analysis: The use of natural language processing to determine the emotional tone behind a piece of text (e.g., positive, negative, neutral).
+
+-   Shadow AI: Unauthorized or unsanctioned AI tools and systems used by employees within an organization, raising concerns about data security and governance.
+
+-   Smart Content Development: AI tools that create educational materials tailored to individual learning preferences and styles.
+
+-   Social Scoring: AI systems used to evaluate or classify individuals based on their social behavior, often raising ethical and privacy concerns. Banned under the EU AI Act's unacceptable risk category.
+
+-   Speech Recognition: AI technology that converts spoken language into written text.
+
+-   Strong AI: See Artificial General Intelligence (AGI).
+
+-   Superintelligence: See Artificial Superintelligence (ASI).
+
+-   Supervised Learning: A machine learning technique that uses labeled training data (known inputs and outputs) to learn a mapping function that can predict outputs for new, unseen inputs.
+
+-   Synthetic Data: Artificially generated data that mimics the statistical properties of real-world data but does not contain actual personal information, used for training AI models.
+
+-   Tele-surgery: Surgical procedures performed remotely using robotic systems, often enhanced by AI for precision and supervision.
+
+-   Ternary Parameters: A base-3 number system, contrasted with the binary (base-2) system typically used in classical computing, being explored for more efficient AI models.
+
+-   Theory of Mind AI: Hypothetical AI that can understand and emulate human minds, including recognizing emotions and reacting in social situations like humans. Does not currently exist.
+
+-   Training Data: The dataset used to teach an AI model to perform a particular task.
+
+-   Transparency Risk (EU AI Act): A category of AI systems that pose risks of impersonation or deception, subject to information and transparency requirements (e.g., clear labeling of AI-generated content).
+
+-   Turing Machine: A theoretical model of computation described by Alan Turing, foundational to the development of computers and AI.
+
+-   Turing Test: A test proposed by Alan Turing to determine if a machine can exhibit intelligent behavior indistinguishable from that of a human.
+
+-   Unacceptable Risk AI Systems: Under the EU AI Act, AI systems that pose a clear threat to human safety, livelihoods, or rights, and are consequently banned.
+
+-   Unlabeled Data: Data that has not been tagged with any target output or class, used in unsupervised machine learning.
+
+-   Unsupervised Learning: A machine learning technique that identifies patterns and structures in unlabeled data without explicit guidance on desired outputs.
+
+-   Visual Rope Inspection: The use of AI and computer vision to inspect ropes, such as those on ropeways, for defects or wear.
+
+-   Weak AI: See Narrow AI.
+
+-   White Box AI: AI models whose internal logic and decision-making processes are transparent and explainable to humans.
+
+-   XAI: See Explainable Artificial Intelligence.

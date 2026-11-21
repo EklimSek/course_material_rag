@@ -1,0 +1,23 @@
+,questions,chunks,ROUGE-L baseline,ROUGE-L final,change
+ICT320_Cybersecurity_Technician,10,16,0.315,0.629,0.314
+ITM454_Syllabus,30,21,0.348,0.604,0.256
+IOT_Final_Project_ESP32_CAM,10,3,0.418,0.642,0.223
+Critical_Thinking_Spring_2025,10,29,0.402,0.623,0.221
+MATH177_Syllabus_Summer_2024,10,41,0.462,0.682,0.22
+ITM340_Linear_Algebra_Syllabus,10,8,0.633,0.849,0.216
+Study_Guide_Introduction_to_AI,10,51,0.376,0.545,0.169
+SMNR101_Syllabus_Summer_2024,10,26,0.49,0.646,0.156
+ENGL102_Syllabus_Summer_2,10,104,0.494,0.639,0.145
+ENVS131C_Syllabus,10,22,0.428,0.561,0.133
+Humanz_Fall_2024_Syllabus,10,32,0.553,0.67,0.117
+ITM454_Final_Project_Guidelines,20,6,0.363,0.472,0.109
+Final_Project_Grading_Criteria,10,6,0.266,0.373,0.107
+ICT309_Fundamentals_of_AI_Syllabus,10,41,0.59,0.689,0.099
+BUSN370_Management_of_Information_Systems,10,16,0.582,0.679,0.097
+HUMN110_Oral_Review_Assessment,10,4,0.428,0.525,0.097
+ICT309_Final_Project_Guidelines,10,3,0.452,0.531,0.078
+MATH234A_Calculus_I_Syllabus,10,14,0.57,0.597,0.028
+Critical_Thinking_Fall_2024,10,29,0.501,0.52,0.019
+IOT_Course_Syllabus_2026,10,19,0.608,0.619,0.011
+HUMN110_Midterm_Assessment,10,4,0.672,0.595,-0.077
+COMM103_Oral_Communication_Syllabus,10,15,0.542,0.446,-0.096

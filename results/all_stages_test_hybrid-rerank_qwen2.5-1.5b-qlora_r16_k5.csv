@@ -1,0 +1,13 @@
+,,Stage 1 (BGE + base Qwen),Stage 1 (BGE + base Qwen),Stage 1 (BGE + base Qwen),Stage 2 (hybrid+rerank + base Qwen),Stage 2 (hybrid+rerank + base Qwen),Stage 2 (hybrid+rerank + base Qwen),Stage 3 (BGE + fine-tuned Qwen),Stage 3 (BGE + fine-tuned Qwen),Stage 3 (BGE + fine-tuned Qwen),Stage 2+3 (hybrid+rerank + fine-tuned Qwen),Stage 2+3 (hybrid+rerank + fine-tuned Qwen),Stage 2+3 (hybrid+rerank + fine-tuned Qwen)
+,,ROUGE-L,BERTScore,false abstain,ROUGE-L,BERTScore,false abstain,ROUGE-L,BERTScore,false abstain,ROUGE-L,BERTScore,false abstain
+overall,overall,0.315,0.602,0.248,0.313,0.608,0.228,0.409,0.677,0.11,0.41,0.681,0.105
+type,multi factual,0.356,0.683,0.025,0.358,0.687,0.019,0.345,0.685,0.038,0.344,0.689,0.032
+type,multi reasoning,0.127,0.484,0.525,0.121,0.493,0.487,0.152,0.51,0.19,0.15,0.511,0.19
+type,no answer,0.455,0.65,,0.424,0.631,,0.719,0.817,,0.719,0.811,
+type,single factual,0.356,0.66,0.07,0.376,0.671,0.057,0.342,0.665,0.095,0.372,0.689,0.057
+type,single reasoning,0.135,0.506,0.506,0.151,0.517,0.475,0.18,0.519,0.184,0.181,0.521,0.203
+type,summarization,0.256,0.633,0.044,0.244,0.634,0.044,0.228,0.609,0.089,0.226,0.612,0.108
+type,yes/no,0.52,0.595,0.316,0.52,0.621,0.285,0.902,0.935,0.063,0.887,0.934,0.044
+class,explicit,0.41,0.646,0.137,0.418,0.66,0.12,0.53,0.762,0.065,0.534,0.771,0.044
+class,implicit,0.173,0.541,0.359,0.172,0.548,0.335,0.187,0.546,0.154,0.185,0.548,0.167
+class,insufficient info,0.455,0.65,,0.424,0.631,,0.719,0.817,,0.719,0.811,

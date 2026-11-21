@@ -1,0 +1,13 @@
+,,Stage 1 (BGE),Stage 1 (BGE),Stage 1 (BGE),Stage 2 (hybrid+rerank),Stage 2 (hybrid+rerank),Stage 2 (hybrid+rerank),change,change,change
+,,ROUGE-L,BERTScore,false abstain,ROUGE-L,BERTScore,false abstain,ROUGE-L,BERTScore,false abstain
+overall,overall,0.315,0.602,0.248,0.313,0.608,0.228,-0.001,0.006,-0.02
+type,multi factual,0.356,0.683,0.025,0.358,0.687,0.019,0.003,0.004,-0.006
+type,multi reasoning,0.127,0.484,0.525,0.121,0.493,0.487,-0.006,0.008,-0.038
+type,no answer,0.455,0.65,,0.424,0.631,,-0.031,-0.018,
+type,single factual,0.356,0.66,0.07,0.376,0.671,0.057,0.021,0.011,-0.013
+type,single reasoning,0.135,0.506,0.506,0.151,0.517,0.475,0.016,0.011,-0.032
+type,summarization,0.256,0.633,0.044,0.244,0.634,0.044,-0.012,0.001,0.0
+type,yes/no,0.52,0.595,0.316,0.52,0.621,0.285,0.0,0.027,-0.032
+class,explicit,0.41,0.646,0.137,0.418,0.66,0.12,0.008,0.014,-0.017
+class,implicit,0.173,0.541,0.359,0.172,0.548,0.335,-0.0,0.007,-0.023
+class,insufficient info,0.455,0.65,,0.424,0.631,,-0.031,-0.018,

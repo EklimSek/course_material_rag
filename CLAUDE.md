@@ -35,7 +35,10 @@ The old retriever-training pipeline (src/, notebooks 00–07, silver qrels, TF-I
   - **7 question types, about 14% each:** yes/no, single factual, multi factual, single reasoning, multi reasoning, summarization, no answer.
   - **Answer spans** exist only for yes/no, single factual, multi factual and summarization questions. Some are copied word for word, others are paraphrased.
 - **The dataset has no chunk IDs.** The old pipeline built silver chunk labels by fuzzy-matching answer spans (archived). Stage 1 is scored on answers only, so it needs none.
-- **Own documents (TODO by the team):** put PDFs, DOCX or TXT files in `data/raw/own_docs/` and write about 100–200 QA pairs. They are used as an out-of-domain test set.
+- **Own documents (by CHHEOUN Chanvistar, merged from `Vistar-Branch` 2026-11-21):** `data/own_qa/` holds 22 AUPP course documents as `.txt` (UTF-8; file name = `syllabus_name`), the originals (PDF / DOCX) in `data/own_qa/ORIGINAL/`, and `own_qa.json` with 250 questions in SyllabusQA format (10 per document, 30 + 20 for the two ITM 454 documents). Used as an out-of-domain test set. All answer spans appear verbatim in the text.
+  - The type mix differs from SyllabusQA: about 19% each for single factual, multi factual and yes/no, 11% each for the other four. Report the type-balanced average too.
+  - Four documents have only 2–4 chunks, so they test the model, not retrieval. `Critical_Thinking_Fall_2024` and `_Spring_2025` are 96% the same text (different questions).
+  - No gold page / passage column yet.
 
 ## Notebooks (`notebooks/`)
 All code is written **inline in the notebook cells**, which the team runs themselves; there are no `.py` modules. `base_rag/base_rag.ipynb` is the standalone "upload any document" demo.
@@ -43,6 +46,11 @@ All code is written **inline in the notebook cells**, which the team runs themse
 | Notebook | What it does | Output |
 |---|---|---|
 | `01_baseline_rag_syllabusqa.ipynb` | **Stage 1.** Chunks the syllabi (1,000 / 200), embeds them with BGE, takes the top-5 chunks from the question's own syllabus, answers with Qwen 1.5B (greedy, max 256 tokens, batched, resumable), then scores ROUGE-L and BERTScore (`deberta-xlarge-mnli`, as in the paper) plus no-answer accuracy and the false-abstain rate. Compares the scores with the paper's Table 4 | `results/rag_<split>_<run>.csv`, `_scored.csv`, `_summary.csv`, `comparison_with_paper_*.csv` |
+| `02_hybrid_rerank_syllabusqa.ipynb` | **Stage 2.** Same chunks, prompt, Qwen and scoring as 01; only retrieval changes: BGE + BM25 (`rank_bm25`, nltk stopwords) merged with RRF (k = 60) into 20 candidates, reranked by `BAAI/bge-reranker-base` (fp16, raw scores), top 5 to Qwen. Compares with the Stage 1 results on the same questions (bootstrap 95% interval) and the paper | `results/rag_<split>_hybrid-rerank_qwen2.5-1.5b_k5*.csv`, `stage2_vs_stage1_*.csv` |
+| `03_qlora_finetune_syllabusqa.ipynb` | **Stage 3.** Same retrieval and scoring as 01. QLoRA (4-bit NF4, LoRA r = 16 on all attention and MLP projections, loss on answer tokens only) on train, evaluates on val / test, plots loss curves and an answered-vs-abstained confusion matrix. `TRAIN = False` by default, so it only re-scores the saved answers | `models/qlora_r16/{epoch1,epoch2,final}/`, `results/rag_<split>_bge-small_qwen2.5-1.5b-qlora_r16_k5*.csv`, `train_log_qlora_r16.csv`, plots |
+| `04_hybrid_rerank_qlora_syllabusqa.ipynb` | **Stage 2 + 3.** Retrieval from 02 (cells copied unchanged) + the 4-bit Qwen with the `final` adapter and the Stage 3 prompt (no cite rule). Main comparison is with Stage 3 (bootstrap 95% interval); also a table of all four systems and the paper | `results/rag_<split>_hybrid-rerank_qwen2.5-1.5b-qlora_r16_k5*.csv`, `all_stages_*.csv` |
+| `05_own_docs_final_vs_baseline.ipynb` | **Own documents (out of domain).** 250 team-written questions over 22 AUPP documents in `data/own_qa/` (SyllabusQA format, JSON + `.txt`). Runs the baseline (01: BGE + base Qwen, Stage 1 prompt) and the final system (04: hybrid + rerank + `final` adapter, Stage 3 prompt) unchanged on the same questions. Adds a type-balanced average (the set has more factual / yes-no questions) and a per-document bootstrap | `results/rag_own_*.csv`, `own_final_vs_baseline_{summary,bootstrap,per_document}.csv` |
+| `pdf_qa_finetuned.ipynb` | Demo: ask questions about any PDF (`my_document.pdf` by default) with Qwen + the `final` adapter | none |
 
 ### Paper reference (Table 4, test set)
 | Model | ROUGE-L | BERTScore |
@@ -64,9 +72,11 @@ The paper used BM25 with k = 5. Its human answers are "Yes"/"No" for yes/no ques
   - About 44% of the ROUGE comes from yes/no and no-answer questions, whose human answers are very short. Without them, ROUGE-L is 0.246.
   - Results are in `results/rag_test_bge-small_qwen2.5-1.5b_k5_*.csv`.
 - [ ] Do any prompt tuning on **val**, never on test.
-- [ ] Stage 2: add a reranker and hybrid search.
-- [ ] Stage 3: QLoRA fine-tuning of the LLM.
-- [ ] Own documents, the Streamlit demo and the report.
+- [x] Stage 2: **full test run 2026-11-18: no significant change.** ROUGE-L 0.315 → 0.313 (95% interval −0.014 to +0.012), BERTScore 0.602 → 0.608 (−0.003 to +0.015), false abstain 0.248 → 0.228, no-answer accuracy 0.465 → 0.439. On average 1.87 of the 5 chunks differ from Stage 1. Likely reason: a syllabus has only about 25 chunks, so BGE top-5 already finds the right part; the bottleneck is the base model, as Stage 3 shows (same retrieval, much better scores).
+- [x] Stage 2 + 3: **full test run 2026-11-19: no significant change vs Stage 3.** ROUGE-L 0.409 → 0.410 (95% interval −0.009 to +0.012), BERTScore 0.677 → 0.681 (−0.004 to +0.011), false abstain 0.110 → 0.105, no-answer accuracy 0.703 → 0.690. 35 answerable questions newly answered, 31 newly refused. Took 47.8 min (2.6 s per question). Confirms retrieval is not the bottleneck, with or without fine-tuning. Results in `results/rag_test_hybrid-rerank_qwen2.5-1.5b-qlora_r16_k5*.csv` and `all_stages_test_*.csv`.
+- [x] Stage 3: QLoRA fine-tuning (by REN Vireakyuth, merged from `qlora-branch` 2026-11-17). Rank 16, 2 epochs on train; `final` (= epoch 2) picked on val (ROUGE-L 0.394 vs 0.378 for epoch 1). **Test: ROUGE-L 0.409, BERTScore 0.677, false abstain 0.110** (paper's 13B SFT + RAG: 0.429 / 0.702). The training prompt drops the "cite [n]" rule because the human answers have no citations, so the demo must show sources separately.
+- [x] **Own documents, full run 2026-11-21 (notebook 05, 250 questions, 22 documents): the final system is clearly better than the baseline.** ROUGE-L 0.462 → 0.593 (+0.131; 95% interval +0.088 to +0.175 by question, +0.087 to +0.172 by document), BERTScore 0.694 → 0.801 (+0.108). Type-balanced ROUGE-L 0.427 → 0.565. False abstain 0.135 → 0.027, no-answer accuracy 0.593 → 0.889. Better on 20 of 22 documents (worse on `COMM103` −0.096 and `HUMN110_Midterm` −0.077). Biggest gains: yes/no (0.654 → 0.872), no answer (0.550 → 0.889), multi reasoning (0.194 → 0.410); single reasoning false abstain 0.481 → 0.037. Scores are higher than on SyllabusQA for both systems, so compare systems, not datasets.
+- [ ] The Streamlit demo and the report.
 - [x] Architecture blueprint approved (`ARCHITECTURE.md`, 2026-10-30). No application code yet.
 - Chatbot roadmap (`ARCHITECTURE.md` §14):
   - [ ] 1 Project setup

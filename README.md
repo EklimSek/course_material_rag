@@ -65,10 +65,11 @@ The fine-tuned LoRA adapter is included in `models/qlora_r16/final/`, so noteboo
    ```
    python -m venv .venv
    .venv\Scripts\activate
-   pip install --timeout 180 --retries 10 torch --index-url https://download.pytorch.org/whl/cu124
+   pip install --timeout 180 --retries 10 torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
    pip install --timeout 180 --retries 10 -r requirements.txt
+   python -m nltk.downloader stopwords
    ```
-   If you have no NVIDIA GPU, run `pip install torch` instead of the first install line. The notebooks will then run on the CPU, which is much slower, and the 4-bit fine-tuned model needs a GPU.
+   If you have no NVIDIA GPU, run `pip install torch==2.6.0` instead of the first install line. The notebooks will then run on the CPU, which is much slower, and the 4-bit fine-tuned model needs a GPU.
 3. Get the dataset. If `data/raw/syllabusqa` is not already there:
    ```
    git clone https://github.com/umass-ml4ed/SyllabusQA data/raw/syllabusqa

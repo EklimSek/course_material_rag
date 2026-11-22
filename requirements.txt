@@ -1,19 +1,35 @@
-# Base: Anaconda Python 3.12 (venv created with --system-site-packages) provides pandas, scikit-learn, nltk.
-# GPU PyTorch first:  pip install torch --index-url https://download.pytorch.org/whl/cu124
-pandas
-scikit-learn
-nltk
-rapidfuzz
-rank_bm25
-sentence-transformers
-datasets
-transformers
-accelerate
-pypdf
-python-docx
-rouge-score
-bert-score
-tqdm
-matplotlib
-seaborn
-ipykernel
+# Python 3.12. Versions are the ones the results in results/ were produced with.
+# Install GPU PyTorch first:
+#   pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+# Then:  pip install -r requirements.txt
+#   and  python -m nltk.downloader stopwords   (BM25 in notebooks 02, 04, 05)
+
+# data
+numpy==1.26.4
+pandas==2.2.2
+nltk==3.9.1
+tqdm==4.66.5
+
+# retrieval and generation
+sentence-transformers==6.2.0
+rank_bm25==0.2.2
+transformers==5.20.2
+accelerate==1.15.0
+
+# QLoRA fine-tuned model (notebooks 03, 04, 05, pdf_qa_finetuned)
+peft==0.21.3
+bitsandbytes==0.50.2
+
+# scoring
+rouge-score==0.1.2
+bert-score==0.3.13
+matplotlib==3.9.2
+
+# reading documents (demos)
+pymupdf==2.1
+pypdf==6.21.2
+python-docx==1.2.0
+
+# Jupyter
+ipykernel==6.28.0
+ipywidgets==7.8.1
